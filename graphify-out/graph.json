@@ -380,18 +380,6 @@
       "source_location": "L820"
     },
     {
-      "id": "web_js_ogl_resize",
-      "label": "resize()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 15,
-      "community_name": "web/js/webgl-backgrounds.js",
-      "file_type": "code",
-      "norm_label": "resize()",
-      "source_file": "web/js/ogl.js",
-      "source_location": "L8"
-    },
-    {
       "id": "web_js_ogl_setsize",
       "label": "setSize()",
       "_callable": true,
@@ -1124,6 +1112,30 @@
       "source_location": "L8"
     },
     {
+      "id": "web_js_ogl_bindattributes",
+      "label": "bindAttributes()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 17,
+      "community_name": "multiply",
+      "file_type": "code",
+      "norm_label": "bindattributes()",
+      "source_file": "web/js/ogl.js",
+      "source_location": "L2"
+    },
+    {
+      "id": "web_js_ogl_bt",
+      "label": "Bt()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 17,
+      "community_name": "multiply",
+      "file_type": "code",
+      "norm_label": "bt()",
+      "source_file": "web/js/ogl.js",
+      "source_location": "L8"
+    },
+    {
       "id": "web_js_ogl_constructor_v",
       "label": "v()",
       "_callable": true,
@@ -1136,6 +1148,18 @@
       "source_location": "L8"
     },
     {
+      "id": "web_js_ogl_createvao",
+      "label": "createVAO()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 17,
+      "community_name": "multiply",
+      "file_type": "code",
+      "norm_label": "createvao()",
+      "source_file": "web/js/ogl.js",
+      "source_location": "L2"
+    },
+    {
       "id": "web_js_ogl_di",
       "label": "di()",
       "_callable": true,
@@ -1144,6 +1168,18 @@
       "community_name": "multiply",
       "file_type": "code",
       "norm_label": "di()",
+      "source_file": "web/js/ogl.js",
+      "source_location": "L2"
+    },
+    {
+      "id": "web_js_ogl_divide",
+      "label": "divide()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 17,
+      "community_name": "multiply",
+      "file_type": "code",
+      "norm_label": "divide()",
       "source_file": "web/js/ogl.js",
       "source_location": "L2"
     },
@@ -1388,6 +1424,18 @@
       "source_location": "L8"
     },
     {
+      "id": "web_js_ogl_mi",
+      "label": "mi()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 17,
+      "community_name": "multiply",
+      "file_type": "code",
+      "norm_label": "mi()",
+      "source_file": "web/js/ogl.js",
+      "source_location": "L2"
+    },
+    {
       "id": "web_js_ogl_multiply",
       "label": "multiply()",
       "_callable": true,
@@ -1434,6 +1482,18 @@
       "norm_label": "perspective()",
       "source_file": "web/js/ogl.js",
       "source_location": "L8"
+    },
+    {
+      "id": "web_js_ogl_pt",
+      "label": "Pt()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 17,
+      "community_name": "multiply",
+      "file_type": "code",
+      "norm_label": "pt()",
+      "source_file": "web/js/ogl.js",
+      "source_location": "L2"
     },
     {
       "id": "web_js_ogl_re",
@@ -1484,6 +1544,18 @@
       "source_location": "L193"
     },
     {
+      "id": "web_js_ogl_zr",
+      "label": "zr()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 17,
+      "community_name": "multiply",
+      "file_type": "code",
+      "norm_label": "zr()",
+      "source_file": "web/js/ogl.js",
+      "source_location": "L8"
+    },
+    {
       "id": "web_js_ogl_ai",
       "label": "Ai()",
       "_callable": true,
@@ -1518,6 +1590,30 @@
       "norm_label": "ce()",
       "source_file": "web/js/ogl.js",
       "source_location": "L8"
+    },
+    {
+      "id": "web_js_ogl_computeboundingbox",
+      "label": "computeBoundingBox()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 18,
+      "community_name": "sub",
+      "file_type": "code",
+      "norm_label": "computeboundingbox()",
+      "source_file": "web/js/ogl.js",
+      "source_location": "L2"
+    },
+    {
+      "id": "web_js_ogl_computeboundingsphere",
+      "label": "computeBoundingSphere()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 18,
+      "community_name": "sub",
+      "file_type": "code",
+      "norm_label": "computeboundingsphere()",
+      "source_file": "web/js/ogl.js",
+      "source_location": "L2"
     },
     {
       "id": "web_js_ogl_cross",
@@ -1580,6 +1676,30 @@
       "source_location": "L2"
     },
     {
+      "id": "web_js_ogl_frustumintersectsmesh",
+      "label": "frustumIntersectsMesh()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 18,
+      "community_name": "sub",
+      "file_type": "code",
+      "norm_label": "frustumintersectsmesh()",
+      "source_file": "web/js/ogl.js",
+      "source_location": "L8"
+    },
+    {
+      "id": "web_js_ogl_frustumintersectssphere",
+      "label": "frustumIntersectsSphere()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 18,
+      "community_name": "sub",
+      "file_type": "code",
+      "norm_label": "frustumintersectssphere()",
+      "source_file": "web/js/ogl.js",
+      "source_location": "L8"
+    },
+    {
       "id": "web_js_ogl_ge",
       "label": "ge()",
       "_callable": true,
@@ -1602,6 +1722,18 @@
       "norm_label": "getbarycoord()",
       "source_file": "web/js/ogl.js",
       "source_location": "L8"
+    },
+    {
+      "id": "web_js_ogl_getposition",
+      "label": "getPosition()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 18,
+      "community_name": "sub",
+      "file_type": "code",
+      "norm_label": "getposition()",
+      "source_file": "web/js/ogl.js",
+      "source_location": "L2"
     },
     {
       "id": "web_js_ogl_intersectbounds",
@@ -1876,6 +2008,18 @@
       "community_name": "web/js/ogl.js",
       "file_type": "code",
       "norm_label": "angle()",
+      "source_file": "web/js/ogl.js",
+      "source_location": "L2"
+    },
+    {
+      "id": "web_js_ogl_applyquaternion",
+      "label": "applyQuaternion()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 19,
+      "community_name": "web/js/ogl.js",
+      "file_type": "code",
+      "norm_label": "applyquaternion()",
       "source_file": "web/js/ogl.js",
       "source_location": "L2"
     },
@@ -2178,6 +2322,18 @@
       "norm_label": "sortui()",
       "source_file": "web/js/ogl.js",
       "source_location": "L8"
+    },
+    {
+      "id": "web_js_ogl_vi",
+      "label": "vi()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 19,
+      "community_name": "web/js/ogl.js",
+      "file_type": "code",
+      "norm_label": "vi()",
+      "source_file": "web/js/ogl.js",
+      "source_location": "L2"
     },
     {
       "id": "web_js_ogl_w",
@@ -2884,6 +3040,18 @@
       "community_name": "constructor",
       "file_type": "code",
       "norm_label": "_r()",
+      "source_file": "web/js/ogl.js",
+      "source_location": "L8"
+    },
+    {
+      "id": "web_js_ogl_resize",
+      "label": "resize()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 21,
+      "community_name": "constructor",
+      "file_type": "code",
+      "norm_label": "resize()",
       "source_file": "web/js/ogl.js",
       "source_location": "L8"
     },
@@ -5120,18 +5288,6 @@
       "source_location": "L617"
     },
     {
-      "id": "web_js_ogl_bt",
-      "label": "Bt()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 30,
-      "community_name": "copy",
-      "file_type": "code",
-      "norm_label": "bt()",
-      "source_file": "web/js/ogl.js",
-      "source_location": "L8"
-    },
-    {
       "id": "web_js_ogl_clone",
       "label": "clone()",
       "_callable": true,
@@ -5152,18 +5308,6 @@
       "community_name": "copy",
       "file_type": "code",
       "norm_label": "copy()",
-      "source_file": "web/js/ogl.js",
-      "source_location": "L2"
-    },
-    {
-      "id": "web_js_ogl_divide",
-      "label": "divide()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 30,
-      "community_name": "copy",
-      "file_type": "code",
-      "norm_label": "divide()",
       "source_file": "web/js/ogl.js",
       "source_location": "L2"
     },
@@ -5312,18 +5456,6 @@
       "source_location": "L2"
     },
     {
-      "id": "web_js_ogl_mi",
-      "label": "mi()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 30,
-      "community_name": "copy",
-      "file_type": "code",
-      "norm_label": "mi()",
-      "source_file": "web/js/ogl.js",
-      "source_location": "L2"
-    },
-    {
       "id": "web_js_ogl_nt",
       "label": "Nt()",
       "_callable": true,
@@ -5334,18 +5466,6 @@
       "norm_label": "nt()",
       "source_file": "web/js/ogl.js",
       "source_location": "L8"
-    },
-    {
-      "id": "web_js_ogl_pt",
-      "label": "Pt()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 30,
-      "community_name": "copy",
-      "file_type": "code",
-      "norm_label": "pt()",
-      "source_file": "web/js/ogl.js",
-      "source_location": "L2"
     },
     {
       "id": "web_js_ogl_qr",
@@ -5380,18 +5500,6 @@
       "community_name": "copy",
       "file_type": "code",
       "norm_label": "xs()",
-      "source_file": "web/js/ogl.js",
-      "source_location": "L8"
-    },
-    {
-      "id": "web_js_ogl_zr",
-      "label": "zr()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 30,
-      "community_name": "copy",
-      "file_type": "code",
-      "norm_label": "zr()",
       "source_file": "web/js/ogl.js",
       "source_location": "L8"
     },
@@ -6320,30 +6428,6 @@
       "source_location": "L193"
     },
     {
-      "id": "web_js_ogl_decompose",
-      "label": "decompose()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 35,
-      "community_name": "addFrustumCull",
-      "file_type": "code",
-      "norm_label": "decompose()",
-      "source_file": "web/js/ogl.js",
-      "source_location": "L8"
-    },
-    {
-      "id": "web_js_ogl_determinant",
-      "label": "determinant()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 35,
-      "community_name": "addFrustumCull",
-      "file_type": "code",
-      "norm_label": "determinant()",
-      "source_file": "web/js/ogl.js",
-      "source_location": "L8"
-    },
-    {
       "id": "web_js_ogl_gr",
       "label": "gr()",
       "_callable": true,
@@ -6364,18 +6448,6 @@
       "community_name": "addFrustumCull",
       "file_type": "code",
       "norm_label": "identity()",
-      "source_file": "web/js/ogl.js",
-      "source_location": "L8"
-    },
-    {
-      "id": "web_js_ogl_ne",
-      "label": "ne()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 35,
-      "community_name": "addFrustumCull",
-      "file_type": "code",
-      "norm_label": "ne()",
       "source_file": "web/js/ogl.js",
       "source_location": "L8"
     },
@@ -6450,18 +6522,6 @@
       "norm_label": "removefrustumcull()",
       "source_file": "web/js/ogl.js",
       "source_location": "L193"
-    },
-    {
-      "id": "web_js_ogl_rr",
-      "label": "rr()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 35,
-      "community_name": "addFrustumCull",
-      "file_type": "code",
-      "norm_label": "rr()",
-      "source_file": "web/js/ogl.js",
-      "source_location": "L8"
     },
     {
       "id": "web_js_ogl_setparent",
@@ -6788,6 +6848,30 @@
       "source_location": "L8"
     },
     {
+      "id": "web_js_ogl_decompose",
+      "label": "decompose()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 38,
+      "community_name": "distance",
+      "file_type": "code",
+      "norm_label": "decompose()",
+      "source_file": "web/js/ogl.js",
+      "source_location": "L8"
+    },
+    {
+      "id": "web_js_ogl_determinant",
+      "label": "determinant()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 38,
+      "community_name": "distance",
+      "file_type": "code",
+      "norm_label": "determinant()",
+      "source_file": "web/js/ogl.js",
+      "source_location": "L8"
+    },
+    {
       "id": "web_js_ogl_distance",
       "label": "distance()",
       "_callable": true,
@@ -6836,6 +6920,18 @@
       "source_location": "L8"
     },
     {
+      "id": "web_js_ogl_ne",
+      "label": "ne()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 38,
+      "community_name": "distance",
+      "file_type": "code",
+      "norm_label": "ne()",
+      "source_file": "web/js/ogl.js",
+      "source_location": "L8"
+    },
+    {
       "id": "web_js_ogl_ot",
       "label": "ot()",
       "_callable": true,
@@ -6846,6 +6942,18 @@
       "norm_label": "ot()",
       "source_file": "web/js/ogl.js",
       "source_location": "L2"
+    },
+    {
+      "id": "web_js_ogl_rr",
+      "label": "rr()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 38,
+      "community_name": "distance",
+      "file_type": "code",
+      "norm_label": "rr()",
+      "source_file": "web/js/ogl.js",
+      "source_location": "L8"
     },
     {
       "id": "web_js_ogl_updatefrustum",
@@ -7244,96 +7352,12 @@
       "source_location": "L193"
     },
     {
-      "id": "web_js_ogl_computeboundingbox",
-      "label": "computeBoundingBox()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 48,
-      "community_name": "frustumIntersectsMesh",
-      "file_type": "code",
-      "norm_label": "computeboundingbox()",
-      "source_file": "web/js/ogl.js",
-      "source_location": "L2"
-    },
-    {
-      "id": "web_js_ogl_computeboundingsphere",
-      "label": "computeBoundingSphere()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 48,
-      "community_name": "frustumIntersectsMesh",
-      "file_type": "code",
-      "norm_label": "computeboundingsphere()",
-      "source_file": "web/js/ogl.js",
-      "source_location": "L2"
-    },
-    {
-      "id": "web_js_ogl_frustumintersectsmesh",
-      "label": "frustumIntersectsMesh()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 48,
-      "community_name": "frustumIntersectsMesh",
-      "file_type": "code",
-      "norm_label": "frustumintersectsmesh()",
-      "source_file": "web/js/ogl.js",
-      "source_location": "L8"
-    },
-    {
-      "id": "web_js_ogl_frustumintersectssphere",
-      "label": "frustumIntersectsSphere()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 48,
-      "community_name": "frustumIntersectsMesh",
-      "file_type": "code",
-      "norm_label": "frustumintersectssphere()",
-      "source_file": "web/js/ogl.js",
-      "source_location": "L8"
-    },
-    {
-      "id": "web_js_ogl_getmaxscaleonaxis",
-      "label": "getMaxScaleOnAxis()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 48,
-      "community_name": "frustumIntersectsMesh",
-      "file_type": "code",
-      "norm_label": "getmaxscaleonaxis()",
-      "source_file": "web/js/ogl.js",
-      "source_location": "L8"
-    },
-    {
-      "id": "web_js_ogl_getposition",
-      "label": "getPosition()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 48,
-      "community_name": "frustumIntersectsMesh",
-      "file_type": "code",
-      "norm_label": "getposition()",
-      "source_file": "web/js/ogl.js",
-      "source_location": "L2"
-    },
-    {
-      "id": "web_js_ogl_ir",
-      "label": "ir()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 48,
-      "community_name": "frustumIntersectsMesh",
-      "file_type": "code",
-      "norm_label": "ir()",
-      "source_file": "web/js/ogl.js",
-      "source_location": "L8"
-    },
-    {
       "id": "web_js_ogl_kt",
       "label": "Kt()",
       "_callable": true,
       "_origin": "ast",
       "community": 48,
-      "community_name": "frustumIntersectsMesh",
+      "community_name": "squaredDistance",
       "file_type": "code",
       "norm_label": "kt()",
       "source_file": "web/js/ogl.js",
@@ -7345,7 +7369,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 48,
-      "community_name": "frustumIntersectsMesh",
+      "community_name": "squaredDistance",
       "file_type": "code",
       "norm_label": "squareddistance()",
       "source_file": "web/js/ogl.js",
@@ -7357,7 +7381,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 48,
-      "community_name": "frustumIntersectsMesh",
+      "community_name": "squaredDistance",
       "file_type": "code",
       "norm_label": "squaredlen()",
       "source_file": "web/js/ogl.js",
@@ -7369,7 +7393,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 48,
-      "community_name": "frustumIntersectsMesh",
+      "community_name": "squaredDistance",
       "file_type": "code",
       "norm_label": "xi()",
       "source_file": "web/js/ogl.js",
@@ -8609,7 +8633,7 @@
       "file_type": "code",
       "norm_label": "create_server()",
       "source_file": "theme_server.py",
-      "source_location": "L1792"
+      "source_location": "L1833"
     },
     {
       "id": "theme_server_delete_agent_from_disk",
@@ -8801,7 +8825,7 @@
       "file_type": "code",
       "norm_label": "run()",
       "source_file": "theme_server.py",
-      "source_location": "L1818"
+      "source_location": "L1859"
     },
     {
       "id": "theme_server_save_agent_to_disk",
@@ -8909,7 +8933,7 @@
       "file_type": "code",
       "norm_label": ".do_post()",
       "source_file": "theme_server.py",
-      "source_location": "L1442"
+      "source_location": "L1467"
     },
     {
       "id": "theme_server_themehandler_init",
@@ -9056,52 +9080,40 @@
       "source_location": "L8"
     },
     {
-      "id": "web_js_ogl_applyquaternion",
-      "label": "applyQuaternion()",
+      "id": "scripts_apply_color_conf_feature_update_html_file",
+      "label": "update_html_file()",
       "_callable": true,
       "_origin": "ast",
       "community": 84,
-      "community_name": "applyQuaternion",
+      "community_name": "apply_color_conf_feature.py",
       "file_type": "code",
-      "norm_label": "applyquaternion()",
-      "source_file": "web/js/ogl.js",
-      "source_location": "L2"
+      "norm_label": "update_html_file()",
+      "source_file": "scripts/apply_color_conf_feature.py",
+      "source_location": "L4"
     },
     {
-      "id": "web_js_ogl_vi",
-      "label": "vi()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 84,
-      "community_name": "applyQuaternion",
-      "file_type": "code",
-      "norm_label": "vi()",
-      "source_file": "web/js/ogl.js",
-      "source_location": "L2"
-    },
-    {
-      "id": "web_js_ogl_bindattributes",
-      "label": "bindAttributes()",
+      "id": "web_js_ogl_getmaxscaleonaxis",
+      "label": "getMaxScaleOnAxis()",
       "_callable": true,
       "_origin": "ast",
       "community": 85,
-      "community_name": "createVAO",
+      "community_name": "getMaxScaleOnAxis",
       "file_type": "code",
-      "norm_label": "bindattributes()",
+      "norm_label": "getmaxscaleonaxis()",
       "source_file": "web/js/ogl.js",
-      "source_location": "L2"
+      "source_location": "L8"
     },
     {
-      "id": "web_js_ogl_createvao",
-      "label": "createVAO()",
+      "id": "web_js_ogl_ir",
+      "label": "ir()",
       "_callable": true,
       "_origin": "ast",
       "community": 85,
-      "community_name": "createVAO",
+      "community_name": "getMaxScaleOnAxis",
       "file_type": "code",
-      "norm_label": "createvao()",
+      "norm_label": "ir()",
       "source_file": "web/js/ogl.js",
-      "source_location": "L2"
+      "source_location": "L8"
     },
     {
       "id": "docs_shell_utilities_10_fastfetch_utilit\u00e1rio_de_telemetria_de_sistema_em_c",
@@ -9114,18 +9126,6 @@
       "norm_label": "10. fastfetch \u2014 utilitario de telemetria de sistema em c",
       "source_file": "docs/SHELL_UTILITIES.md",
       "source_location": "L370"
-    },
-    {
-      "id": "docs_shell_utilities_11_setups_multi_painel_recomendados",
-      "label": "11. Setups Multi-Painel Recomendados",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "\ud83d\udcbb Central de Utilit\u00e1rios de Terminal & Screensavers Est\u00e9ticos macOS",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "11. setups multi-painel recomendados",
-      "source_file": "docs/SHELL_UTILITIES.md",
-      "source_location": "L414"
     },
     {
       "id": "docs_shell_utilities_1_bottom_btm_monitor_gr\u00e1fico_em_rust",
@@ -9152,18 +9152,6 @@
       "source_location": "L68"
     },
     {
-      "id": "docs_shell_utilities_3_lavat_simulador_f\u00edsico_de_metaballs_lava_lamp",
-      "label": "3. lavat \u2014 Simulador F\u00edsico de Metaballs / Lava Lamp",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "\ud83d\udcbb Central de Utilit\u00e1rios de Terminal & Screensavers Est\u00e9ticos macOS",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "3. lavat \u2014 simulador fisico de metaballs / lava lamp",
-      "source_file": "docs/SHELL_UTILITIES.md",
-      "source_location": "L104"
-    },
-    {
       "id": "docs_shell_utilities_4_pipes_sh_tubula\u00e7\u00f5es_tridimensionais_procedurais",
       "label": "4. pipes.sh \u2014 Tubula\u00e7\u00f5es Tridimensionais Procedurais",
       "_origin": "ast",
@@ -9176,18 +9164,6 @@
       "source_location": "L151"
     },
     {
-      "id": "docs_shell_utilities_5_tty_clock_rel\u00f3gio_digital_ncurses_de_alta_precis\u00e3o",
-      "label": "5. tty-clock \u2014 Rel\u00f3gio Digital ncurses de Alta Precis\u00e3o",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "\ud83d\udcbb Central de Utilit\u00e1rios de Terminal & Screensavers Est\u00e9ticos macOS",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "5. tty-clock \u2014 relogio digital ncurses de alta precisao",
-      "source_file": "docs/SHELL_UTILITIES.md",
-      "source_location": "L187"
-    },
-    {
       "id": "docs_shell_utilities_6_donut_c_toroide_3d_matem\u00e1tico_rotat\u00f3rio",
       "label": "6. donut.c \u2014 Toroide 3D Matem\u00e1tico Rotat\u00f3rio",
       "_origin": "ast",
@@ -9198,18 +9174,6 @@
       "norm_label": "6. donut.c \u2014 toroide 3d matematico rotatorio",
       "source_file": "docs/SHELL_UTILITIES.md",
       "source_location": "L231"
-    },
-    {
-      "id": "docs_shell_utilities_7_tarts_su\u00edte_de_screensavers_em_rust_braille_canvas",
-      "label": "7. tarts \u2014 Su\u00edte de Screensavers em Rust (Braille Canvas)",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "\ud83d\udcbb Central de Utilit\u00e1rios de Terminal & Screensavers Est\u00e9ticos macOS",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "7. tarts \u2014 suite de screensavers em rust (braille canvas)",
-      "source_file": "docs/SHELL_UTILITIES.md",
-      "source_location": "L264"
     },
     {
       "id": "docs_shell_utilities_8_terminal_fireworks_simulador_pirot\u00e9cnico_bal\u00edstico",
@@ -9236,18 +9200,6 @@
       "source_location": "L337"
     },
     {
-      "id": "docs_shell_utilities_cat\u00e1logo_completo_dos_12_efeitos",
-      "label": "Cat\u00e1logo Completo dos 12 Efeitos:",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "\ud83d\udcbb Central de Utilit\u00e1rios de Terminal & Screensavers Est\u00e9ticos macOS",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "catalogo completo dos 12 efeitos:",
-      "source_file": "docs/SHELL_UTILITIES.md",
-      "source_location": "L286"
-    },
-    {
       "id": "docs_shell_utilities_central_de_utilit\u00e1rios_de_terminal_screensavers_est\u00e9ticos_macos",
       "label": "\ud83d\udcbb Central de Utilit\u00e1rios de Terminal & Screensavers Est\u00e9ticos macOS",
       "_origin": "ast",
@@ -9258,18 +9210,6 @@
       "norm_label": "\ud83d\udcbb central de utilitarios de terminal & screensavers esteticos macos",
       "source_file": "docs/SHELL_UTILITIES.md",
       "source_location": "L1"
-    },
-    {
-      "id": "docs_shell_utilities_comandos_de_destaque",
-      "label": "Comandos de Destaque:",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "\ud83d\udcbb Central de Utilit\u00e1rios de Terminal & Screensavers Est\u00e9ticos macOS",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "comandos de destaque:",
-      "source_file": "docs/SHELL_UTILITIES.md",
-      "source_location": "L271"
     },
     {
       "id": "docs_shell_utilities_comandos_de_inspe\u00e7\u00e3o_ajuda",
@@ -9296,30 +9236,6 @@
       "source_location": "L54"
     },
     {
-      "id": "docs_shell_utilities_controles_atalhos_em_tempo_real_138",
-      "label": "Controles & Atalhos em Tempo Real:",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "\ud83d\udcbb Central de Utilit\u00e1rios de Terminal & Screensavers Est\u00e9ticos macOS",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "controles & atalhos em tempo real:",
-      "source_file": "docs/SHELL_UTILITIES.md",
-      "source_location": "L138"
-    },
-    {
-      "id": "docs_shell_utilities_controles_atalhos_em_tempo_real_218",
-      "label": "Controles & Atalhos em Tempo Real:",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "\ud83d\udcbb Central de Utilit\u00e1rios de Terminal & Screensavers Est\u00e9ticos macOS",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "controles & atalhos em tempo real:",
-      "source_file": "docs/SHELL_UTILITIES.md",
-      "source_location": "L218"
-    },
-    {
       "id": "docs_shell_utilities_exemplos_pr\u00e1ticos_de_linha_de_comando",
       "label": "Exemplos Pr\u00e1ticos de Linha de Comando:",
       "_origin": "ast",
@@ -9332,18 +9248,6 @@
       "source_location": "L30"
     },
     {
-      "id": "docs_shell_utilities_exemplos_pr\u00e1ticos_de_linha_de_comando_111",
-      "label": "Exemplos Pr\u00e1ticos de Linha de Comando:",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "\ud83d\udcbb Central de Utilit\u00e1rios de Terminal & Screensavers Est\u00e9ticos macOS",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "exemplos praticos de linha de comando:",
-      "source_file": "docs/SHELL_UTILITIES.md",
-      "source_location": "L111"
-    },
-    {
       "id": "docs_shell_utilities_exemplos_pr\u00e1ticos_de_linha_de_comando_158",
       "label": "Exemplos Pr\u00e1ticos de Linha de Comando:",
       "_origin": "ast",
@@ -9354,18 +9258,6 @@
       "norm_label": "exemplos praticos de linha de comando:",
       "source_file": "docs/SHELL_UTILITIES.md",
       "source_location": "L158"
-    },
-    {
-      "id": "docs_shell_utilities_exemplos_pr\u00e1ticos_de_linha_de_comando_194",
-      "label": "Exemplos Pr\u00e1ticos de Linha de Comando:",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "\ud83d\udcbb Central de Utilit\u00e1rios de Terminal & Screensavers Est\u00e9ticos macOS",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "exemplos praticos de linha de comando:",
-      "source_file": "docs/SHELL_UTILITIES.md",
-      "source_location": "L194"
     },
     {
       "id": "docs_shell_utilities_exemplos_pr\u00e1ticos_de_linha_de_comando_238",
@@ -9428,78 +9320,6 @@
       "source_location": "L75"
     },
     {
-      "id": "docs_shell_utilities_setup_1_telemetria_clima_noturno",
-      "label": "\ud83c\udf1f Setup 1: Telemetria & Clima Noturno",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "\ud83d\udcbb Central de Utilit\u00e1rios de Terminal & Screensavers Est\u00e9ticos macOS",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "\ud83c\udf1f setup 1: telemetria & clima noturno",
-      "source_file": "docs/SHELL_UTILITIES.md",
-      "source_location": "L418"
-    },
-    {
-      "id": "docs_shell_utilities_setup_2_f\u00edsica_de_part\u00edculas_geometria_3d",
-      "label": "\ud83c\udf00 Setup 2: F\u00edsica de Part\u00edculas & Geometria 3D",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "\ud83d\udcbb Central de Utilit\u00e1rios de Terminal & Screensavers Est\u00e9ticos macOS",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "\ud83c\udf00 setup 2: fisica de particulas & geometria 3d",
-      "source_file": "docs/SHELL_UTILITIES.md",
-      "source_location": "L423"
-    },
-    {
-      "id": "docs_shell_utilities_setup_3_retr\u00f4_nost\u00e1lgico_fluidos",
-      "label": "\ud83d\udd79\ufe0f Setup 3: Retr\u00f4 Nost\u00e1lgico & Fluidos",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "\ud83d\udcbb Central de Utilit\u00e1rios de Terminal & Screensavers Est\u00e9ticos macOS",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "\ud83d\udd79\ufe0f setup 3: retro nostalgico & fluidos",
-      "source_file": "docs/SHELL_UTILITIES.md",
-      "source_location": "L428"
-    },
-    {
-      "id": "docs_shell_utilities_setup_4_hacker_monocrom\u00e1tico_puro",
-      "label": "\ud83d\udda4 Setup 4: Hacker Monocrom\u00e1tico Puro",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "\ud83d\udcbb Central de Utilit\u00e1rios de Terminal & Screensavers Est\u00e9ticos macOS",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "\ud83d\udda4 setup 4: hacker monocromatico puro",
-      "source_file": "docs/SHELL_UTILITIES.md",
-      "source_location": "L433"
-    },
-    {
-      "id": "docs_shell_utilities_setup_5_observat\u00f3rio_c\u00f3smico_gravidade_zero",
-      "label": "\ud83c\udf0c Setup 5: Observat\u00f3rio C\u00f3smico & Gravidade Zero",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "\ud83d\udcbb Central de Utilit\u00e1rios de Terminal & Screensavers Est\u00e9ticos macOS",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "\ud83c\udf0c setup 5: observatorio cosmico & gravidade zero",
-      "source_file": "docs/SHELL_UTILITIES.md",
-      "source_location": "L438"
-    },
-    {
-      "id": "docs_shell_utilities_setup_6_su\u00edte_de_alta_performance_rust",
-      "label": "\u26a1 Setup 6: Su\u00edte de Alta Performance Rust",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "\ud83d\udcbb Central de Utilit\u00e1rios de Terminal & Screensavers Est\u00e9ticos macOS",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "\u26a1 setup 6: suite de alta performance rust",
-      "source_file": "docs/SHELL_UTILITIES.md",
-      "source_location": "L443"
-    },
-    {
       "id": "docs_shell_utilities_sum\u00e1rio",
       "label": "\ud83d\udcd1 Sum\u00e1rio",
       "_origin": "ast",
@@ -9510,6 +9330,78 @@
       "norm_label": "\ud83d\udcd1 sumario",
       "source_file": "docs/SHELL_UTILITIES.md",
       "source_location": "L7"
+    },
+    {
+      "id": "docs_architecture_1_camada_de_configura\u00e7\u00e3o_do_usu\u00e1rio_config_json",
+      "label": "1. Camada de Configura\u00e7\u00e3o do Usu\u00e1rio (`config.json`)",
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "\ud83c\udfdb\ufe0f Arquitetura T\u00e9cnica \u2014 Google Antigravity Theme & Font Engine",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "1. camada de configuracao do usuario (`config.json`)",
+      "source_file": "docs/ARCHITECTURE.md",
+      "source_location": "L54"
+    },
+    {
+      "id": "docs_architecture_1_inje\u00e7\u00e3o_de_fontes_web_via_google_fonts",
+      "label": "1. Inje\u00e7\u00e3o de Fontes Web via Google Fonts",
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "\ud83c\udfdb\ufe0f Arquitetura T\u00e9cnica \u2014 Google Antigravity Theme & Font Engine",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "1. injecao de fontes web via google fonts",
+      "source_file": "docs/ARCHITECTURE.md",
+      "source_location": "L135"
+    },
+    {
+      "id": "docs_architecture_2_ativa\u00e7\u00e3o_for\u00e7ada_de_ligaduras",
+      "label": "2. Ativa\u00e7\u00e3o For\u00e7ada de Ligaduras",
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "\ud83c\udfdb\ufe0f Arquitetura T\u00e9cnica \u2014 Google Antigravity Theme & Font Engine",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "2. ativacao forcada de ligaduras",
+      "source_file": "docs/ARCHITECTURE.md",
+      "source_location": "L138"
+    },
+    {
+      "id": "docs_architecture_2_camada_do_language_server_antigravity_state_pbtxt",
+      "label": "2. Camada do Language Server (`antigravity_state.pbtxt`)",
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "\ud83c\udfdb\ufe0f Arquitetura T\u00e9cnica \u2014 Google Antigravity Theme & Font Engine",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "2. camada do language server (`antigravity_state.pbtxt`)",
+      "source_file": "docs/ARCHITECTURE.md",
+      "source_location": "L71"
+    },
+    {
+      "id": "docs_architecture_3_camada_de_inje\u00e7\u00e3o_em_tempo_real_cdp",
+      "label": "3. Camada de Inje\u00e7\u00e3o em Tempo Real (CDP)",
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "\ud83c\udfdb\ufe0f Arquitetura T\u00e9cnica \u2014 Google Antigravity Theme & Font Engine",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "3. camada de injecao em tempo real (cdp)",
+      "source_file": "docs/ARCHITECTURE.md",
+      "source_location": "L75"
+    },
+    {
+      "id": "docs_architecture_3_escopos_de_aplica\u00e7\u00e3o_dual_scope",
+      "label": "3. Escopos de Aplica\u00e7\u00e3o (Dual-Scope)",
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "\ud83c\udfdb\ufe0f Arquitetura T\u00e9cnica \u2014 Google Antigravity Theme & Font Engine",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "3. escopos de aplicacao (dual-scope)",
+      "source_file": "docs/ARCHITECTURE.md",
+      "source_location": "L146"
     },
     {
       "id": "docs_architecture_arquitetura_do_servidor_local_http_multithread",
@@ -9594,6 +9486,30 @@
       "norm_label": "\ud83c\udfa8 injecao dinamica de css e gestao de estilos",
       "source_file": "docs/ARCHITECTURE.md",
       "source_location": "L109"
+    },
+    {
+      "id": "docs_architecture_mecanismo_de_tipografia_com_ligaduras_de_c\u00f3digo",
+      "label": "\ud83d\udd24 Mecanismo de Tipografia com Ligaduras de C\u00f3digo",
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "\ud83c\udfdb\ufe0f Arquitetura T\u00e9cnica \u2014 Google Antigravity Theme & Font Engine",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "\ud83d\udd24 mecanismo de tipografia com ligaduras de codigo",
+      "source_file": "docs/ARCHITECTURE.md",
+      "source_location": "L131"
+    },
+    {
+      "id": "docs_architecture_motor_de_tripla_sincroniza\u00e7\u00e3o_tri_sync",
+      "label": "\ud83d\udd04 Motor de Tripla Sincroniza\u00e7\u00e3o (Tri-Sync)",
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "\ud83c\udfdb\ufe0f Arquitetura T\u00e9cnica \u2014 Google Antigravity Theme & Font Engine",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "\ud83d\udd04 motor de tripla sincronizacao (tri-sync)",
+      "source_file": "docs/ARCHITECTURE.md",
+      "source_location": "L50"
     },
     {
       "id": "docs_architecture_protocolo_de_inje\u00e7\u00e3o_de_contexto",
@@ -10001,6 +9917,18 @@
       "source_location": "L11"
     },
     {
+      "id": "docs_agent_guide",
+      "label": "AGENT_GUIDE.md",
+      "_origin": "ast",
+      "community": 2,
+      "community_name": "\ud83e\udd16 Guia Completo do Agente Theme Changer \u2014 Google Antigravity",
+      "file_type": "document",
+      "node_kind": "page",
+      "norm_label": "agent_guide.md",
+      "source_file": "docs/AGENT_GUIDE.md",
+      "source_location": "L1"
+    },
+    {
       "id": "docs_agent_guide_compreens\u00e3o_de_linguagem_natural",
       "label": "\ud83d\udde3\ufe0f Compreens\u00e3o de Linguagem Natural",
       "_origin": "ast",
@@ -10085,23 +10013,11 @@
       "source_location": "L7"
     },
     {
-      "id": "docs_agent_guide",
-      "label": "AGENT_GUIDE.md",
-      "_origin": "ast",
-      "community": 28,
-      "community_name": "README.md",
-      "file_type": "document",
-      "node_kind": "page",
-      "norm_label": "agent_guide.md",
-      "source_file": "docs/AGENT_GUIDE.md",
-      "source_location": "L1"
-    },
-    {
       "id": "docs_architecture",
       "label": "ARCHITECTURE.md",
       "_origin": "ast",
-      "community": 28,
-      "community_name": "README.md",
+      "community": 2,
+      "community_name": "\ud83e\udd16 Guia Completo do Agente Theme Changer \u2014 Google Antigravity",
       "file_type": "document",
       "node_kind": "page",
       "norm_label": "architecture.md",
@@ -10112,8 +10028,8 @@
       "id": "docs_shell_utilities",
       "label": "SHELL_UTILITIES.md",
       "_origin": "ast",
-      "community": 28,
-      "community_name": "README.md",
+      "community": 2,
+      "community_name": "\ud83e\udd16 Guia Completo do Agente Theme Changer \u2014 Google Antigravity",
       "file_type": "document",
       "node_kind": "page",
       "norm_label": "shell_utilities.md",
@@ -10124,12 +10040,144 @@
       "id": "readme",
       "label": "README.md",
       "_origin": "ast",
-      "community": 28,
-      "community_name": "README.md",
+      "community": 2,
+      "community_name": "\ud83e\udd16 Guia Completo do Agente Theme Changer \u2014 Google Antigravity",
       "file_type": "document",
       "node_kind": "page",
       "norm_label": "readme.md",
       "source_file": "README.md",
+      "source_location": "L1"
+    },
+    {
+      "id": "docs_agent_selector_restoration",
+      "label": "AGENT_SELECTOR_RESTORATION.md",
+      "_origin": "ast",
+      "community": 28,
+      "community_name": "Restaura\u00e7\u00e3o e Posicionamento do Seletor de Agentes no Google Antigravity",
+      "file_type": "document",
+      "node_kind": "page",
+      "norm_label": "agent_selector_restoration.md",
+      "source_file": "docs/AGENT_SELECTOR_RESTORATION.md",
+      "source_location": "L1"
+    },
+    {
+      "id": "docs_agent_selector_restoration_1_contexto_do_problema",
+      "label": "1. Contexto do Problema",
+      "_origin": "ast",
+      "community": 28,
+      "community_name": "Restaura\u00e7\u00e3o e Posicionamento do Seletor de Agentes no Google Antigravity",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "1. contexto do problema",
+      "source_file": "docs/AGENT_SELECTOR_RESTORATION.md",
+      "source_location": "L7"
+    },
+    {
+      "id": "docs_agent_selector_restoration_2_1_estrutura_do_frontend",
+      "label": "2.1 Estrutura do Frontend",
+      "_origin": "ast",
+      "community": 28,
+      "community_name": "Restaura\u00e7\u00e3o e Posicionamento do Seletor de Agentes no Google Antigravity",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "2.1 estrutura do frontend",
+      "source_file": "docs/AGENT_SELECTOR_RESTORATION.md",
+      "source_location": "L17"
+    },
+    {
+      "id": "docs_agent_selector_restoration_2_2_an\u00e1lise_do_react_fiber_e_\u00e1rvore_de_componentes",
+      "label": "2.2 An\u00e1lise do React Fiber e \u00c1rvore de Componentes",
+      "_origin": "ast",
+      "community": 28,
+      "community_name": "Restaura\u00e7\u00e3o e Posicionamento do Seletor de Agentes no Google Antigravity",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "2.2 analise do react fiber e arvore de componentes",
+      "source_file": "docs/AGENT_SELECTOR_RESTORATION.md",
+      "source_location": "L23"
+    },
+    {
+      "id": "docs_agent_selector_restoration_2_diagn\u00f3stico_t\u00e9cnico_engenharia_reversa",
+      "label": "2. Diagn\u00f3stico T\u00e9cnico & Engenharia Reversa",
+      "_origin": "ast",
+      "community": 28,
+      "community_name": "Restaura\u00e7\u00e3o e Posicionamento do Seletor de Agentes no Google Antigravity",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "2. diagnostico tecnico & engenharia reversa",
+      "source_file": "docs/AGENT_SELECTOR_RESTORATION.md",
+      "source_location": "L15"
+    },
+    {
+      "id": "docs_agent_selector_restoration_4_procedimento_de_empacotamento_e_manuten\u00e7\u00e3o",
+      "label": "4. Procedimento de Empacotamento e Manuten\u00e7\u00e3o",
+      "_origin": "ast",
+      "community": 28,
+      "community_name": "Restaura\u00e7\u00e3o e Posicionamento do Seletor de Agentes no Google Antigravity",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "4. procedimento de empacotamento e manutencao",
+      "source_file": "docs/AGENT_SELECTOR_RESTORATION.md",
+      "source_location": "L83"
+    },
+    {
+      "id": "docs_agent_selector_restoration_5_verifica\u00e7\u00e3o_visual",
+      "label": "5. Verifica\u00e7\u00e3o Visual",
+      "_origin": "ast",
+      "community": 28,
+      "community_name": "Restaura\u00e7\u00e3o e Posicionamento do Seletor de Agentes no Google Antigravity",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "5. verificacao visual",
+      "source_file": "docs/AGENT_SELECTOR_RESTORATION.md",
+      "source_location": "L104"
+    },
+    {
+      "id": "docs_agent_selector_restoration_empacotamento_com_preserva\u00e7\u00e3o_de_bin\u00e1rios_unpacked",
+      "label": "Empacotamento com Preserva\u00e7\u00e3o de Bin\u00e1rios Unpacked:",
+      "_origin": "ast",
+      "community": 28,
+      "community_name": "Restaura\u00e7\u00e3o e Posicionamento do Seletor de Agentes no Google Antigravity",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "empacotamento com preservacao de binarios unpacked:",
+      "source_file": "docs/AGENT_SELECTOR_RESTORATION.md",
+      "source_location": "L92"
+    },
+    {
+      "id": "docs_agent_selector_restoration_extra\u00e7\u00e3o",
+      "label": "Extra\u00e7\u00e3o:",
+      "_origin": "ast",
+      "community": 28,
+      "community_name": "Restaura\u00e7\u00e3o e Posicionamento do Seletor de Agentes no Google Antigravity",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "extracao:",
+      "source_file": "docs/AGENT_SELECTOR_RESTORATION.md",
+      "source_location": "L87"
+    },
+    {
+      "id": "docs_agent_selector_restoration_re_assinatura_de_c\u00f3digo_macos",
+      "label": "Re-assinatura de C\u00f3digo macOS:",
+      "_origin": "ast",
+      "community": 28,
+      "community_name": "Restaura\u00e7\u00e3o e Posicionamento do Seletor de Agentes no Google Antigravity",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "re-assinatura de codigo macos:",
+      "source_file": "docs/AGENT_SELECTOR_RESTORATION.md",
+      "source_location": "L97"
+    },
+    {
+      "id": "docs_agent_selector_restoration_restaura\u00e7\u00e3o_e_posicionamento_do_seletor_de_agentes_no_google_antigravity",
+      "label": "Restaura\u00e7\u00e3o e Posicionamento do Seletor de Agentes no Google Antigravity",
+      "_origin": "ast",
+      "community": 28,
+      "community_name": "Restaura\u00e7\u00e3o e Posicionamento do Seletor de Agentes no Google Antigravity",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "restauracao e posicionamento do seletor de agentes no google antigravity",
+      "source_file": "docs/AGENT_SELECTOR_RESTORATION.md",
       "source_location": "L1"
     },
     {
@@ -10166,52 +10214,88 @@
       "source_location": "L892"
     },
     {
-      "id": "docs_architecture_1_camada_de_configura\u00e7\u00e3o_do_usu\u00e1rio_config_json",
-      "label": "1. Camada de Configura\u00e7\u00e3o do Usu\u00e1rio (`config.json`)",
+      "id": "docs_shell_utilities_11_setups_multi_painel_recomendados",
+      "label": "11. Setups Multi-Painel Recomendados",
       "_origin": "ast",
       "community": 39,
-      "community_name": "\ud83d\udd04 Motor de Tripla Sincroniza\u00e7\u00e3o (Tri-Sync)",
+      "community_name": "11. Setups Multi-Painel Recomendados",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "1. camada de configuracao do usuario (`config.json`)",
-      "source_file": "docs/ARCHITECTURE.md",
-      "source_location": "L54"
+      "norm_label": "11. setups multi-painel recomendados",
+      "source_file": "docs/SHELL_UTILITIES.md",
+      "source_location": "L414"
     },
     {
-      "id": "docs_architecture_2_camada_do_language_server_antigravity_state_pbtxt",
-      "label": "2. Camada do Language Server (`antigravity_state.pbtxt`)",
+      "id": "docs_shell_utilities_setup_1_telemetria_clima_noturno",
+      "label": "\ud83c\udf1f Setup 1: Telemetria & Clima Noturno",
       "_origin": "ast",
       "community": 39,
-      "community_name": "\ud83d\udd04 Motor de Tripla Sincroniza\u00e7\u00e3o (Tri-Sync)",
+      "community_name": "11. Setups Multi-Painel Recomendados",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "2. camada do language server (`antigravity_state.pbtxt`)",
-      "source_file": "docs/ARCHITECTURE.md",
-      "source_location": "L71"
+      "norm_label": "\ud83c\udf1f setup 1: telemetria & clima noturno",
+      "source_file": "docs/SHELL_UTILITIES.md",
+      "source_location": "L418"
     },
     {
-      "id": "docs_architecture_3_camada_de_inje\u00e7\u00e3o_em_tempo_real_cdp",
-      "label": "3. Camada de Inje\u00e7\u00e3o em Tempo Real (CDP)",
+      "id": "docs_shell_utilities_setup_2_f\u00edsica_de_part\u00edculas_geometria_3d",
+      "label": "\ud83c\udf00 Setup 2: F\u00edsica de Part\u00edculas & Geometria 3D",
       "_origin": "ast",
       "community": 39,
-      "community_name": "\ud83d\udd04 Motor de Tripla Sincroniza\u00e7\u00e3o (Tri-Sync)",
+      "community_name": "11. Setups Multi-Painel Recomendados",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "3. camada de injecao em tempo real (cdp)",
-      "source_file": "docs/ARCHITECTURE.md",
-      "source_location": "L75"
+      "norm_label": "\ud83c\udf00 setup 2: fisica de particulas & geometria 3d",
+      "source_file": "docs/SHELL_UTILITIES.md",
+      "source_location": "L423"
     },
     {
-      "id": "docs_architecture_motor_de_tripla_sincroniza\u00e7\u00e3o_tri_sync",
-      "label": "\ud83d\udd04 Motor de Tripla Sincroniza\u00e7\u00e3o (Tri-Sync)",
+      "id": "docs_shell_utilities_setup_3_retr\u00f4_nost\u00e1lgico_fluidos",
+      "label": "\ud83d\udd79\ufe0f Setup 3: Retr\u00f4 Nost\u00e1lgico & Fluidos",
       "_origin": "ast",
       "community": 39,
-      "community_name": "\ud83d\udd04 Motor de Tripla Sincroniza\u00e7\u00e3o (Tri-Sync)",
+      "community_name": "11. Setups Multi-Painel Recomendados",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "\ud83d\udd04 motor de tripla sincronizacao (tri-sync)",
-      "source_file": "docs/ARCHITECTURE.md",
-      "source_location": "L50"
+      "norm_label": "\ud83d\udd79\ufe0f setup 3: retro nostalgico & fluidos",
+      "source_file": "docs/SHELL_UTILITIES.md",
+      "source_location": "L428"
+    },
+    {
+      "id": "docs_shell_utilities_setup_4_hacker_monocrom\u00e1tico_puro",
+      "label": "\ud83d\udda4 Setup 4: Hacker Monocrom\u00e1tico Puro",
+      "_origin": "ast",
+      "community": 39,
+      "community_name": "11. Setups Multi-Painel Recomendados",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "\ud83d\udda4 setup 4: hacker monocromatico puro",
+      "source_file": "docs/SHELL_UTILITIES.md",
+      "source_location": "L433"
+    },
+    {
+      "id": "docs_shell_utilities_setup_5_observat\u00f3rio_c\u00f3smico_gravidade_zero",
+      "label": "\ud83c\udf0c Setup 5: Observat\u00f3rio C\u00f3smico & Gravidade Zero",
+      "_origin": "ast",
+      "community": 39,
+      "community_name": "11. Setups Multi-Painel Recomendados",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "\ud83c\udf0c setup 5: observatorio cosmico & gravidade zero",
+      "source_file": "docs/SHELL_UTILITIES.md",
+      "source_location": "L438"
+    },
+    {
+      "id": "docs_shell_utilities_setup_6_su\u00edte_de_alta_performance_rust",
+      "label": "\u26a1 Setup 6: Su\u00edte de Alta Performance Rust",
+      "_origin": "ast",
+      "community": 39,
+      "community_name": "11. Setups Multi-Painel Recomendados",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "\u26a1 setup 6: suite de alta performance rust",
+      "source_file": "docs/SHELL_UTILITIES.md",
+      "source_location": "L443"
     },
     {
       "id": "tests_test_theme_changer",
@@ -10346,52 +10430,52 @@
       "source_location": "L96"
     },
     {
-      "id": "docs_architecture_1_inje\u00e7\u00e3o_de_fontes_web_via_google_fonts",
-      "label": "1. Inje\u00e7\u00e3o de Fontes Web via Google Fonts",
+      "id": "docs_agent_selector_restoration_3_1_elimina\u00e7\u00e3o_do_seletor_turbo",
+      "label": "3.1 Elimina\u00e7\u00e3o do Seletor Turbo",
       "_origin": "ast",
       "community": 40,
-      "community_name": "\ud83d\udd24 Mecanismo de Tipografia com Ligaduras de C\u00f3digo",
+      "community_name": "3. Solu\u00e7\u00e3o Definitiva (Patch Cir\u00fargico no Electron)",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "1. injecao de fontes web via google fonts",
-      "source_file": "docs/ARCHITECTURE.md",
-      "source_location": "L135"
+      "norm_label": "3.1 eliminacao do seletor turbo",
+      "source_file": "docs/AGENT_SELECTOR_RESTORATION.md",
+      "source_location": "L55"
     },
     {
-      "id": "docs_architecture_2_ativa\u00e7\u00e3o_for\u00e7ada_de_ligaduras",
-      "label": "2. Ativa\u00e7\u00e3o For\u00e7ada de Ligaduras",
+      "id": "docs_agent_selector_restoration_3_2_realoca\u00e7\u00e3o_do_seletor_de_agentes_para_a_barra_geral_de_chat",
+      "label": "3.2 Realoca\u00e7\u00e3o do Seletor de Agentes para a Barra Geral de Chat",
       "_origin": "ast",
       "community": 40,
-      "community_name": "\ud83d\udd24 Mecanismo de Tipografia com Ligaduras de C\u00f3digo",
+      "community_name": "3. Solu\u00e7\u00e3o Definitiva (Patch Cir\u00fargico no Electron)",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "2. ativacao forcada de ligaduras",
-      "source_file": "docs/ARCHITECTURE.md",
-      "source_location": "L138"
+      "norm_label": "3.2 realocacao do seletor de agentes para a barra geral de chat",
+      "source_file": "docs/AGENT_SELECTOR_RESTORATION.md",
+      "source_location": "L67"
     },
     {
-      "id": "docs_architecture_3_escopos_de_aplica\u00e7\u00e3o_dual_scope",
-      "label": "3. Escopos de Aplica\u00e7\u00e3o (Dual-Scope)",
+      "id": "docs_agent_selector_restoration_3_3_habilita\u00e7\u00e3o_permanente_do_devtools",
+      "label": "3.3 Habilita\u00e7\u00e3o Permanente do DevTools",
       "_origin": "ast",
       "community": 40,
-      "community_name": "\ud83d\udd24 Mecanismo de Tipografia com Ligaduras de C\u00f3digo",
+      "community_name": "3. Solu\u00e7\u00e3o Definitiva (Patch Cir\u00fargico no Electron)",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "3. escopos de aplicacao (dual-scope)",
-      "source_file": "docs/ARCHITECTURE.md",
-      "source_location": "L146"
+      "norm_label": "3.3 habilitacao permanente do devtools",
+      "source_file": "docs/AGENT_SELECTOR_RESTORATION.md",
+      "source_location": "L76"
     },
     {
-      "id": "docs_architecture_mecanismo_de_tipografia_com_ligaduras_de_c\u00f3digo",
-      "label": "\ud83d\udd24 Mecanismo de Tipografia com Ligaduras de C\u00f3digo",
+      "id": "docs_agent_selector_restoration_3_solu\u00e7\u00e3o_definitiva_patch_cir\u00fargico_no_electron",
+      "label": "3. Solu\u00e7\u00e3o Definitiva (Patch Cir\u00fargico no Electron)",
       "_origin": "ast",
       "community": 40,
-      "community_name": "\ud83d\udd24 Mecanismo de Tipografia com Ligaduras de C\u00f3digo",
+      "community_name": "3. Solu\u00e7\u00e3o Definitiva (Patch Cir\u00fargico no Electron)",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "\ud83d\udd24 mecanismo de tipografia com ligaduras de codigo",
-      "source_file": "docs/ARCHITECTURE.md",
-      "source_location": "L131"
+      "norm_label": "3. solucao definitiva (patch cirurgico no electron)",
+      "source_file": "docs/AGENT_SELECTOR_RESTORATION.md",
+      "source_location": "L51"
     },
     {
       "id": "docs_agent_guide_1_inicializa\u00e7\u00e3o_integrada_init",
@@ -10490,100 +10574,76 @@
       "source_location": "L54"
     },
     {
-      "id": "readme_1_modos_de_destino_flex\u00edveis",
-      "label": "\ud83c\udfaf 1. Modos de Destino Flex\u00edveis",
+      "id": "docs_shell_utilities_3_lavat_simulador_f\u00edsico_de_metaballs_lava_lamp",
+      "label": "3. lavat \u2014 Simulador F\u00edsico de Metaballs / Lava Lamp",
       "_origin": "ast",
       "community": 44,
-      "community_name": "\u26a1 Agendador & Fila de Mensagens Aut\u00f4noma",
+      "community_name": "3. lavat \u2014 Simulador F\u00edsico de Metaballs / Lava Lamp",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "\ud83c\udfaf 1. modos de destino flexiveis",
-      "source_file": "README.md",
-      "source_location": "L94"
+      "norm_label": "3. lavat \u2014 simulador fisico de metaballs / lava lamp",
+      "source_file": "docs/SHELL_UTILITIES.md",
+      "source_location": "L104"
     },
     {
-      "id": "readme_2_gatilhos_de_execu\u00e7\u00e3o_inteligentes",
-      "label": "\u23f1\ufe0f 2. Gatilhos de Execu\u00e7\u00e3o Inteligentes",
+      "id": "docs_shell_utilities_controles_atalhos_em_tempo_real_138",
+      "label": "Controles & Atalhos em Tempo Real:",
       "_origin": "ast",
       "community": 44,
-      "community_name": "\u26a1 Agendador & Fila de Mensagens Aut\u00f4noma",
+      "community_name": "3. lavat \u2014 Simulador F\u00edsico de Metaballs / Lava Lamp",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "\u23f1\ufe0f 2. gatilhos de execucao inteligentes",
-      "source_file": "README.md",
-      "source_location": "L102"
+      "norm_label": "controles & atalhos em tempo real:",
+      "source_file": "docs/SHELL_UTILITIES.md",
+      "source_location": "L138"
     },
     {
-      "id": "readme_3_anexos_universais_de_contexto",
-      "label": "\ud83d\udcce 3. Anexos Universais de Contexto",
+      "id": "docs_shell_utilities_exemplos_pr\u00e1ticos_de_linha_de_comando_111",
+      "label": "Exemplos Pr\u00e1ticos de Linha de Comando:",
       "_origin": "ast",
       "community": 44,
-      "community_name": "\u26a1 Agendador & Fila de Mensagens Aut\u00f4noma",
+      "community_name": "3. lavat \u2014 Simulador F\u00edsico de Metaballs / Lava Lamp",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "\ud83d\udcce 3. anexos universais de contexto",
-      "source_file": "README.md",
-      "source_location": "L108"
+      "norm_label": "exemplos praticos de linha de comando:",
+      "source_file": "docs/SHELL_UTILITIES.md",
+      "source_location": "L111"
     },
     {
-      "id": "readme_agendador_fila_de_mensagens_aut\u00f4noma",
-      "label": "\u26a1 Agendador & Fila de Mensagens Aut\u00f4noma",
-      "_origin": "ast",
-      "community": 44,
-      "community_name": "\u26a1 Agendador & Fila de Mensagens Aut\u00f4noma",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "\u26a1 agendador & fila de mensagens autonoma",
-      "source_file": "README.md",
-      "source_location": "L90"
-    },
-    {
-      "id": "readme_1_temas_full_monocrom\u00e1ticos_6_op\u00e7\u00f5es",
-      "label": "\u26a1 1. Temas Full Monocrom\u00e1ticos (6 Op\u00e7\u00f5es)",
+      "id": "docs_shell_utilities_5_tty_clock_rel\u00f3gio_digital_ncurses_de_alta_precis\u00e3o",
+      "label": "5. tty-clock \u2014 Rel\u00f3gio Digital ncurses de Alta Precis\u00e3o",
       "_origin": "ast",
       "community": 49,
-      "community_name": "\ud83c\udfa8 Cat\u00e1logo de 31 Temas de Elite",
+      "community_name": "5. tty-clock \u2014 Rel\u00f3gio Digital ncurses de Alta Precis\u00e3o",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "\u26a1 1. temas full monocromaticos (6 opcoes)",
-      "source_file": "README.md",
-      "source_location": "L168"
+      "norm_label": "5. tty-clock \u2014 relogio digital ncurses de alta precisao",
+      "source_file": "docs/SHELL_UTILITIES.md",
+      "source_location": "L187"
     },
     {
-      "id": "readme_2_temas_dark_velvet_tinted_11_op\u00e7\u00f5es",
-      "label": "\ud83c\udf19 2. Temas Dark Velvet Tinted (11 Op\u00e7\u00f5es)",
+      "id": "docs_shell_utilities_controles_atalhos_em_tempo_real_218",
+      "label": "Controles & Atalhos em Tempo Real:",
       "_origin": "ast",
       "community": 49,
-      "community_name": "\ud83c\udfa8 Cat\u00e1logo de 31 Temas de Elite",
+      "community_name": "5. tty-clock \u2014 Rel\u00f3gio Digital ncurses de Alta Precis\u00e3o",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "\ud83c\udf19 2. temas dark velvet tinted (11 opcoes)",
-      "source_file": "README.md",
-      "source_location": "L178"
+      "norm_label": "controles & atalhos em tempo real:",
+      "source_file": "docs/SHELL_UTILITIES.md",
+      "source_location": "L218"
     },
     {
-      "id": "readme_3_temas_light_luminary_14_op\u00e7\u00f5es",
-      "label": "\u2600\ufe0f 3. Temas Light Luminary (14 Op\u00e7\u00f5es)",
+      "id": "docs_shell_utilities_exemplos_pr\u00e1ticos_de_linha_de_comando_194",
+      "label": "Exemplos Pr\u00e1ticos de Linha de Comando:",
       "_origin": "ast",
       "community": 49,
-      "community_name": "\ud83c\udfa8 Cat\u00e1logo de 31 Temas de Elite",
+      "community_name": "5. tty-clock \u2014 Rel\u00f3gio Digital ncurses de Alta Precis\u00e3o",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "\u2600\ufe0f 3. temas light luminary (14 opcoes)",
-      "source_file": "README.md",
-      "source_location": "L193"
-    },
-    {
-      "id": "readme_cat\u00e1logo_de_31_temas_de_elite",
-      "label": "\ud83c\udfa8 Cat\u00e1logo de 31 Temas de Elite",
-      "_origin": "ast",
-      "community": 49,
-      "community_name": "\ud83c\udfa8 Cat\u00e1logo de 31 Temas de Elite",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "\ud83c\udfa8 catalogo de 31 temas de elite",
-      "source_file": "README.md",
-      "source_location": "L166"
+      "norm_label": "exemplos praticos de linha de comando:",
+      "source_file": "docs/SHELL_UTILITIES.md",
+      "source_location": "L194"
     },
     {
       "id": "docs_api_reference",
@@ -10943,7 +11003,91 @@
       "node_kind": "heading",
       "norm_label": "1. inicializacao integrada em 1 clique",
       "source_file": "README.md",
-      "source_location": "L73"
+      "source_location": "L74"
+    },
+    {
+      "id": "readme_1_modos_de_destino_flex\u00edveis",
+      "label": "\ud83c\udfaf 1. Modos de Destino Flex\u00edveis",
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "\ud83c\udf4f Google Antigravity \u2014 Theme Studio & Font Center",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "\ud83c\udfaf 1. modos de destino flexiveis",
+      "source_file": "README.md",
+      "source_location": "L95"
+    },
+    {
+      "id": "readme_1_temas_full_monocrom\u00e1ticos_6_op\u00e7\u00f5es",
+      "label": "\u26a1 1. Temas Full Monocrom\u00e1ticos (6 Op\u00e7\u00f5es)",
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "\ud83c\udf4f Google Antigravity \u2014 Theme Studio & Font Center",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "\u26a1 1. temas full monocromaticos (6 opcoes)",
+      "source_file": "README.md",
+      "source_location": "L169"
+    },
+    {
+      "id": "readme_2_gatilhos_de_execu\u00e7\u00e3o_inteligentes",
+      "label": "\u23f1\ufe0f 2. Gatilhos de Execu\u00e7\u00e3o Inteligentes",
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "\ud83c\udf4f Google Antigravity \u2014 Theme Studio & Font Center",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "\u23f1\ufe0f 2. gatilhos de execucao inteligentes",
+      "source_file": "README.md",
+      "source_location": "L103"
+    },
+    {
+      "id": "readme_2_temas_dark_velvet_tinted_11_op\u00e7\u00f5es",
+      "label": "\ud83c\udf19 2. Temas Dark Velvet Tinted (11 Op\u00e7\u00f5es)",
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "\ud83c\udf4f Google Antigravity \u2014 Theme Studio & Font Center",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "\ud83c\udf19 2. temas dark velvet tinted (11 opcoes)",
+      "source_file": "README.md",
+      "source_location": "L179"
+    },
+    {
+      "id": "readme_3_anexos_universais_de_contexto",
+      "label": "\ud83d\udcce 3. Anexos Universais de Contexto",
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "\ud83c\udf4f Google Antigravity \u2014 Theme Studio & Font Center",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "\ud83d\udcce 3. anexos universais de contexto",
+      "source_file": "README.md",
+      "source_location": "L109"
+    },
+    {
+      "id": "readme_3_temas_light_luminary_14_op\u00e7\u00f5es",
+      "label": "\u2600\ufe0f 3. Temas Light Luminary (14 Op\u00e7\u00f5es)",
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "\ud83c\udf4f Google Antigravity \u2014 Theme Studio & Font Center",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "\u2600\ufe0f 3. temas light luminary (14 opcoes)",
+      "source_file": "README.md",
+      "source_location": "L194"
+    },
+    {
+      "id": "readme_agendador_fila_de_mensagens_aut\u00f4noma",
+      "label": "\u26a1 Agendador & Fila de Mensagens Aut\u00f4noma",
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "\ud83c\udf4f Google Antigravity \u2014 Theme Studio & Font Center",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "\u26a1 agendador & fila de mensagens autonoma",
+      "source_file": "README.md",
+      "source_location": "L91"
     },
     {
       "id": "readme_arquitetura_t\u00e9cnica",
@@ -10955,7 +11099,7 @@
       "node_kind": "heading",
       "norm_label": "\ud83c\udfdb\ufe0f arquitetura tecnica",
       "source_file": "README.md",
-      "source_location": "L258"
+      "source_location": "L259"
     },
     {
       "id": "readme_cat\u00e1logo_de_13_fontes_com_ligaduras",
@@ -10967,7 +11111,19 @@
       "node_kind": "heading",
       "norm_label": "\ud83d\udd24 catalogo de 13 fontes com ligaduras",
       "source_file": "README.md",
-      "source_location": "L213"
+      "source_location": "L214"
+    },
+    {
+      "id": "readme_cat\u00e1logo_de_31_temas_de_elite",
+      "label": "\ud83c\udfa8 Cat\u00e1logo de 31 Temas de Elite",
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "\ud83c\udf4f Google Antigravity \u2014 Theme Studio & Font Center",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "\ud83c\udfa8 catalogo de 31 temas de elite",
+      "source_file": "README.md",
+      "source_location": "L167"
     },
     {
       "id": "readme_central_de_documenta\u00e7\u00e3o_shell_macos_integrada",
@@ -10979,7 +11135,7 @@
       "node_kind": "heading",
       "norm_label": "\ud83d\udcbb central de documentacao shell macos integrada",
       "source_file": "README.md",
-      "source_location": "L282"
+      "source_location": "L283"
     },
     {
       "id": "readme_comandos_do_agente_theme_changer",
@@ -10991,7 +11147,7 @@
       "node_kind": "heading",
       "norm_label": "\ud83e\udd16 comandos do agente theme changer",
       "source_file": "README.md",
-      "source_location": "L129"
+      "source_location": "L130"
     },
     {
       "id": "readme_destaques_diferenciais",
@@ -11003,7 +11159,7 @@
       "node_kind": "heading",
       "norm_label": "\u2728 destaques & diferenciais",
       "source_file": "README.md",
-      "source_location": "L34"
+      "source_location": "L35"
     },
     {
       "id": "readme_engine_de_backgrounds_procedurais_webgl_ogl_js",
@@ -11015,7 +11171,7 @@
       "node_kind": "heading",
       "norm_label": "\ud83d\udc8e engine de backgrounds procedurais webgl (ogl.js)",
       "source_file": "README.md",
-      "source_location": "L120"
+      "source_location": "L121"
     },
     {
       "id": "readme_google_antigravity_theme_studio_font_center",
@@ -11051,7 +11207,7 @@
       "node_kind": "heading",
       "norm_label": "\ud83d\udce6 instalacao automatizada",
       "source_file": "README.md",
-      "source_location": "L148"
+      "source_location": "L149"
     },
     {
       "id": "readme_in\u00edcio_r\u00e1pido",
@@ -11063,7 +11219,7 @@
       "node_kind": "heading",
       "norm_label": "\ud83d\ude80 inicio rapido",
       "source_file": "README.md",
-      "source_location": "L71"
+      "source_location": "L72"
     },
     {
       "id": "readme_licen\u00e7a",
@@ -11075,7 +11231,7 @@
       "node_kind": "heading",
       "norm_label": "\ud83d\udcc4 licenca",
       "source_file": "README.md",
-      "source_location": "L304"
+      "source_location": "L305"
     },
     {
       "id": "readme_uso_via_linha_de_comando_cli",
@@ -11087,7 +11243,7 @@
       "node_kind": "heading",
       "norm_label": "\ud83d\udda5\ufe0f uso via linha de comando (cli)",
       "source_file": "README.md",
-      "source_location": "L233"
+      "source_location": "L234"
     },
     {
       "id": "scripts_theme_server",
@@ -11352,6 +11508,53 @@
       "norm_label": "executa o envio real da mensagem agendada usando o cli nativo agentapi do...",
       "source_file": "theme_server.py",
       "source_location": "L721"
+    },
+    {
+      "id": "scripts_apply_color_conf_feature",
+      "label": "apply_color_conf_feature.py",
+      "_origin": "ast",
+      "community": 84,
+      "community_name": "apply_color_conf_feature.py",
+      "file_type": "code",
+      "norm_label": "apply_color_conf_feature.py",
+      "source_file": "scripts/apply_color_conf_feature.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "docs_shell_utilities_7_tarts_su\u00edte_de_screensavers_em_rust_braille_canvas",
+      "label": "7. tarts \u2014 Su\u00edte de Screensavers em Rust (Braille Canvas)",
+      "_origin": "ast",
+      "community": 86,
+      "community_name": "7. tarts \u2014 Su\u00edte de Screensavers em Rust (Braille Canvas)",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "7. tarts \u2014 suite de screensavers em rust (braille canvas)",
+      "source_file": "docs/SHELL_UTILITIES.md",
+      "source_location": "L264"
+    },
+    {
+      "id": "docs_shell_utilities_cat\u00e1logo_completo_dos_12_efeitos",
+      "label": "Cat\u00e1logo Completo dos 12 Efeitos:",
+      "_origin": "ast",
+      "community": 86,
+      "community_name": "7. tarts \u2014 Su\u00edte de Screensavers em Rust (Braille Canvas)",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "catalogo completo dos 12 efeitos:",
+      "source_file": "docs/SHELL_UTILITIES.md",
+      "source_location": "L286"
+    },
+    {
+      "id": "docs_shell_utilities_comandos_de_destaque",
+      "label": "Comandos de Destaque:",
+      "_origin": "ast",
+      "community": 86,
+      "community_name": "7. tarts \u2014 Su\u00edte de Screensavers em Rust (Braille Canvas)",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "comandos de destaque:",
+      "source_file": "docs/SHELL_UTILITIES.md",
+      "source_location": "L271"
     },
     {
       "id": "agents_theme_changer",
@@ -17053,7 +17256,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "theme_server.py",
-      "source_location": "L1819",
+      "source_location": "L1860",
       "weight": 1.0
     },
     {
@@ -17065,7 +17268,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "theme_server.py",
-      "source_location": "L1820",
+      "source_location": "L1861",
       "weight": 1.0
     },
     {
@@ -17101,7 +17304,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "theme_server.py",
-      "source_location": "L1332",
+      "source_location": "L1357",
       "weight": 1.0
     },
     {
@@ -17113,7 +17316,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "theme_server.py",
-      "source_location": "L1333",
+      "source_location": "L1358",
       "weight": 1.0
     },
     {
@@ -17125,7 +17328,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "theme_server.py",
-      "source_location": "L1344",
+      "source_location": "L1369",
       "weight": 1.0
     },
     {
@@ -17137,7 +17340,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "theme_server.py",
-      "source_location": "L1356",
+      "source_location": "L1381",
       "weight": 1.0
     },
     {
@@ -17149,7 +17352,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "theme_server.py",
-      "source_location": "L1364",
+      "source_location": "L1389",
       "weight": 1.0
     },
     {
@@ -17161,7 +17364,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "theme_server.py",
-      "source_location": "L1395",
+      "source_location": "L1420",
       "weight": 1.0
     },
     {
@@ -17173,7 +17376,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "theme_server.py",
-      "source_location": "L1429",
+      "source_location": "L1454",
       "weight": 1.0
     },
     {
@@ -17209,7 +17412,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "theme_server.py",
-      "source_location": "L1461",
+      "source_location": "L1486",
       "weight": 1.0
     },
     {
@@ -17221,7 +17424,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "theme_server.py",
-      "source_location": "L1474",
+      "source_location": "L1499",
       "weight": 1.0
     },
     {
@@ -17233,7 +17436,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "theme_server.py",
-      "source_location": "L1482",
+      "source_location": "L1507",
       "weight": 1.0
     },
     {
@@ -17245,7 +17448,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "theme_server.py",
-      "source_location": "L1508",
+      "source_location": "L1533",
       "weight": 1.0
     },
     {
@@ -17257,7 +17460,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "theme_server.py",
-      "source_location": "L1523",
+      "source_location": "L1548",
       "weight": 1.0
     },
     {
@@ -17269,7 +17472,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "theme_server.py",
-      "source_location": "L1537",
+      "source_location": "L1562",
       "weight": 1.0
     },
     {
@@ -17281,7 +17484,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "theme_server.py",
-      "source_location": "L1552",
+      "source_location": "L1577",
       "weight": 1.0
     },
     {
@@ -17293,7 +17496,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "theme_server.py",
-      "source_location": "L1569",
+      "source_location": "L1594",
       "weight": 1.0
     },
     {
@@ -17305,7 +17508,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "theme_server.py",
-      "source_location": "L1581",
+      "source_location": "L1606",
       "weight": 1.0
     },
     {
@@ -17317,7 +17520,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "theme_server.py",
-      "source_location": "L1630",
+      "source_location": "L1655",
       "weight": 1.0
     },
     {
@@ -17329,7 +17532,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "theme_server.py",
-      "source_location": "L1660",
+      "source_location": "L1685",
       "weight": 1.0
     },
     {
@@ -17341,7 +17544,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "theme_server.py",
-      "source_location": "L1662",
+      "source_location": "L1687",
       "weight": 1.0
     },
     {
@@ -17353,7 +17556,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "theme_server.py",
-      "source_location": "L1714",
+      "source_location": "L1755",
       "weight": 1.0
     },
     {
@@ -22949,6 +23152,160 @@
       "weight": 1.0
     },
     {
+      "source": "docs_agent_selector_restoration",
+      "target": "docs_agent_selector_restoration_restaura\u00e7\u00e3o_e_posicionamento_do_seletor_de_agentes_no_google_antigravity",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/AGENT_SELECTOR_RESTORATION.md",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_agent_selector_restoration_2_diagn\u00f3stico_t\u00e9cnico_engenharia_reversa",
+      "target": "docs_agent_selector_restoration_2_1_estrutura_do_frontend",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/AGENT_SELECTOR_RESTORATION.md",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_agent_selector_restoration_2_diagn\u00f3stico_t\u00e9cnico_engenharia_reversa",
+      "target": "docs_agent_selector_restoration_2_2_an\u00e1lise_do_react_fiber_e_\u00e1rvore_de_componentes",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/AGENT_SELECTOR_RESTORATION.md",
+      "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_agent_selector_restoration_3_solu\u00e7\u00e3o_definitiva_patch_cir\u00fargico_no_electron",
+      "target": "docs_agent_selector_restoration_3_1_elimina\u00e7\u00e3o_do_seletor_turbo",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/AGENT_SELECTOR_RESTORATION.md",
+      "source_location": "L55",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_agent_selector_restoration_3_solu\u00e7\u00e3o_definitiva_patch_cir\u00fargico_no_electron",
+      "target": "docs_agent_selector_restoration_3_2_realoca\u00e7\u00e3o_do_seletor_de_agentes_para_a_barra_geral_de_chat",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/AGENT_SELECTOR_RESTORATION.md",
+      "source_location": "L67",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_agent_selector_restoration_3_solu\u00e7\u00e3o_definitiva_patch_cir\u00fargico_no_electron",
+      "target": "docs_agent_selector_restoration_3_3_habilita\u00e7\u00e3o_permanente_do_devtools",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/AGENT_SELECTOR_RESTORATION.md",
+      "source_location": "L76",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_agent_selector_restoration_4_procedimento_de_empacotamento_e_manuten\u00e7\u00e3o",
+      "target": "docs_agent_selector_restoration_extra\u00e7\u00e3o",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/AGENT_SELECTOR_RESTORATION.md",
+      "source_location": "L87",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_agent_selector_restoration_4_procedimento_de_empacotamento_e_manuten\u00e7\u00e3o",
+      "target": "docs_agent_selector_restoration_empacotamento_com_preserva\u00e7\u00e3o_de_bin\u00e1rios_unpacked",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/AGENT_SELECTOR_RESTORATION.md",
+      "source_location": "L92",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_agent_selector_restoration_4_procedimento_de_empacotamento_e_manuten\u00e7\u00e3o",
+      "target": "docs_agent_selector_restoration_re_assinatura_de_c\u00f3digo_macos",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/AGENT_SELECTOR_RESTORATION.md",
+      "source_location": "L97",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_agent_selector_restoration_restaura\u00e7\u00e3o_e_posicionamento_do_seletor_de_agentes_no_google_antigravity",
+      "target": "docs_agent_selector_restoration_5_verifica\u00e7\u00e3o_visual",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/AGENT_SELECTOR_RESTORATION.md",
+      "source_location": "L104",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_agent_selector_restoration_restaura\u00e7\u00e3o_e_posicionamento_do_seletor_de_agentes_no_google_antigravity",
+      "target": "docs_agent_selector_restoration_2_diagn\u00f3stico_t\u00e9cnico_engenharia_reversa",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/AGENT_SELECTOR_RESTORATION.md",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_agent_selector_restoration_restaura\u00e7\u00e3o_e_posicionamento_do_seletor_de_agentes_no_google_antigravity",
+      "target": "docs_agent_selector_restoration_3_solu\u00e7\u00e3o_definitiva_patch_cir\u00fargico_no_electron",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/AGENT_SELECTOR_RESTORATION.md",
+      "source_location": "L51",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_agent_selector_restoration_restaura\u00e7\u00e3o_e_posicionamento_do_seletor_de_agentes_no_google_antigravity",
+      "target": "docs_agent_selector_restoration_1_contexto_do_problema",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/AGENT_SELECTOR_RESTORATION.md",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_agent_selector_restoration_restaura\u00e7\u00e3o_e_posicionamento_do_seletor_de_agentes_no_google_antigravity",
+      "target": "docs_agent_selector_restoration_4_procedimento_de_empacotamento_e_manuten\u00e7\u00e3o",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/AGENT_SELECTOR_RESTORATION.md",
+      "source_location": "L83",
+      "weight": 1.0
+    },
+    {
       "source": "docs_api_reference",
       "target": "docs_api_reference_refer\u00eancia_da_api_rest_theme_studio_server",
       "relation": "contains",
@@ -27334,7 +27691,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "README.md",
-      "source_location": "L102",
+      "source_location": "L103",
       "weight": 1.0
     },
     {
@@ -27345,7 +27702,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "README.md",
-      "source_location": "L108",
+      "source_location": "L109",
       "weight": 1.0
     },
     {
@@ -27356,7 +27713,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "README.md",
-      "source_location": "L94",
+      "source_location": "L95",
       "weight": 1.0
     },
     {
@@ -27367,7 +27724,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "README.md",
-      "source_location": "L168",
+      "source_location": "L169",
       "weight": 1.0
     },
     {
@@ -27378,7 +27735,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "README.md",
-      "source_location": "L178",
+      "source_location": "L179",
       "weight": 1.0
     },
     {
@@ -27389,7 +27746,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "README.md",
-      "source_location": "L193",
+      "source_location": "L194",
       "weight": 1.0
     },
     {
@@ -27400,7 +27757,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "README.md",
-      "source_location": "L120",
+      "source_location": "L121",
       "weight": 1.0
     },
     {
@@ -27411,7 +27768,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "README.md",
-      "source_location": "L129",
+      "source_location": "L130",
       "weight": 1.0
     },
     {
@@ -27422,7 +27779,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "README.md",
-      "source_location": "L148",
+      "source_location": "L149",
       "weight": 1.0
     },
     {
@@ -27433,7 +27790,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "README.md",
-      "source_location": "L166",
+      "source_location": "L167",
       "weight": 1.0
     },
     {
@@ -27444,7 +27801,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "README.md",
-      "source_location": "L213",
+      "source_location": "L214",
       "weight": 1.0
     },
     {
@@ -27466,7 +27823,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "README.md",
-      "source_location": "L233",
+      "source_location": "L234",
       "weight": 1.0
     },
     {
@@ -27477,7 +27834,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "README.md",
-      "source_location": "L258",
+      "source_location": "L259",
       "weight": 1.0
     },
     {
@@ -27488,7 +27845,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "README.md",
-      "source_location": "L282",
+      "source_location": "L283",
       "weight": 1.0
     },
     {
@@ -27499,7 +27856,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "README.md",
-      "source_location": "L304",
+      "source_location": "L305",
       "weight": 1.0
     },
     {
@@ -27510,7 +27867,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "README.md",
-      "source_location": "L34",
+      "source_location": "L35",
       "weight": 1.0
     },
     {
@@ -27521,7 +27878,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "README.md",
-      "source_location": "L71",
+      "source_location": "L72",
       "weight": 1.0
     },
     {
@@ -27532,7 +27889,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "README.md",
-      "source_location": "L90",
+      "source_location": "L91",
       "weight": 1.0
     },
     {
@@ -27543,7 +27900,18 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "README.md",
-      "source_location": "L73",
+      "source_location": "L74",
+      "weight": 1.0
+    },
+    {
+      "source": "scripts_apply_color_conf_feature",
+      "target": "scripts_apply_color_conf_feature_update_html_file",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "scripts/apply_color_conf_feature.py",
+      "source_location": "L4",
       "weight": 1.0
     },
     {
@@ -28258,7 +28626,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "theme_server.py",
-      "source_location": "L1792",
+      "source_location": "L1833",
       "weight": 1.0
     },
     {
@@ -28269,7 +28637,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "theme_server.py",
-      "source_location": "L1818",
+      "source_location": "L1859",
       "weight": 1.0
     },
     {
@@ -32174,7 +32542,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "theme_server.py",
-      "source_location": "L1442",
+      "source_location": "L1467",
       "weight": 1.0
     },
     {
@@ -32619,7 +32987,7 @@
     },
     {
       "source": "readme",
-      "target": "docs_architecture",
+      "target": "docs_agent_selector_restoration",
       "relation": "references",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -32630,7 +32998,7 @@
     },
     {
       "source": "readme",
-      "target": "docs_api_reference",
+      "target": "docs_architecture",
       "relation": "references",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -32641,13 +33009,24 @@
     },
     {
       "source": "readme",
-      "target": "docs_shell_utilities",
+      "target": "docs_api_reference",
       "relation": "references",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "README.md",
       "source_location": "L30",
+      "weight": 1.0
+    },
+    {
+      "source": "readme",
+      "target": "docs_shell_utilities",
+      "relation": "references",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md",
+      "source_location": "L31",
       "weight": 1.0
     },
     {
@@ -33227,5 +33606,6 @@
       "weight": 1.0
     }
   ],
-  "hyperedges": []
+  "hyperedges": [],
+  "built_at_commit": "ce43d20992643bbeaa8ca3ed3b5a2ffd3fdb8ea5"
 }

@@ -25,6 +25,7 @@ Alterne instantaneamente entre **31 temas de elite** e **13 fontes de código co
 Para um mergulho profundo em cada faceta da solução, consulte nossos manuais dedicados:
 
 - 🤖 **[Guia do Agente Autônomo (AGENT_GUIDE.md)](docs/AGENT_GUIDE.md)**: Documentação completa do agente `@theme-changer`, gramática de comandos, políticas de execução, manifesto YAML e integração com o Antigravity 2.0.
+- 🎯 **[Restauração do Seletor de Agentes & Remoção do Turbo (AGENT_SELECTOR_RESTORATION.md)](docs/AGENT_SELECTOR_RESTORATION.md)**: Engenharia reversa completa da UI do Antigravity, diagnóstico da tela preta, remoção permanente do seletor Turbo e posicionamento do Seletor de Agentes nativo dentro da barra de chat.
 - 🏛️ **[Arquitetura do Sistema (ARCHITECTURE.md)](docs/ARCHITECTURE.md)**: Detalhamento do motor Tri-Sync, protocolo CDP WebSocket, subsistema de Scheduler com `agentapi`, motor WebGL com OGL.js e doutrina de design Apple Liquid Glass.
 - 📡 **[Referência da API REST (API_REFERENCE.md)](docs/API_REFERENCE.md)**: Especificação completa de todas as rotas HTTP locais da porta 48123 (Temas, Fontes, Scheduler, Projetos, Agentes e MCPs) com exemplos em cURL e JS.
 - 💻 **[Catálogo de Utilitários Shell macOS (SHELL_UTILITIES.md)](docs/SHELL_UTILITIES.md)**: Guia completo dos 10 utilitários de terminal e screensavers estéticos para macOS, 70+ presets e exemplos de comandos pesquisados na comunidade, atalhos em tempo real e setups multi-painel para iTerm2 e Tmux.
