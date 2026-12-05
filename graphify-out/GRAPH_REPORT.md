@@ -1,16 +1,16 @@
-# Graph Report - antigravity-theme-changer  (2026-10-18)
+# Graph Report - antigravity-theme-changer  (2026-12-05)
 
 ## Corpus Check
-- 21 files · ~121,222 words
+- 21 files · ~114,717 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 976 nodes · 1903 edges · 87 communities (55 shown, 31 thin omitted)
-- Extraction: 97% EXTRACTED · 3% INFERRED · 0% AMBIGUOUS · INFERRED: 48 edges (avg confidence: 0.85)
+- 984 nodes · 1926 edges · 83 communities (52 shown, 31 thin omitted)
+- Extraction: 97% EXTRACTED · 3% INFERRED · 0% AMBIGUOUS · INFERRED: 52 edges (avg confidence: 0.85)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `ce43d209`
+- Built from commit: `76ef51f0`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -27,7 +27,7 @@
 - Como você funciona
 - Skill: Theme Changer — Google Antigravity
 - apply_live_theme.js
-- apply_font.js
+- 🔄 Motor de Tripla Sincronização (Tri-Sync)
 - install.sh
 - js/webgl-backgrounds.js
 - web/js/webgl-backgrounds.js
@@ -54,17 +54,15 @@
 - parse
 - distance
 - distance
-- 11. Setups Multi-Painel Recomendados
+- 🔤 Mecanismo de Tipografia com Ligaduras de Código
 - 3. Solução Definitiva (Patch Cirúrgico no Electron)
 - squaredDistance
 - 🎯 Gramática de Comandos do Agente
 - addSegment
-- 3. lavat — Simulador Físico de Metaballs / Lava Lamp
 - addSegment
 - loadImage
 - loadImage
 - squaredDistance
-- 5. tty-clock — Relógio Digital ncurses de Alta Precisão
 - setShaders
 - applyMatrix3
 - fromQuaternion
@@ -100,7 +98,6 @@
 - setShaders
 - translate
 - getMaxScaleOnAxis
-- 7. tarts — Suíte de Screensavers em Rust (Braille Canvas)
 
 ## God Nodes (most connected - your core abstractions)
 1. `constructor()` - 45 edges
@@ -129,15 +126,15 @@
 ## Import Cycles
 - None detected.
 
-## Communities (87 total, 31 thin omitted)
+## Communities (83 total, 31 thin omitted)
 
 ### Community 0 - "💻 Central de Utilitários de Terminal & Screensavers Estéticos macOS"
-Cohesion: 0.11
-Nodes (18): 10. fastfetch — Utilitário de Telemetria de Sistema em C, 1. bottom (btm) — Monitor Gráfico em Rust, 2. weathr — Previsão Meteorológica em Arte ASCII, 4. pipes.sh — Tubulações Tridimensionais Procedurais, 6. donut.c — Toroide 3D Matemático Rotatório, 8. terminal-fireworks — Simulador Pirotécnico Balístico, 9. nyancat — Animação ANSI Clássica com Telemetria, 💻 Central de Utilitários de Terminal & Screensavers Estéticos macOS (+10 more)
+Cohesion: 0.06
+Nodes (34): 10. fastfetch — Utilitário de Telemetria de Sistema em C, 11. Setups Multi-Painel Recomendados, 1. bottom (btm) — Monitor Gráfico em Rust, 2. weathr — Previsão Meteorológica em Arte ASCII, 3. lavat — Simulador Físico de Metaballs / Lava Lamp, 4. pipes.sh — Tubulações Tridimensionais Procedurais, 5. tty-clock — Relógio Digital ncurses de Alta Precisão, 6. donut.c — Toroide 3D Matemático Rotatório (+26 more)
 
 ### Community 1 - "🏛️ Arquitetura Técnica — Google Antigravity Theme & Font Engine"
-Cohesion: 0.09
-Nodes (23): 1. Camada de Configuração do Usuário (`config.json`), 1. Injeção de Fontes Web via Google Fonts, 2. Ativação Forçada de Ligaduras, 2. Camada do Language Server (`antigravity_state.pbtxt`), 3. Camada de Injeção em Tempo Real (CDP), 3. Escopos de Aplicação (Dual-Scope), 🌐 Arquitetura do Servidor Local HTTP Multithread, 🏛️ Arquitetura Técnica — Google Antigravity Theme & Font Engine (+15 more)
+Cohesion: 0.13
+Nodes (15): 🌐 Arquitetura do Servidor Local HTTP Multithread, 🏛️ Arquitetura Técnica — Google Antigravity Theme & Font Engine, Características Técnicas:, ⚡ Conexão em Tempo Real via Chrome DevTools Protocol (CDP), 🍏 Doutrina Visual Apple Liquid Glass, 💎 Engine de Backgrounds Procedurais WebGL (OGL.js), 🎨 Injeção Dinâmica de CSS e Gestão de Estilos, Protocolo de Injeção de Contexto (+7 more)
 
 ### Community 2 - "🤖 Guia Completo do Agente Theme Changer — Google Antigravity"
 Cohesion: 0.18
@@ -176,12 +173,12 @@ Cohesion: 0.18
 Nodes (10): ⚡ Agendador & Fila de Mensagens Autônoma (`agentapi` Nativo), 🚀 Comandos Rápidos do CLI & Agente:, Como a Mágica Acontece (Arquitetura), Como Executar a Troca, 💎 Engine de Backgrounds WebGL (OGL.js), 🔤 Fontes de Programação com Ligaduras (13 Fontes):, ☀️ Modo Claro Luminary + Cor Secundária (14 Opções):, 🌙 Modo Escuro Velvet Tinted (11 Opções): (+2 more)
 
 ### Community 11 - "apply_live_theme.js"
-Cohesion: 0.33
-Nodes (4): FONTS, fs, path, THEMES_CSS
+Cohesion: 0.16
+Nodes (17): { discoverDevToolsPages, selectPageTargets, injectIntoTargets }, FONTS, fs, main(), path, { discoverDevToolsPages, selectPageTargets, injectIntoTargets }, FONTS, fs (+9 more)
 
-### Community 12 - "apply_font.js"
-Cohesion: 0.40
-Nodes (3): FONTS, fs, path
+### Community 12 - "🔄 Motor de Tripla Sincronização (Tri-Sync)"
+Cohesion: 0.50
+Nodes (4): 1. Camada de Configuração do Usuário (`config.json`), 2. Camada do Language Server (`antigravity_state.pbtxt`), 3. Camada de Injeção em Tempo Real (CDP), 🔄 Motor de Tripla Sincronização (Tri-Sync)
 
 ### Community 14 - "js/webgl-backgrounds.js"
 Cohesion: 0.17
@@ -275,9 +272,9 @@ Nodes (10): decompose(), determinant(), distance(), gi(), len(), me(), ne(), ot(
 Cohesion: 0.22
 Nodes (10): decompose(), determinant(), distance(), gi(), len(), me(), ne(), ot() (+2 more)
 
-### Community 39 - "11. Setups Multi-Painel Recomendados"
-Cohesion: 0.29
-Nodes (7): 11. Setups Multi-Painel Recomendados, 🌟 Setup 1: Telemetria & Clima Noturno, 🌀 Setup 2: Física de Partículas & Geometria 3D, 🕹️ Setup 3: Retrô Nostálgico & Fluidos, 🖤 Setup 4: Hacker Monocromático Puro, 🌌 Setup 5: Observatório Cósmico & Gravidade Zero, ⚡ Setup 6: Suíte de Alta Performance Rust
+### Community 39 - "🔤 Mecanismo de Tipografia com Ligaduras de Código"
+Cohesion: 0.50
+Nodes (4): 1. Injeção de Fontes Web via Google Fonts, 2. Ativação Forçada de Ligaduras, 3. Escopos de Aplicação (Dual-Scope), 🔤 Mecanismo de Tipografia com Ligaduras de Código
 
 ### Community 40 - "3. Solução Definitiva (Patch Cirúrgico no Electron)"
 Cohesion: 0.50
@@ -295,10 +292,6 @@ Nodes (8): 1. Inicialização Integrada (`init`), 2. Consulta de Estado em Tempo
 Cohesion: 0.40
 Nodes (5): addSegment(), bezierCurveTo(), lastPoint(), lineTo(), quadraticCurveTo()
 
-### Community 44 - "3. lavat — Simulador Físico de Metaballs / Lava Lamp"
-Cohesion: 0.67
-Nodes (3): 3. lavat — Simulador Físico de Metaballs / Lava Lamp, Controles & Atalhos em Tempo Real:, Exemplos Práticos de Linha de Comando:
-
 ### Community 45 - "addSegment"
 Cohesion: 0.40
 Nodes (5): addSegment(), bezierCurveTo(), lastPoint(), lineTo(), quadraticCurveTo()
@@ -314,10 +307,6 @@ Nodes (4): as(), hn(), loadImage(), on()
 ### Community 48 - "squaredDistance"
 Cohesion: 0.67
 Nodes (4): Kt(), squaredDistance(), squaredLen(), xi()
-
-### Community 49 - "5. tty-clock — Relógio Digital ncurses de Alta Precisão"
-Cohesion: 0.67
-Nodes (3): 5. tty-clock — Relógio Digital ncurses de Alta Precisão, Controles & Atalhos em Tempo Real:, Exemplos Práticos de Linha de Comando:
 
 ### Community 51 - "applyMatrix3"
 Cohesion: 0.67
@@ -347,29 +336,25 @@ Nodes (3): rotate(), tr(), wr()
 Cohesion: 0.13
 Nodes (8): Garante que todas as rotas documentadas em API_REFERENCE.md existem no…, Garante que todos os 31 temas e 13 fontes estão listados no README.md e na…, Teste E2E real: inicia o servidor em porta efêmera e executa ciclo completo de…, tests/test_e2e_portability.py Suíte de Testes Ponta a Ponta (E2E) para Máxima…, Garante que nenhum script do projeto exige pacotes pip de terceiros., Garante que o script install.sh tem sintaxe bash válida e permissões corretas., Valida que todos os manuais técnicos citados no README.md existem fisicamente., TestE2EPortabilityAndDocs
 
-### Community 86 - "7. tarts — Suíte de Screensavers em Rust (Braille Canvas)"
-Cohesion: 0.67
-Nodes (3): 7. tarts — Suíte de Screensavers em Rust (Braille Canvas), Catálogo Completo dos 12 Efeitos:, Comandos de Destaque:
-
 ## Knowledge Gaps
-- **127 isolated node(s):** `install.sh script`, `OPTIMIZED_DPR`, `fs`, `path`, `FONTS` (+122 more)
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 240 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **131 isolated node(s):** `install.sh script`, `OPTIMIZED_DPR`, `fs`, `path`, `{ discoverDevToolsPages, selectPageTargets, injectIntoTargets }` (+126 more)
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 241 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
 - **31 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `💻 Central de Utilitários de Terminal & Screensavers Estéticos macOS` connect `💻 Central de Utilitários de Terminal & Screensavers Estéticos macOS` to `🤖 Guia Completo do Agente Theme Changer — Google Antigravity`, `11. Setups Multi-Painel Recomendados`, `3. lavat — Simulador Físico de Metaballs / Lava Lamp`, `5. tty-clock — Relógio Digital ncurses de Alta Precisão`, `7. tarts — Suíte de Screensavers em Rust (Braille Canvas)`?**
+- **Why does `💻 Central de Utilitários de Terminal & Screensavers Estéticos macOS` connect `💻 Central de Utilitários de Terminal & Screensavers Estéticos macOS` to `🤖 Guia Completo do Agente Theme Changer — Google Antigravity`?**
   _High betweenness centrality (0.008) - this node is a cross-community bridge._
-- **Why does `🏛️ Arquitetura Técnica — Google Antigravity Theme & Font Engine` connect `🏛️ Arquitetura Técnica — Google Antigravity Theme & Font Engine` to `🤖 Guia Completo do Agente Theme Changer — Google Antigravity`?**
+- **Why does `🏛️ Arquitetura Técnica — Google Antigravity Theme & Font Engine` connect `🏛️ Arquitetura Técnica — Google Antigravity Theme & Font Engine` to `🤖 Guia Completo do Agente Theme Changer — Google Antigravity`, `🔄 Motor de Tripla Sincronização (Tri-Sync)`, `🔤 Mecanismo de Tipografia com Ligaduras de Código`?**
   _High betweenness centrality (0.006) - this node is a cross-community bridge._
 - **Are the 10 inferred relationships involving `constructor()` (e.g. with `b()` and `l()`) actually correct?**
   _`constructor()` has 10 INFERRED edges - model-reasoned connections that need verification._
 - **Are the 10 inferred relationships involving `constructor()` (e.g. with `b()` and `l()`) actually correct?**
   _`constructor()` has 10 INFERRED edges - model-reasoned connections that need verification._
 - **What connects `install.sh script`, `OPTIMIZED_DPR`, `fs` to the rest of the system?**
-  _127 weakly-connected nodes found - possible documentation gaps or missing edges._
+  _131 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `💻 Central de Utilitários de Terminal & Screensavers Estéticos macOS` be split into smaller, more focused modules?**
-  _Cohesion score 0.1111111111111111 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.058823529411764705 - nodes in this community are weakly interconnected._
 - **Should `🏛️ Arquitetura Técnica — Google Antigravity Theme & Font Engine` be split into smaller, more focused modules?**
-  _Cohesion score 0.08695652173913043 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.13333333333333333 - nodes in this community are weakly interconnected._

@@ -4711,20 +4711,9 @@
     // APPLY FONT
     async function applyFont(fontKey, isScopeChange = false) {
       const t0 = performance.now();
-      currentActiveFont = fontKey;
-      
-      // Update UI selection immediately
-      document.querySelectorAll(".fonts-grid .glass-card").forEach(c => c.classList.remove("is-active"));
-      const activeCard = document.getElementById(`fontCard-${fontKey}`);
-      if (activeCard) {
-        activeCard.classList.add("is-active");
-        const btn = activeCard.querySelector(".btn-apply");
-        if (btn) btn.textContent = "Ativa no Antigravity";
-      }
-
+      const prevFont = currentActiveFont;
       const fontObj = FONTS_DATA.find(f => f.id === fontKey);
       const fontName = fontObj ? fontObj.name : fontKey;
-      document.getElementById("dockActiveFont").innerHTML = `<span>Fonte:</span> <strong>${fontName}</strong>`;
 
       try {
         const res = await fetch(`/api/set-font?font=${fontKey}&scope=${currentScope}`);
@@ -4732,11 +4721,26 @@
         const duration = Math.round(performance.now() - t0);
 
         if (data.success) {
+          currentActiveFont = fontKey;
+          document.querySelectorAll(".fonts-grid .glass-card").forEach(c => {
+            c.classList.remove("is-active");
+            const b = c.querySelector(".btn-apply");
+            if (b) b.textContent = "Ativar Fonte";
+          });
+          const activeCard = document.getElementById(`fontCard-${fontKey}`);
+          if (activeCard) {
+            activeCard.classList.add("is-active");
+            const btn = activeCard.querySelector(".btn-apply");
+            if (btn) btn.textContent = "Ativa no Antigravity";
+          }
+          document.getElementById("dockActiveFont").innerHTML = `<span>Fonte:</span> <strong>${fontName}</strong>`;
           showToast(`Fonte ${fontName} ativada no Antigravity (${duration}ms)`);
         } else {
+          currentActiveFont = prevFont;
           showToast(`Erro ao aplicar fonte: ${data.error || "Desconhecido"}`, true);
         }
       } catch (err) {
+        currentActiveFont = prevFont;
         showToast(`Falha de conexão com o servidor local: ${err.message}`, true);
       }
     }

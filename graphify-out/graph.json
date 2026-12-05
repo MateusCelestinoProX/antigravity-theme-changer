@@ -56,6 +56,18 @@
       "source_location": "L947"
     },
     {
+      "id": "scripts_apply_font_main",
+      "label": "main()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 11,
+      "community_name": "apply_live_theme.js",
+      "file_type": "code",
+      "norm_label": "main()",
+      "source_file": "scripts/apply_font.js",
+      "source_location": "L141"
+    },
+    {
       "id": "scripts_apply_live_theme_main",
       "label": "main()",
       "_callable": true,
@@ -65,19 +77,67 @@
       "file_type": "code",
       "norm_label": "main()",
       "source_file": "scripts/apply_live_theme.js",
-      "source_location": "L517"
+      "source_location": "L518"
     },
     {
-      "id": "scripts_apply_font_main",
-      "label": "main()",
+      "id": "scripts_cdp_helper_discoverdevtoolspages",
+      "label": "discoverDevToolsPages()",
       "_callable": true,
       "_origin": "ast",
-      "community": 12,
-      "community_name": "apply_font.js",
+      "community": 11,
+      "community_name": "apply_live_theme.js",
       "file_type": "code",
-      "norm_label": "main()",
-      "source_file": "scripts/apply_font.js",
-      "source_location": "L140"
+      "norm_label": "discoverdevtoolspages()",
+      "source_file": "scripts/cdp_helper.js",
+      "source_location": "L22"
+    },
+    {
+      "id": "scripts_cdp_helper_getcandidateportfiles",
+      "label": "getCandidatePortFiles()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 11,
+      "community_name": "apply_live_theme.js",
+      "file_type": "code",
+      "norm_label": "getcandidateportfiles()",
+      "source_file": "scripts/cdp_helper.js",
+      "source_location": "L4"
+    },
+    {
+      "id": "scripts_cdp_helper_injectintopage",
+      "label": "injectIntoPage()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 11,
+      "community_name": "apply_live_theme.js",
+      "file_type": "code",
+      "norm_label": "injectintopage()",
+      "source_file": "scripts/cdp_helper.js",
+      "source_location": "L69"
+    },
+    {
+      "id": "scripts_cdp_helper_injectintotargets",
+      "label": "injectIntoTargets()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 11,
+      "community_name": "apply_live_theme.js",
+      "file_type": "code",
+      "norm_label": "injectintotargets()",
+      "source_file": "scripts/cdp_helper.js",
+      "source_location": "L114"
+    },
+    {
+      "id": "scripts_cdp_helper_selectpagetargets",
+      "label": "selectPageTargets()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 11,
+      "community_name": "apply_live_theme.js",
+      "file_type": "code",
+      "norm_label": "selectpagetargets()",
+      "source_file": "scripts/cdp_helper.js",
+      "source_location": "L62"
     },
     {
       "id": "js_ogl_setsize",
@@ -5177,7 +5237,7 @@
       "file_type": "code",
       "norm_label": "handle_init()",
       "source_file": "scripts/theme_changer.py",
-      "source_location": "L755"
+      "source_location": "L757"
     },
     {
       "id": "scripts_theme_changer_handle_list",
@@ -5189,7 +5249,7 @@
       "file_type": "code",
       "norm_label": "handle_list()",
       "source_file": "scripts/theme_changer.py",
-      "source_location": "L874"
+      "source_location": "L876"
     },
     {
       "id": "scripts_theme_changer_handle_service",
@@ -5201,7 +5261,7 @@
       "file_type": "code",
       "norm_label": "handle_service()",
       "source_file": "scripts/theme_changer.py",
-      "source_location": "L891"
+      "source_location": "L893"
     },
     {
       "id": "scripts_theme_changer_handle_status",
@@ -5213,7 +5273,7 @@
       "file_type": "code",
       "norm_label": "handle_status()",
       "source_file": "scripts/theme_changer.py",
-      "source_location": "L824"
+      "source_location": "L826"
     },
     {
       "id": "scripts_theme_changer_is_server_running",
@@ -5225,7 +5285,7 @@
       "file_type": "code",
       "norm_label": "is_server_running()",
       "source_file": "scripts/theme_changer.py",
-      "source_location": "L719"
+      "source_location": "L721"
     },
     {
       "id": "scripts_theme_changer_main",
@@ -5237,7 +5297,7 @@
       "file_type": "code",
       "norm_label": "main()",
       "source_file": "scripts/theme_changer.py",
-      "source_location": "L964"
+      "source_location": "L966"
     },
     {
       "id": "scripts_theme_changer_parse_target_font",
@@ -7973,7 +8033,7 @@
       "file_type": "code",
       "norm_label": "create_server()",
       "source_file": "scripts/theme_server.py",
-      "source_location": "L1792"
+      "source_location": "L1807"
     },
     {
       "id": "scripts_theme_server_delete_agent_from_disk",
@@ -8165,7 +8225,7 @@
       "file_type": "code",
       "norm_label": "run()",
       "source_file": "scripts/theme_server.py",
-      "source_location": "L1818"
+      "source_location": "L1833"
     },
     {
       "id": "scripts_theme_server_save_agent_to_disk",
@@ -8273,7 +8333,7 @@
       "file_type": "code",
       "norm_label": ".do_post()",
       "source_file": "scripts/theme_server.py",
-      "source_location": "L1442"
+      "source_location": "L1457"
     },
     {
       "id": "scripts_theme_server_themehandler_init",
@@ -8633,7 +8693,7 @@
       "file_type": "code",
       "norm_label": "create_server()",
       "source_file": "theme_server.py",
-      "source_location": "L1833"
+      "source_location": "L1807"
     },
     {
       "id": "theme_server_delete_agent_from_disk",
@@ -8825,7 +8885,7 @@
       "file_type": "code",
       "norm_label": "run()",
       "source_file": "theme_server.py",
-      "source_location": "L1859"
+      "source_location": "L1833"
     },
     {
       "id": "theme_server_save_agent_to_disk",
@@ -8933,7 +8993,7 @@
       "file_type": "code",
       "norm_label": ".do_post()",
       "source_file": "theme_server.py",
-      "source_location": "L1467"
+      "source_location": "L1457"
     },
     {
       "id": "theme_server_themehandler_init",
@@ -9080,18 +9140,6 @@
       "source_location": "L8"
     },
     {
-      "id": "scripts_apply_color_conf_feature_update_html_file",
-      "label": "update_html_file()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 84,
-      "community_name": "apply_color_conf_feature.py",
-      "file_type": "code",
-      "norm_label": "update_html_file()",
-      "source_file": "scripts/apply_color_conf_feature.py",
-      "source_location": "L4"
-    },
-    {
       "id": "web_js_ogl_getmaxscaleonaxis",
       "label": "getMaxScaleOnAxis()",
       "_callable": true,
@@ -9128,6 +9176,18 @@
       "source_location": "L370"
     },
     {
+      "id": "docs_shell_utilities_11_setups_multi_painel_recomendados",
+      "label": "11. Setups Multi-Painel Recomendados",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "\ud83d\udcbb Central de Utilit\u00e1rios de Terminal & Screensavers Est\u00e9ticos macOS",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "11. setups multi-painel recomendados",
+      "source_file": "docs/SHELL_UTILITIES.md",
+      "source_location": "L414"
+    },
+    {
       "id": "docs_shell_utilities_1_bottom_btm_monitor_gr\u00e1fico_em_rust",
       "label": "1. bottom (btm) \u2014 Monitor Gr\u00e1fico em Rust",
       "_origin": "ast",
@@ -9152,6 +9212,18 @@
       "source_location": "L68"
     },
     {
+      "id": "docs_shell_utilities_3_lavat_simulador_f\u00edsico_de_metaballs_lava_lamp",
+      "label": "3. lavat \u2014 Simulador F\u00edsico de Metaballs / Lava Lamp",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "\ud83d\udcbb Central de Utilit\u00e1rios de Terminal & Screensavers Est\u00e9ticos macOS",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "3. lavat \u2014 simulador fisico de metaballs / lava lamp",
+      "source_file": "docs/SHELL_UTILITIES.md",
+      "source_location": "L104"
+    },
+    {
       "id": "docs_shell_utilities_4_pipes_sh_tubula\u00e7\u00f5es_tridimensionais_procedurais",
       "label": "4. pipes.sh \u2014 Tubula\u00e7\u00f5es Tridimensionais Procedurais",
       "_origin": "ast",
@@ -9164,6 +9236,18 @@
       "source_location": "L151"
     },
     {
+      "id": "docs_shell_utilities_5_tty_clock_rel\u00f3gio_digital_ncurses_de_alta_precis\u00e3o",
+      "label": "5. tty-clock \u2014 Rel\u00f3gio Digital ncurses de Alta Precis\u00e3o",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "\ud83d\udcbb Central de Utilit\u00e1rios de Terminal & Screensavers Est\u00e9ticos macOS",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "5. tty-clock \u2014 relogio digital ncurses de alta precisao",
+      "source_file": "docs/SHELL_UTILITIES.md",
+      "source_location": "L187"
+    },
+    {
       "id": "docs_shell_utilities_6_donut_c_toroide_3d_matem\u00e1tico_rotat\u00f3rio",
       "label": "6. donut.c \u2014 Toroide 3D Matem\u00e1tico Rotat\u00f3rio",
       "_origin": "ast",
@@ -9174,6 +9258,18 @@
       "norm_label": "6. donut.c \u2014 toroide 3d matematico rotatorio",
       "source_file": "docs/SHELL_UTILITIES.md",
       "source_location": "L231"
+    },
+    {
+      "id": "docs_shell_utilities_7_tarts_su\u00edte_de_screensavers_em_rust_braille_canvas",
+      "label": "7. tarts \u2014 Su\u00edte de Screensavers em Rust (Braille Canvas)",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "\ud83d\udcbb Central de Utilit\u00e1rios de Terminal & Screensavers Est\u00e9ticos macOS",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "7. tarts \u2014 suite de screensavers em rust (braille canvas)",
+      "source_file": "docs/SHELL_UTILITIES.md",
+      "source_location": "L264"
     },
     {
       "id": "docs_shell_utilities_8_terminal_fireworks_simulador_pirot\u00e9cnico_bal\u00edstico",
@@ -9200,6 +9296,18 @@
       "source_location": "L337"
     },
     {
+      "id": "docs_shell_utilities_cat\u00e1logo_completo_dos_12_efeitos",
+      "label": "Cat\u00e1logo Completo dos 12 Efeitos:",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "\ud83d\udcbb Central de Utilit\u00e1rios de Terminal & Screensavers Est\u00e9ticos macOS",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "catalogo completo dos 12 efeitos:",
+      "source_file": "docs/SHELL_UTILITIES.md",
+      "source_location": "L286"
+    },
+    {
       "id": "docs_shell_utilities_central_de_utilit\u00e1rios_de_terminal_screensavers_est\u00e9ticos_macos",
       "label": "\ud83d\udcbb Central de Utilit\u00e1rios de Terminal & Screensavers Est\u00e9ticos macOS",
       "_origin": "ast",
@@ -9210,6 +9318,18 @@
       "norm_label": "\ud83d\udcbb central de utilitarios de terminal & screensavers esteticos macos",
       "source_file": "docs/SHELL_UTILITIES.md",
       "source_location": "L1"
+    },
+    {
+      "id": "docs_shell_utilities_comandos_de_destaque",
+      "label": "Comandos de Destaque:",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "\ud83d\udcbb Central de Utilit\u00e1rios de Terminal & Screensavers Est\u00e9ticos macOS",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "comandos de destaque:",
+      "source_file": "docs/SHELL_UTILITIES.md",
+      "source_location": "L271"
     },
     {
       "id": "docs_shell_utilities_comandos_de_inspe\u00e7\u00e3o_ajuda",
@@ -9236,6 +9356,30 @@
       "source_location": "L54"
     },
     {
+      "id": "docs_shell_utilities_controles_atalhos_em_tempo_real_138",
+      "label": "Controles & Atalhos em Tempo Real:",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "\ud83d\udcbb Central de Utilit\u00e1rios de Terminal & Screensavers Est\u00e9ticos macOS",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "controles & atalhos em tempo real:",
+      "source_file": "docs/SHELL_UTILITIES.md",
+      "source_location": "L138"
+    },
+    {
+      "id": "docs_shell_utilities_controles_atalhos_em_tempo_real_218",
+      "label": "Controles & Atalhos em Tempo Real:",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "\ud83d\udcbb Central de Utilit\u00e1rios de Terminal & Screensavers Est\u00e9ticos macOS",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "controles & atalhos em tempo real:",
+      "source_file": "docs/SHELL_UTILITIES.md",
+      "source_location": "L218"
+    },
+    {
       "id": "docs_shell_utilities_exemplos_pr\u00e1ticos_de_linha_de_comando",
       "label": "Exemplos Pr\u00e1ticos de Linha de Comando:",
       "_origin": "ast",
@@ -9248,6 +9392,18 @@
       "source_location": "L30"
     },
     {
+      "id": "docs_shell_utilities_exemplos_pr\u00e1ticos_de_linha_de_comando_111",
+      "label": "Exemplos Pr\u00e1ticos de Linha de Comando:",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "\ud83d\udcbb Central de Utilit\u00e1rios de Terminal & Screensavers Est\u00e9ticos macOS",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "exemplos praticos de linha de comando:",
+      "source_file": "docs/SHELL_UTILITIES.md",
+      "source_location": "L111"
+    },
+    {
       "id": "docs_shell_utilities_exemplos_pr\u00e1ticos_de_linha_de_comando_158",
       "label": "Exemplos Pr\u00e1ticos de Linha de Comando:",
       "_origin": "ast",
@@ -9258,6 +9414,18 @@
       "norm_label": "exemplos praticos de linha de comando:",
       "source_file": "docs/SHELL_UTILITIES.md",
       "source_location": "L158"
+    },
+    {
+      "id": "docs_shell_utilities_exemplos_pr\u00e1ticos_de_linha_de_comando_194",
+      "label": "Exemplos Pr\u00e1ticos de Linha de Comando:",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "\ud83d\udcbb Central de Utilit\u00e1rios de Terminal & Screensavers Est\u00e9ticos macOS",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "exemplos praticos de linha de comando:",
+      "source_file": "docs/SHELL_UTILITIES.md",
+      "source_location": "L194"
     },
     {
       "id": "docs_shell_utilities_exemplos_pr\u00e1ticos_de_linha_de_comando_238",
@@ -9320,6 +9488,78 @@
       "source_location": "L75"
     },
     {
+      "id": "docs_shell_utilities_setup_1_telemetria_clima_noturno",
+      "label": "\ud83c\udf1f Setup 1: Telemetria & Clima Noturno",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "\ud83d\udcbb Central de Utilit\u00e1rios de Terminal & Screensavers Est\u00e9ticos macOS",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "\ud83c\udf1f setup 1: telemetria & clima noturno",
+      "source_file": "docs/SHELL_UTILITIES.md",
+      "source_location": "L418"
+    },
+    {
+      "id": "docs_shell_utilities_setup_2_f\u00edsica_de_part\u00edculas_geometria_3d",
+      "label": "\ud83c\udf00 Setup 2: F\u00edsica de Part\u00edculas & Geometria 3D",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "\ud83d\udcbb Central de Utilit\u00e1rios de Terminal & Screensavers Est\u00e9ticos macOS",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "\ud83c\udf00 setup 2: fisica de particulas & geometria 3d",
+      "source_file": "docs/SHELL_UTILITIES.md",
+      "source_location": "L423"
+    },
+    {
+      "id": "docs_shell_utilities_setup_3_retr\u00f4_nost\u00e1lgico_fluidos",
+      "label": "\ud83d\udd79\ufe0f Setup 3: Retr\u00f4 Nost\u00e1lgico & Fluidos",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "\ud83d\udcbb Central de Utilit\u00e1rios de Terminal & Screensavers Est\u00e9ticos macOS",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "\ud83d\udd79\ufe0f setup 3: retro nostalgico & fluidos",
+      "source_file": "docs/SHELL_UTILITIES.md",
+      "source_location": "L428"
+    },
+    {
+      "id": "docs_shell_utilities_setup_4_hacker_monocrom\u00e1tico_puro",
+      "label": "\ud83d\udda4 Setup 4: Hacker Monocrom\u00e1tico Puro",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "\ud83d\udcbb Central de Utilit\u00e1rios de Terminal & Screensavers Est\u00e9ticos macOS",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "\ud83d\udda4 setup 4: hacker monocromatico puro",
+      "source_file": "docs/SHELL_UTILITIES.md",
+      "source_location": "L433"
+    },
+    {
+      "id": "docs_shell_utilities_setup_5_observat\u00f3rio_c\u00f3smico_gravidade_zero",
+      "label": "\ud83c\udf0c Setup 5: Observat\u00f3rio C\u00f3smico & Gravidade Zero",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "\ud83d\udcbb Central de Utilit\u00e1rios de Terminal & Screensavers Est\u00e9ticos macOS",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "\ud83c\udf0c setup 5: observatorio cosmico & gravidade zero",
+      "source_file": "docs/SHELL_UTILITIES.md",
+      "source_location": "L438"
+    },
+    {
+      "id": "docs_shell_utilities_setup_6_su\u00edte_de_alta_performance_rust",
+      "label": "\u26a1 Setup 6: Su\u00edte de Alta Performance Rust",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "\ud83d\udcbb Central de Utilit\u00e1rios de Terminal & Screensavers Est\u00e9ticos macOS",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "\u26a1 setup 6: suite de alta performance rust",
+      "source_file": "docs/SHELL_UTILITIES.md",
+      "source_location": "L443"
+    },
+    {
       "id": "docs_shell_utilities_sum\u00e1rio",
       "label": "\ud83d\udcd1 Sum\u00e1rio",
       "_origin": "ast",
@@ -9330,78 +9570,6 @@
       "norm_label": "\ud83d\udcd1 sumario",
       "source_file": "docs/SHELL_UTILITIES.md",
       "source_location": "L7"
-    },
-    {
-      "id": "docs_architecture_1_camada_de_configura\u00e7\u00e3o_do_usu\u00e1rio_config_json",
-      "label": "1. Camada de Configura\u00e7\u00e3o do Usu\u00e1rio (`config.json`)",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "\ud83c\udfdb\ufe0f Arquitetura T\u00e9cnica \u2014 Google Antigravity Theme & Font Engine",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "1. camada de configuracao do usuario (`config.json`)",
-      "source_file": "docs/ARCHITECTURE.md",
-      "source_location": "L54"
-    },
-    {
-      "id": "docs_architecture_1_inje\u00e7\u00e3o_de_fontes_web_via_google_fonts",
-      "label": "1. Inje\u00e7\u00e3o de Fontes Web via Google Fonts",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "\ud83c\udfdb\ufe0f Arquitetura T\u00e9cnica \u2014 Google Antigravity Theme & Font Engine",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "1. injecao de fontes web via google fonts",
-      "source_file": "docs/ARCHITECTURE.md",
-      "source_location": "L135"
-    },
-    {
-      "id": "docs_architecture_2_ativa\u00e7\u00e3o_for\u00e7ada_de_ligaduras",
-      "label": "2. Ativa\u00e7\u00e3o For\u00e7ada de Ligaduras",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "\ud83c\udfdb\ufe0f Arquitetura T\u00e9cnica \u2014 Google Antigravity Theme & Font Engine",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "2. ativacao forcada de ligaduras",
-      "source_file": "docs/ARCHITECTURE.md",
-      "source_location": "L138"
-    },
-    {
-      "id": "docs_architecture_2_camada_do_language_server_antigravity_state_pbtxt",
-      "label": "2. Camada do Language Server (`antigravity_state.pbtxt`)",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "\ud83c\udfdb\ufe0f Arquitetura T\u00e9cnica \u2014 Google Antigravity Theme & Font Engine",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "2. camada do language server (`antigravity_state.pbtxt`)",
-      "source_file": "docs/ARCHITECTURE.md",
-      "source_location": "L71"
-    },
-    {
-      "id": "docs_architecture_3_camada_de_inje\u00e7\u00e3o_em_tempo_real_cdp",
-      "label": "3. Camada de Inje\u00e7\u00e3o em Tempo Real (CDP)",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "\ud83c\udfdb\ufe0f Arquitetura T\u00e9cnica \u2014 Google Antigravity Theme & Font Engine",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "3. camada de injecao em tempo real (cdp)",
-      "source_file": "docs/ARCHITECTURE.md",
-      "source_location": "L75"
-    },
-    {
-      "id": "docs_architecture_3_escopos_de_aplica\u00e7\u00e3o_dual_scope",
-      "label": "3. Escopos de Aplica\u00e7\u00e3o (Dual-Scope)",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "\ud83c\udfdb\ufe0f Arquitetura T\u00e9cnica \u2014 Google Antigravity Theme & Font Engine",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "3. escopos de aplicacao (dual-scope)",
-      "source_file": "docs/ARCHITECTURE.md",
-      "source_location": "L146"
     },
     {
       "id": "docs_architecture_arquitetura_do_servidor_local_http_multithread",
@@ -9486,30 +9654,6 @@
       "norm_label": "\ud83c\udfa8 injecao dinamica de css e gestao de estilos",
       "source_file": "docs/ARCHITECTURE.md",
       "source_location": "L109"
-    },
-    {
-      "id": "docs_architecture_mecanismo_de_tipografia_com_ligaduras_de_c\u00f3digo",
-      "label": "\ud83d\udd24 Mecanismo de Tipografia com Ligaduras de C\u00f3digo",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "\ud83c\udfdb\ufe0f Arquitetura T\u00e9cnica \u2014 Google Antigravity Theme & Font Engine",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "\ud83d\udd24 mecanismo de tipografia com ligaduras de codigo",
-      "source_file": "docs/ARCHITECTURE.md",
-      "source_location": "L131"
-    },
-    {
-      "id": "docs_architecture_motor_de_tripla_sincroniza\u00e7\u00e3o_tri_sync",
-      "label": "\ud83d\udd04 Motor de Tripla Sincroniza\u00e7\u00e3o (Tri-Sync)",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "\ud83c\udfdb\ufe0f Arquitetura T\u00e9cnica \u2014 Google Antigravity Theme & Font Engine",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "\ud83d\udd04 motor de tripla sincronizacao (tri-sync)",
-      "source_file": "docs/ARCHITECTURE.md",
-      "source_location": "L50"
     },
     {
       "id": "docs_architecture_protocolo_de_inje\u00e7\u00e3o_de_contexto",
@@ -9744,6 +9888,61 @@
       "source_location": "L40"
     },
     {
+      "id": "scripts_apply_font",
+      "label": "apply_font.js",
+      "_origin": "ast",
+      "community": 11,
+      "community_name": "apply_live_theme.js",
+      "file_type": "code",
+      "norm_label": "apply_font.js",
+      "source_file": "scripts/apply_font.js",
+      "source_location": "L1"
+    },
+    {
+      "id": "scripts_apply_font_discoverdevtoolspages_selectpagetargets_injectintotargets",
+      "label": "{ discoverDevToolsPages, selectPageTargets, injectIntoTargets }",
+      "_origin": "ast",
+      "community": 11,
+      "community_name": "apply_live_theme.js",
+      "file_type": "code",
+      "norm_label": "{ discoverdevtoolspages, selectpagetargets, injectintotargets }",
+      "source_file": "scripts/apply_font.js",
+      "source_location": "L3"
+    },
+    {
+      "id": "scripts_apply_font_fonts",
+      "label": "FONTS",
+      "_origin": "ast",
+      "community": 11,
+      "community_name": "apply_live_theme.js",
+      "file_type": "code",
+      "norm_label": "fonts",
+      "source_file": "scripts/apply_font.js",
+      "source_location": "L5"
+    },
+    {
+      "id": "scripts_apply_font_fs",
+      "label": "fs",
+      "_origin": "ast",
+      "community": 11,
+      "community_name": "apply_live_theme.js",
+      "file_type": "code",
+      "norm_label": "fs",
+      "source_file": "scripts/apply_font.js",
+      "source_location": "L1"
+    },
+    {
+      "id": "scripts_apply_font_path",
+      "label": "path",
+      "_origin": "ast",
+      "community": 11,
+      "community_name": "apply_live_theme.js",
+      "file_type": "code",
+      "norm_label": "path",
+      "source_file": "scripts/apply_font.js",
+      "source_location": "L2"
+    },
+    {
       "id": "scripts_apply_live_theme",
       "label": "apply_live_theme.js",
       "_origin": "ast",
@@ -9755,6 +9954,17 @@
       "source_location": "L1"
     },
     {
+      "id": "scripts_apply_live_theme_discoverdevtoolspages_selectpagetargets_injectintotargets",
+      "label": "{ discoverDevToolsPages, selectPageTargets, injectIntoTargets }",
+      "_origin": "ast",
+      "community": 11,
+      "community_name": "apply_live_theme.js",
+      "file_type": "code",
+      "norm_label": "{ discoverdevtoolspages, selectpagetargets, injectintotargets }",
+      "source_file": "scripts/apply_live_theme.js",
+      "source_location": "L3"
+    },
+    {
       "id": "scripts_apply_live_theme_fonts",
       "label": "FONTS",
       "_origin": "ast",
@@ -9763,7 +9973,7 @@
       "file_type": "code",
       "norm_label": "fonts",
       "source_file": "scripts/apply_live_theme.js",
-      "source_location": "L4"
+      "source_location": "L5"
     },
     {
       "id": "scripts_apply_live_theme_fs",
@@ -9796,51 +10006,88 @@
       "file_type": "code",
       "norm_label": "themes_css",
       "source_file": "scripts/apply_live_theme.js",
-      "source_location": "L137"
+      "source_location": "L138"
     },
     {
-      "id": "scripts_apply_font",
-      "label": "apply_font.js",
+      "id": "scripts_cdp_helper",
+      "label": "cdp_helper.js",
       "_origin": "ast",
-      "community": 12,
-      "community_name": "apply_font.js",
+      "community": 11,
+      "community_name": "apply_live_theme.js",
       "file_type": "code",
-      "norm_label": "apply_font.js",
-      "source_file": "scripts/apply_font.js",
+      "norm_label": "cdp_helper.js",
+      "source_file": "scripts/cdp_helper.js",
       "source_location": "L1"
     },
     {
-      "id": "scripts_apply_font_fonts",
-      "label": "FONTS",
-      "_origin": "ast",
-      "community": 12,
-      "community_name": "apply_font.js",
-      "file_type": "code",
-      "norm_label": "fonts",
-      "source_file": "scripts/apply_font.js",
-      "source_location": "L4"
-    },
-    {
-      "id": "scripts_apply_font_fs",
+      "id": "scripts_cdp_helper_fs",
       "label": "fs",
       "_origin": "ast",
-      "community": 12,
-      "community_name": "apply_font.js",
+      "community": 11,
+      "community_name": "apply_live_theme.js",
       "file_type": "code",
       "norm_label": "fs",
-      "source_file": "scripts/apply_font.js",
+      "source_file": "scripts/cdp_helper.js",
       "source_location": "L1"
     },
     {
-      "id": "scripts_apply_font_path",
+      "id": "scripts_cdp_helper_path",
       "label": "path",
       "_origin": "ast",
-      "community": 12,
-      "community_name": "apply_font.js",
+      "community": 11,
+      "community_name": "apply_live_theme.js",
       "file_type": "code",
       "norm_label": "path",
-      "source_file": "scripts/apply_font.js",
+      "source_file": "scripts/cdp_helper.js",
       "source_location": "L2"
+    },
+    {
+      "id": "docs_architecture_1_camada_de_configura\u00e7\u00e3o_do_usu\u00e1rio_config_json",
+      "label": "1. Camada de Configura\u00e7\u00e3o do Usu\u00e1rio (`config.json`)",
+      "_origin": "ast",
+      "community": 12,
+      "community_name": "\ud83d\udd04 Motor de Tripla Sincroniza\u00e7\u00e3o (Tri-Sync)",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "1. camada de configuracao do usuario (`config.json`)",
+      "source_file": "docs/ARCHITECTURE.md",
+      "source_location": "L54"
+    },
+    {
+      "id": "docs_architecture_2_camada_do_language_server_antigravity_state_pbtxt",
+      "label": "2. Camada do Language Server (`antigravity_state.pbtxt`)",
+      "_origin": "ast",
+      "community": 12,
+      "community_name": "\ud83d\udd04 Motor de Tripla Sincroniza\u00e7\u00e3o (Tri-Sync)",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "2. camada do language server (`antigravity_state.pbtxt`)",
+      "source_file": "docs/ARCHITECTURE.md",
+      "source_location": "L71"
+    },
+    {
+      "id": "docs_architecture_3_camada_de_inje\u00e7\u00e3o_em_tempo_real_cdp",
+      "label": "3. Camada de Inje\u00e7\u00e3o em Tempo Real (CDP)",
+      "_origin": "ast",
+      "community": 12,
+      "community_name": "\ud83d\udd04 Motor de Tripla Sincroniza\u00e7\u00e3o (Tri-Sync)",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "3. camada de injecao em tempo real (cdp)",
+      "source_file": "docs/ARCHITECTURE.md",
+      "source_location": "L75"
+    },
+    {
+      "id": "docs_architecture_motor_de_tripla_sincroniza\u00e7\u00e3o_tri_sync",
+      "label": "\ud83d\udd04 Motor de Tripla Sincroniza\u00e7\u00e3o (Tri-Sync)",
+      "_origin": "ast",
+      "community": 12,
+      "community_name": "\ud83d\udd04 Motor de Tripla Sincroniza\u00e7\u00e3o (Tri-Sync)",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "\ud83d\udd04 motor de tripla sincronizacao (tri-sync)",
+      "source_file": "docs/ARCHITECTURE.md",
+      "source_location": "L50"
     },
     {
       "id": "install",
@@ -10203,7 +10450,7 @@
       "source_location": "L2"
     },
     {
-      "id": "scripts_theme_changer_rationale_892",
+      "id": "scripts_theme_changer_rationale_894",
       "label": "Gerencia o LaunchAgent do macOS para persist\u00eancia autom\u00e1tica.",
       "_origin": "ast",
       "community": 3,
@@ -10211,91 +10458,55 @@
       "file_type": "rationale",
       "norm_label": "gerencia o launchagent do macos para persistencia automatica.",
       "source_file": "scripts/theme_changer.py",
-      "source_location": "L892"
+      "source_location": "L894"
     },
     {
-      "id": "docs_shell_utilities_11_setups_multi_painel_recomendados",
-      "label": "11. Setups Multi-Painel Recomendados",
+      "id": "docs_architecture_1_inje\u00e7\u00e3o_de_fontes_web_via_google_fonts",
+      "label": "1. Inje\u00e7\u00e3o de Fontes Web via Google Fonts",
       "_origin": "ast",
       "community": 39,
-      "community_name": "11. Setups Multi-Painel Recomendados",
+      "community_name": "\ud83d\udd24 Mecanismo de Tipografia com Ligaduras de C\u00f3digo",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "11. setups multi-painel recomendados",
-      "source_file": "docs/SHELL_UTILITIES.md",
-      "source_location": "L414"
+      "norm_label": "1. injecao de fontes web via google fonts",
+      "source_file": "docs/ARCHITECTURE.md",
+      "source_location": "L135"
     },
     {
-      "id": "docs_shell_utilities_setup_1_telemetria_clima_noturno",
-      "label": "\ud83c\udf1f Setup 1: Telemetria & Clima Noturno",
+      "id": "docs_architecture_2_ativa\u00e7\u00e3o_for\u00e7ada_de_ligaduras",
+      "label": "2. Ativa\u00e7\u00e3o For\u00e7ada de Ligaduras",
       "_origin": "ast",
       "community": 39,
-      "community_name": "11. Setups Multi-Painel Recomendados",
+      "community_name": "\ud83d\udd24 Mecanismo de Tipografia com Ligaduras de C\u00f3digo",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "\ud83c\udf1f setup 1: telemetria & clima noturno",
-      "source_file": "docs/SHELL_UTILITIES.md",
-      "source_location": "L418"
+      "norm_label": "2. ativacao forcada de ligaduras",
+      "source_file": "docs/ARCHITECTURE.md",
+      "source_location": "L138"
     },
     {
-      "id": "docs_shell_utilities_setup_2_f\u00edsica_de_part\u00edculas_geometria_3d",
-      "label": "\ud83c\udf00 Setup 2: F\u00edsica de Part\u00edculas & Geometria 3D",
+      "id": "docs_architecture_3_escopos_de_aplica\u00e7\u00e3o_dual_scope",
+      "label": "3. Escopos de Aplica\u00e7\u00e3o (Dual-Scope)",
       "_origin": "ast",
       "community": 39,
-      "community_name": "11. Setups Multi-Painel Recomendados",
+      "community_name": "\ud83d\udd24 Mecanismo de Tipografia com Ligaduras de C\u00f3digo",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "\ud83c\udf00 setup 2: fisica de particulas & geometria 3d",
-      "source_file": "docs/SHELL_UTILITIES.md",
-      "source_location": "L423"
+      "norm_label": "3. escopos de aplicacao (dual-scope)",
+      "source_file": "docs/ARCHITECTURE.md",
+      "source_location": "L146"
     },
     {
-      "id": "docs_shell_utilities_setup_3_retr\u00f4_nost\u00e1lgico_fluidos",
-      "label": "\ud83d\udd79\ufe0f Setup 3: Retr\u00f4 Nost\u00e1lgico & Fluidos",
+      "id": "docs_architecture_mecanismo_de_tipografia_com_ligaduras_de_c\u00f3digo",
+      "label": "\ud83d\udd24 Mecanismo de Tipografia com Ligaduras de C\u00f3digo",
       "_origin": "ast",
       "community": 39,
-      "community_name": "11. Setups Multi-Painel Recomendados",
+      "community_name": "\ud83d\udd24 Mecanismo de Tipografia com Ligaduras de C\u00f3digo",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "\ud83d\udd79\ufe0f setup 3: retro nostalgico & fluidos",
-      "source_file": "docs/SHELL_UTILITIES.md",
-      "source_location": "L428"
-    },
-    {
-      "id": "docs_shell_utilities_setup_4_hacker_monocrom\u00e1tico_puro",
-      "label": "\ud83d\udda4 Setup 4: Hacker Monocrom\u00e1tico Puro",
-      "_origin": "ast",
-      "community": 39,
-      "community_name": "11. Setups Multi-Painel Recomendados",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "\ud83d\udda4 setup 4: hacker monocromatico puro",
-      "source_file": "docs/SHELL_UTILITIES.md",
-      "source_location": "L433"
-    },
-    {
-      "id": "docs_shell_utilities_setup_5_observat\u00f3rio_c\u00f3smico_gravidade_zero",
-      "label": "\ud83c\udf0c Setup 5: Observat\u00f3rio C\u00f3smico & Gravidade Zero",
-      "_origin": "ast",
-      "community": 39,
-      "community_name": "11. Setups Multi-Painel Recomendados",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "\ud83c\udf0c setup 5: observatorio cosmico & gravidade zero",
-      "source_file": "docs/SHELL_UTILITIES.md",
-      "source_location": "L438"
-    },
-    {
-      "id": "docs_shell_utilities_setup_6_su\u00edte_de_alta_performance_rust",
-      "label": "\u26a1 Setup 6: Su\u00edte de Alta Performance Rust",
-      "_origin": "ast",
-      "community": 39,
-      "community_name": "11. Setups Multi-Painel Recomendados",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "\u26a1 setup 6: suite de alta performance rust",
-      "source_file": "docs/SHELL_UTILITIES.md",
-      "source_location": "L443"
+      "norm_label": "\ud83d\udd24 mecanismo de tipografia com ligaduras de codigo",
+      "source_file": "docs/ARCHITECTURE.md",
+      "source_location": "L131"
     },
     {
       "id": "tests_test_theme_changer",
@@ -10572,78 +10783,6 @@
       "norm_label": "\ud83c\udfaf gramatica de comandos do agente",
       "source_file": "docs/AGENT_GUIDE.md",
       "source_location": "L54"
-    },
-    {
-      "id": "docs_shell_utilities_3_lavat_simulador_f\u00edsico_de_metaballs_lava_lamp",
-      "label": "3. lavat \u2014 Simulador F\u00edsico de Metaballs / Lava Lamp",
-      "_origin": "ast",
-      "community": 44,
-      "community_name": "3. lavat \u2014 Simulador F\u00edsico de Metaballs / Lava Lamp",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "3. lavat \u2014 simulador fisico de metaballs / lava lamp",
-      "source_file": "docs/SHELL_UTILITIES.md",
-      "source_location": "L104"
-    },
-    {
-      "id": "docs_shell_utilities_controles_atalhos_em_tempo_real_138",
-      "label": "Controles & Atalhos em Tempo Real:",
-      "_origin": "ast",
-      "community": 44,
-      "community_name": "3. lavat \u2014 Simulador F\u00edsico de Metaballs / Lava Lamp",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "controles & atalhos em tempo real:",
-      "source_file": "docs/SHELL_UTILITIES.md",
-      "source_location": "L138"
-    },
-    {
-      "id": "docs_shell_utilities_exemplos_pr\u00e1ticos_de_linha_de_comando_111",
-      "label": "Exemplos Pr\u00e1ticos de Linha de Comando:",
-      "_origin": "ast",
-      "community": 44,
-      "community_name": "3. lavat \u2014 Simulador F\u00edsico de Metaballs / Lava Lamp",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "exemplos praticos de linha de comando:",
-      "source_file": "docs/SHELL_UTILITIES.md",
-      "source_location": "L111"
-    },
-    {
-      "id": "docs_shell_utilities_5_tty_clock_rel\u00f3gio_digital_ncurses_de_alta_precis\u00e3o",
-      "label": "5. tty-clock \u2014 Rel\u00f3gio Digital ncurses de Alta Precis\u00e3o",
-      "_origin": "ast",
-      "community": 49,
-      "community_name": "5. tty-clock \u2014 Rel\u00f3gio Digital ncurses de Alta Precis\u00e3o",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "5. tty-clock \u2014 relogio digital ncurses de alta precisao",
-      "source_file": "docs/SHELL_UTILITIES.md",
-      "source_location": "L187"
-    },
-    {
-      "id": "docs_shell_utilities_controles_atalhos_em_tempo_real_218",
-      "label": "Controles & Atalhos em Tempo Real:",
-      "_origin": "ast",
-      "community": 49,
-      "community_name": "5. tty-clock \u2014 Rel\u00f3gio Digital ncurses de Alta Precis\u00e3o",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "controles & atalhos em tempo real:",
-      "source_file": "docs/SHELL_UTILITIES.md",
-      "source_location": "L218"
-    },
-    {
-      "id": "docs_shell_utilities_exemplos_pr\u00e1ticos_de_linha_de_comando_194",
-      "label": "Exemplos Pr\u00e1ticos de Linha de Comando:",
-      "_origin": "ast",
-      "community": 49,
-      "community_name": "5. tty-clock \u2014 Rel\u00f3gio Digital ncurses de Alta Precis\u00e3o",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "exemplos praticos de linha de comando:",
-      "source_file": "docs/SHELL_UTILITIES.md",
-      "source_location": "L194"
     },
     {
       "id": "docs_api_reference",
@@ -11508,53 +11647,6 @@
       "norm_label": "executa o envio real da mensagem agendada usando o cli nativo agentapi do...",
       "source_file": "theme_server.py",
       "source_location": "L721"
-    },
-    {
-      "id": "scripts_apply_color_conf_feature",
-      "label": "apply_color_conf_feature.py",
-      "_origin": "ast",
-      "community": 84,
-      "community_name": "apply_color_conf_feature.py",
-      "file_type": "code",
-      "norm_label": "apply_color_conf_feature.py",
-      "source_file": "scripts/apply_color_conf_feature.py",
-      "source_location": "L1"
-    },
-    {
-      "id": "docs_shell_utilities_7_tarts_su\u00edte_de_screensavers_em_rust_braille_canvas",
-      "label": "7. tarts \u2014 Su\u00edte de Screensavers em Rust (Braille Canvas)",
-      "_origin": "ast",
-      "community": 86,
-      "community_name": "7. tarts \u2014 Su\u00edte de Screensavers em Rust (Braille Canvas)",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "7. tarts \u2014 suite de screensavers em rust (braille canvas)",
-      "source_file": "docs/SHELL_UTILITIES.md",
-      "source_location": "L264"
-    },
-    {
-      "id": "docs_shell_utilities_cat\u00e1logo_completo_dos_12_efeitos",
-      "label": "Cat\u00e1logo Completo dos 12 Efeitos:",
-      "_origin": "ast",
-      "community": 86,
-      "community_name": "7. tarts \u2014 Su\u00edte de Screensavers em Rust (Braille Canvas)",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "catalogo completo dos 12 efeitos:",
-      "source_file": "docs/SHELL_UTILITIES.md",
-      "source_location": "L286"
-    },
-    {
-      "id": "docs_shell_utilities_comandos_de_destaque",
-      "label": "Comandos de Destaque:",
-      "_origin": "ast",
-      "community": 86,
-      "community_name": "7. tarts \u2014 Su\u00edte de Screensavers em Rust (Braille Canvas)",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "comandos de destaque:",
-      "source_file": "docs/SHELL_UTILITIES.md",
-      "source_location": "L271"
     },
     {
       "id": "agents_theme_changer",
@@ -16588,6 +16680,90 @@
       "weight": 1.0
     },
     {
+      "source": "scripts_apply_font_main",
+      "target": "scripts_cdp_helper_discoverdevtoolspages",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "scripts/apply_font.js",
+      "source_location": "L146",
+      "weight": 1.0
+    },
+    {
+      "source": "scripts_apply_font_main",
+      "target": "scripts_cdp_helper_selectpagetargets",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "scripts/apply_font.js",
+      "source_location": "L153",
+      "weight": 1.0
+    },
+    {
+      "source": "scripts_apply_font_main",
+      "target": "scripts_cdp_helper_injectintotargets",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "scripts/apply_font.js",
+      "source_location": "L259",
+      "weight": 1.0
+    },
+    {
+      "source": "scripts_apply_live_theme_main",
+      "target": "scripts_cdp_helper_discoverdevtoolspages",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "scripts/apply_live_theme.js",
+      "source_location": "L522",
+      "weight": 1.0
+    },
+    {
+      "source": "scripts_apply_live_theme_main",
+      "target": "scripts_cdp_helper_selectpagetargets",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "scripts/apply_live_theme.js",
+      "source_location": "L528",
+      "weight": 1.0
+    },
+    {
+      "source": "scripts_apply_live_theme_main",
+      "target": "scripts_cdp_helper_injectintotargets",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "scripts/apply_live_theme.js",
+      "source_location": "L684",
+      "weight": 1.0
+    },
+    {
+      "source": "scripts_cdp_helper_injectintotargets",
+      "target": "scripts_cdp_helper_injectintopage",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "scripts/cdp_helper.js",
+      "source_location": "L115",
+      "weight": 1.0
+    },
+    {
       "source": "scripts_theme_changer_apply_font_live",
       "target": "scripts_theme_changer_get_script_path",
       "relation": "calls",
@@ -16620,7 +16796,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "scripts/theme_changer.py",
-      "source_location": "L761",
+      "source_location": "L763",
       "weight": 1.0
     },
     {
@@ -16632,7 +16808,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "scripts/theme_changer.py",
-      "source_location": "L783",
+      "source_location": "L785",
       "weight": 1.0
     },
     {
@@ -16644,7 +16820,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "scripts/theme_changer.py",
-      "source_location": "L896",
+      "source_location": "L898",
       "weight": 1.0
     },
     {
@@ -16656,7 +16832,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "scripts/theme_changer.py",
-      "source_location": "L950",
+      "source_location": "L952",
       "weight": 1.0
     },
     {
@@ -16668,7 +16844,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "scripts/theme_changer.py",
-      "source_location": "L960",
+      "source_location": "L962",
       "weight": 1.0
     },
     {
@@ -16680,7 +16856,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "scripts/theme_changer.py",
-      "source_location": "L829",
+      "source_location": "L831",
       "weight": 1.0
     },
     {
@@ -16692,7 +16868,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "scripts/theme_changer.py",
-      "source_location": "L1001",
+      "source_location": "L1003",
       "weight": 1.0
     },
     {
@@ -16704,7 +16880,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "scripts/theme_changer.py",
-      "source_location": "L1012",
+      "source_location": "L1014",
       "weight": 1.0
     },
     {
@@ -16716,7 +16892,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "scripts/theme_changer.py",
-      "source_location": "L1029",
+      "source_location": "L1031",
       "weight": 1.0
     },
     {
@@ -16728,7 +16904,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "scripts/theme_changer.py",
-      "source_location": "L1030",
+      "source_location": "L1032",
       "weight": 1.0
     },
     {
@@ -16740,7 +16916,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "scripts/theme_changer.py",
-      "source_location": "L1031",
+      "source_location": "L1033",
       "weight": 1.0
     },
     {
@@ -16752,7 +16928,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "scripts/theme_changer.py",
-      "source_location": "L971",
+      "source_location": "L973",
       "weight": 1.0
     },
     {
@@ -16764,7 +16940,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "scripts/theme_changer.py",
-      "source_location": "L976",
+      "source_location": "L978",
       "weight": 1.0
     },
     {
@@ -16776,7 +16952,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "scripts/theme_changer.py",
-      "source_location": "L981",
+      "source_location": "L983",
       "weight": 1.0
     },
     {
@@ -16788,7 +16964,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "scripts/theme_changer.py",
-      "source_location": "L986",
+      "source_location": "L988",
       "weight": 1.0
     },
     {
@@ -16800,7 +16976,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "scripts/theme_changer.py",
-      "source_location": "L993",
+      "source_location": "L995",
       "weight": 1.0
     },
     {
@@ -16872,7 +17048,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "scripts/theme_server.py",
-      "source_location": "L1819",
+      "source_location": "L1834",
       "weight": 1.0
     },
     {
@@ -16884,7 +17060,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "scripts/theme_server.py",
-      "source_location": "L1820",
+      "source_location": "L1835",
       "weight": 1.0
     },
     {
@@ -16920,7 +17096,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "scripts/theme_server.py",
-      "source_location": "L1332",
+      "source_location": "L1347",
       "weight": 1.0
     },
     {
@@ -16932,7 +17108,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "scripts/theme_server.py",
-      "source_location": "L1333",
+      "source_location": "L1348",
       "weight": 1.0
     },
     {
@@ -16944,7 +17120,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "scripts/theme_server.py",
-      "source_location": "L1344",
+      "source_location": "L1359",
       "weight": 1.0
     },
     {
@@ -16956,7 +17132,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "scripts/theme_server.py",
-      "source_location": "L1356",
+      "source_location": "L1371",
       "weight": 1.0
     },
     {
@@ -16968,7 +17144,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "scripts/theme_server.py",
-      "source_location": "L1364",
+      "source_location": "L1379",
       "weight": 1.0
     },
     {
@@ -16980,7 +17156,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "scripts/theme_server.py",
-      "source_location": "L1395",
+      "source_location": "L1410",
       "weight": 1.0
     },
     {
@@ -16992,7 +17168,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "scripts/theme_server.py",
-      "source_location": "L1429",
+      "source_location": "L1444",
       "weight": 1.0
     },
     {
@@ -17028,7 +17204,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "scripts/theme_server.py",
-      "source_location": "L1461",
+      "source_location": "L1476",
       "weight": 1.0
     },
     {
@@ -17040,7 +17216,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "scripts/theme_server.py",
-      "source_location": "L1474",
+      "source_location": "L1489",
       "weight": 1.0
     },
     {
@@ -17052,7 +17228,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "scripts/theme_server.py",
-      "source_location": "L1482",
+      "source_location": "L1497",
       "weight": 1.0
     },
     {
@@ -17064,7 +17240,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "scripts/theme_server.py",
-      "source_location": "L1508",
+      "source_location": "L1523",
       "weight": 1.0
     },
     {
@@ -17076,7 +17252,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "scripts/theme_server.py",
-      "source_location": "L1523",
+      "source_location": "L1538",
       "weight": 1.0
     },
     {
@@ -17088,7 +17264,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "scripts/theme_server.py",
-      "source_location": "L1537",
+      "source_location": "L1552",
       "weight": 1.0
     },
     {
@@ -17100,7 +17276,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "scripts/theme_server.py",
-      "source_location": "L1552",
+      "source_location": "L1567",
       "weight": 1.0
     },
     {
@@ -17112,7 +17288,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "scripts/theme_server.py",
-      "source_location": "L1569",
+      "source_location": "L1584",
       "weight": 1.0
     },
     {
@@ -17124,7 +17300,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "scripts/theme_server.py",
-      "source_location": "L1581",
+      "source_location": "L1596",
       "weight": 1.0
     },
     {
@@ -17136,7 +17312,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "scripts/theme_server.py",
-      "source_location": "L1630",
+      "source_location": "L1645",
       "weight": 1.0
     },
     {
@@ -17148,7 +17324,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "scripts/theme_server.py",
-      "source_location": "L1660",
+      "source_location": "L1675",
       "weight": 1.0
     },
     {
@@ -17160,7 +17336,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "scripts/theme_server.py",
-      "source_location": "L1662",
+      "source_location": "L1677",
       "weight": 1.0
     },
     {
@@ -17172,7 +17348,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "scripts/theme_server.py",
-      "source_location": "L1714",
+      "source_location": "L1729",
       "weight": 1.0
     },
     {
@@ -17256,7 +17432,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "theme_server.py",
-      "source_location": "L1860",
+      "source_location": "L1834",
       "weight": 1.0
     },
     {
@@ -17268,7 +17444,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "theme_server.py",
-      "source_location": "L1861",
+      "source_location": "L1835",
       "weight": 1.0
     },
     {
@@ -17304,7 +17480,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "theme_server.py",
-      "source_location": "L1357",
+      "source_location": "L1347",
       "weight": 1.0
     },
     {
@@ -17316,7 +17492,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "theme_server.py",
-      "source_location": "L1358",
+      "source_location": "L1348",
       "weight": 1.0
     },
     {
@@ -17328,7 +17504,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "theme_server.py",
-      "source_location": "L1369",
+      "source_location": "L1359",
       "weight": 1.0
     },
     {
@@ -17340,7 +17516,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "theme_server.py",
-      "source_location": "L1381",
+      "source_location": "L1371",
       "weight": 1.0
     },
     {
@@ -17352,7 +17528,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "theme_server.py",
-      "source_location": "L1389",
+      "source_location": "L1379",
       "weight": 1.0
     },
     {
@@ -17364,7 +17540,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "theme_server.py",
-      "source_location": "L1420",
+      "source_location": "L1410",
       "weight": 1.0
     },
     {
@@ -17376,7 +17552,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "theme_server.py",
-      "source_location": "L1454",
+      "source_location": "L1444",
       "weight": 1.0
     },
     {
@@ -17412,7 +17588,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "theme_server.py",
-      "source_location": "L1486",
+      "source_location": "L1476",
       "weight": 1.0
     },
     {
@@ -17424,7 +17600,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "theme_server.py",
-      "source_location": "L1499",
+      "source_location": "L1489",
       "weight": 1.0
     },
     {
@@ -17436,7 +17612,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "theme_server.py",
-      "source_location": "L1507",
+      "source_location": "L1497",
       "weight": 1.0
     },
     {
@@ -17448,7 +17624,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "theme_server.py",
-      "source_location": "L1533",
+      "source_location": "L1523",
       "weight": 1.0
     },
     {
@@ -17460,7 +17636,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "theme_server.py",
-      "source_location": "L1548",
+      "source_location": "L1538",
       "weight": 1.0
     },
     {
@@ -17472,7 +17648,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "theme_server.py",
-      "source_location": "L1562",
+      "source_location": "L1552",
       "weight": 1.0
     },
     {
@@ -17484,7 +17660,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "theme_server.py",
-      "source_location": "L1577",
+      "source_location": "L1567",
       "weight": 1.0
     },
     {
@@ -17496,7 +17672,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "theme_server.py",
-      "source_location": "L1594",
+      "source_location": "L1584",
       "weight": 1.0
     },
     {
@@ -17508,7 +17684,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "theme_server.py",
-      "source_location": "L1606",
+      "source_location": "L1596",
       "weight": 1.0
     },
     {
@@ -17520,7 +17696,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "theme_server.py",
-      "source_location": "L1655",
+      "source_location": "L1645",
       "weight": 1.0
     },
     {
@@ -17532,7 +17708,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "theme_server.py",
-      "source_location": "L1685",
+      "source_location": "L1675",
       "weight": 1.0
     },
     {
@@ -17544,7 +17720,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "theme_server.py",
-      "source_location": "L1687",
+      "source_location": "L1677",
       "weight": 1.0
     },
     {
@@ -17556,7 +17732,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "theme_server.py",
-      "source_location": "L1755",
+      "source_location": "L1729",
       "weight": 1.0
     },
     {
@@ -22852,6 +23028,78 @@
       "weight": 1.0
     },
     {
+      "source": "scripts_apply_font",
+      "target": "scripts_cdp_helper_discoverdevtoolspages",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "scripts/apply_font.js",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "scripts_apply_font",
+      "target": "scripts_cdp_helper_injectintotargets",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "scripts/apply_font.js",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "scripts_apply_font",
+      "target": "scripts_cdp_helper_selectpagetargets",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "scripts/apply_font.js",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "scripts_apply_live_theme",
+      "target": "scripts_cdp_helper_discoverdevtoolspages",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "scripts/apply_live_theme.js",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "scripts_apply_live_theme",
+      "target": "scripts_cdp_helper_injectintotargets",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "scripts/apply_live_theme.js",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "scripts_apply_live_theme",
+      "target": "scripts_cdp_helper_selectpagetargets",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "scripts/apply_live_theme.js",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
       "source": "tests_test_e2e_portability",
       "target": "theme_server",
       "relation": "imports",
@@ -22873,6 +23121,30 @@
       "context": "import",
       "source_file": "js/webgl-backgrounds.js",
       "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "scripts_apply_font",
+      "target": "scripts_cdp_helper",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "scripts/apply_font.js",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "scripts_apply_live_theme",
+      "target": "scripts_cdp_helper",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "scripts/apply_live_theme.js",
+      "source_location": "L3",
       "weight": 1.0
     },
     {
@@ -27904,17 +28176,6 @@
       "weight": 1.0
     },
     {
-      "source": "scripts_apply_color_conf_feature",
-      "target": "scripts_apply_color_conf_feature_update_html_file",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "scripts/apply_color_conf_feature.py",
-      "source_location": "L4",
-      "weight": 1.0
-    },
-    {
       "source": "scripts_apply_font",
       "target": "scripts_apply_font_fs",
       "relation": "contains",
@@ -27933,7 +28194,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "scripts/apply_font.js",
-      "source_location": "L140",
+      "source_location": "L141",
       "weight": 1.0
     },
     {
@@ -27949,13 +28210,24 @@
     },
     {
       "source": "scripts_apply_font",
+      "target": "scripts_apply_font_discoverdevtoolspages_selectpagetargets_injectintotargets",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "scripts/apply_font.js",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "scripts_apply_font",
       "target": "scripts_apply_font_fonts",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "scripts/apply_font.js",
-      "source_location": "L4",
+      "source_location": "L5",
       "weight": 1.0
     },
     {
@@ -27977,7 +28249,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "scripts/apply_live_theme.js",
-      "source_location": "L137",
+      "source_location": "L138",
       "weight": 1.0
     },
     {
@@ -27993,13 +28265,24 @@
     },
     {
       "source": "scripts_apply_live_theme",
+      "target": "scripts_apply_live_theme_discoverdevtoolspages_selectpagetargets_injectintotargets",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "scripts/apply_live_theme.js",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "scripts_apply_live_theme",
       "target": "scripts_apply_live_theme_fonts",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "scripts/apply_live_theme.js",
-      "source_location": "L4",
+      "source_location": "L5",
       "weight": 1.0
     },
     {
@@ -28010,7 +28293,40 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "scripts/apply_live_theme.js",
-      "source_location": "L517",
+      "source_location": "L518",
+      "weight": 1.0
+    },
+    {
+      "source": "scripts_cdp_helper",
+      "target": "scripts_cdp_helper_fs",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "scripts/cdp_helper.js",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "scripts_cdp_helper",
+      "target": "scripts_cdp_helper_path",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "scripts/cdp_helper.js",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "scripts_cdp_helper",
+      "target": "scripts_cdp_helper_injectintopage",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "scripts/cdp_helper.js",
+      "source_location": "L69",
       "weight": 1.0
     },
     {
@@ -28109,7 +28425,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "scripts/theme_changer.py",
-      "source_location": "L719",
+      "source_location": "L721",
       "weight": 1.0
     },
     {
@@ -28120,7 +28436,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "scripts/theme_changer.py",
-      "source_location": "L755",
+      "source_location": "L757",
       "weight": 1.0
     },
     {
@@ -28131,7 +28447,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "scripts/theme_changer.py",
-      "source_location": "L824",
+      "source_location": "L826",
       "weight": 1.0
     },
     {
@@ -28142,7 +28458,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "scripts/theme_changer.py",
-      "source_location": "L874",
+      "source_location": "L876",
       "weight": 1.0
     },
     {
@@ -28153,7 +28469,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "scripts/theme_changer.py",
-      "source_location": "L891",
+      "source_location": "L893",
       "weight": 1.0
     },
     {
@@ -28164,7 +28480,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "scripts/theme_changer.py",
-      "source_location": "L964",
+      "source_location": "L966",
       "weight": 1.0
     },
     {
@@ -28208,7 +28524,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "scripts/theme_server.py",
-      "source_location": "L1792",
+      "source_location": "L1807",
       "weight": 1.0
     },
     {
@@ -28219,7 +28535,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "scripts/theme_server.py",
-      "source_location": "L1818",
+      "source_location": "L1833",
       "weight": 1.0
     },
     {
@@ -28626,7 +28942,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "theme_server.py",
-      "source_location": "L1833",
+      "source_location": "L1807",
       "weight": 1.0
     },
     {
@@ -28637,7 +28953,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "theme_server.py",
-      "source_location": "L1859",
+      "source_location": "L1833",
       "weight": 1.0
     },
     {
@@ -32300,7 +32616,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "scripts/theme_server.py",
-      "source_location": "L1442",
+      "source_location": "L1457",
       "weight": 1.0
     },
     {
@@ -32542,7 +32858,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "theme_server.py",
-      "source_location": "L1467",
+      "source_location": "L1457",
       "weight": 1.0
     },
     {
@@ -32612,14 +32928,14 @@
       "weight": 1.0
     },
     {
-      "source": "scripts_theme_changer_rationale_892",
+      "source": "scripts_theme_changer_rationale_894",
       "target": "scripts_theme_changer_handle_service",
       "relation": "rationale_for",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "scripts/theme_changer.py",
-      "source_location": "L892",
+      "source_location": "L894",
       "weight": 1.0
     },
     {
@@ -33498,6 +33814,54 @@
       "weight": 1.0
     },
     {
+      "source": "scripts_cdp_helper",
+      "target": "scripts_cdp_helper_getcandidateportfiles",
+      "relation": "indirect_call",
+      "_origin": "ast",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "context": "collection",
+      "source_file": "scripts/cdp_helper.js",
+      "source_location": "L119",
+      "weight": 1.0
+    },
+    {
+      "source": "scripts_cdp_helper",
+      "target": "scripts_cdp_helper_discoverdevtoolspages",
+      "relation": "indirect_call",
+      "_origin": "ast",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "context": "collection",
+      "source_file": "scripts/cdp_helper.js",
+      "source_location": "L120",
+      "weight": 1.0
+    },
+    {
+      "source": "scripts_cdp_helper",
+      "target": "scripts_cdp_helper_selectpagetargets",
+      "relation": "indirect_call",
+      "_origin": "ast",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "context": "collection",
+      "source_file": "scripts/cdp_helper.js",
+      "source_location": "L121",
+      "weight": 1.0
+    },
+    {
+      "source": "scripts_cdp_helper",
+      "target": "scripts_cdp_helper_injectintotargets",
+      "relation": "indirect_call",
+      "_origin": "ast",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "context": "collection",
+      "source_file": "scripts/cdp_helper.js",
+      "source_location": "L122",
+      "weight": 1.0
+    },
+    {
       "source": "web_js_ogl_constructor",
       "target": "web_js_ogl_b",
       "relation": "indirect_call",
@@ -33607,5 +33971,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "ce43d20992643bbeaa8ca3ed3b5a2ffd3fdb8ea5"
+  "built_at_commit": "76ef51f00e78fa7ef6a0c77a8b823b2dffc77c28"
 }

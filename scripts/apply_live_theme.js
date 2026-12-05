@@ -1,5 +1,6 @@
 const fs = require("fs");
 const path = require("path");
+const { discoverDevToolsPages, selectPageTargets, injectIntoTargets } = require("./cdp_helper");
 
 const FONTS = {
   jetbrains: {
@@ -518,55 +519,14 @@ async function main() {
   const themeKey = (process.argv[2] || "green").toLowerCase().replace(/^-+/, "");
   const theme = THEMES_CSS[themeKey] || THEMES_CSS.green;
 
-  const possiblePortFiles = [
-    path.join(process.env.HOME, "Library/Application Support/Antigravity/DevToolsActivePort"),
-    path.join(process.env.HOME, ".gemini/antigravity/DevToolsActivePort"),
-    path.join(process.env.HOME, ".gemini/config/DevToolsActivePort")
-  ];
-
-  // Busca adicional dinâmica em sessões ativas do Antigravity
-  try {
-    const brainBase = path.join(process.env.HOME, ".gemini/antigravity/brain");
-    if (fs.existsSync(brainBase)) {
-      const dirs = fs.readdirSync(brainBase);
-      for (const d of dirs) {
-        const pFile = path.join(brainBase, d, "DevToolsActivePort");
-        if (fs.existsSync(pFile)) {
-          possiblePortFiles.push(pFile);
-        }
-      }
-    }
-  } catch (e) {}
-
-  let port = null;
-  for (const f of possiblePortFiles) {
-    try {
-      if (fs.existsSync(f)) {
-        const lines = fs.readFileSync(f, "utf-8").trim().split("\n");
-        if (lines[0]) {
-          port = lines[0].trim();
-          break;
-        }
-      }
-    } catch (e) {}
-  }
-
-  if (!port) {
-    console.log("[i] Antigravity DevToolsActivePort não encontrado (app fechado).");
+  const discovered = await discoverDevToolsPages();
+  if (!discovered) {
+    console.log("[i] Antigravity sem porta DevTools/CDP ativa.");
     return;
   }
 
-  let pages;
-  try {
-    const res = await fetch(`http://127.0.0.1:${port}/json`);
-    pages = await res.json();
-  } catch (err) {
-    console.log("[i] Não foi possível conectar ao DevTools do Antigravity:", err.message);
-    return;
-  }
-
-  const page = pages.find(p => p.type === "page");
-  if (!page || !page.webSocketDebuggerUrl) {
+  const targets = selectPageTargets(discovered.pages);
+  if (targets.length === 0) {
     console.log("[i] Nenhuma página ativa encontrada no DevTools.");
     return;
   }
@@ -585,8 +545,6 @@ async function main() {
   const font = FONTS[activeFontKey] || FONTS.cascadia;
   const ligVal = font.ligatures ? '"liga" 1, "calt" 1' : '"liga" 0, "calt" 0';
   const primaryCodeFont = font.codeFont.split(',')[0].replace(/['"]/g, '').trim();
-
-  const ws = new WebSocket(page.webSocketDebuggerUrl);
 
   const fontCssRules = activeScope === "full" ? `
     :root {
@@ -723,55 +681,13 @@ async function main() {
     })()
   `;
 
-  await new Promise((resolve) => {
-    let closed = false;
-    let timer = setTimeout(() => {
-      closed = true;
-      try { ws.close(); } catch(e) {}
-      resolve();
-    }, 1500);
-
-    ws.onopen = () => {
-      ws.send(JSON.stringify({
-        id: 1,
-        method: "Runtime.evaluate",
-        params: { expression: jsCode, returnByValue: true }
-      }));
-      ws.send(JSON.stringify({
-        id: 2,
-        method: "Page.addScriptToEvaluateOnNewDocument",
-        params: { source: jsCode }
-      }));
-    };
-
-    ws.onmessage = (evt) => {
-      try {
-        const data = JSON.parse(evt.data);
-        if (data.id === 1) {
-          clearTimeout(timer);
-          closed = true;
-          if (data.result && data.result.result && data.result.result.value) {
-            console.log("[✓] Tema & Fonte sincronizados ao vivo:", data.result.result.value);
-          }
-          ws.close();
-          resolve();
-        }
-      } catch (e) {
-        clearTimeout(timer);
-        closed = true;
-        ws.close();
-        resolve();
-      }
-    };
-
-    ws.onerror = (err) => {
-      if (!closed) {
-        clearTimeout(timer);
-        console.error("[!] Erro WebSocket DevTools:", err.message);
-        resolve();
-      }
-    };
-  });
+  const results = await injectIntoTargets(targets, jsCode);
+  const applied = results.find(r => r.ok);
+  if (applied) {
+    console.log("[✓] Tema & Fonte sincronizados ao vivo:", applied.value);
+  } else {
+    console.error("[!] Erro WebSocket DevTools:", JSON.stringify(results));
+  }
 }
 
 main().catch(console.error);

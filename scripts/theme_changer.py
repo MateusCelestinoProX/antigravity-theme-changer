@@ -706,7 +706,9 @@ def apply_font_live(font_key, scope="full"):
             res = subprocess.run(["node", str(script_path), font_key, scope], capture_output=True, text=True, timeout=5)
             if res.stdout:
                 print(res.stdout.strip())
-            return True
+            if res.stderr:
+                print(res.stderr.strip())
+            return res.returncode == 0
         except Exception as e:
             print("[!] Erro ao aplicar fonte:", e)
             return False

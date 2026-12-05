@@ -1,5 +1,6 @@
 const fs = require("fs");
 const path = require("path");
+const { discoverDevToolsPages, selectPageTargets, injectIntoTargets } = require("./cdp_helper");
 
 const FONTS = {
   jetbrains: {
@@ -142,56 +143,18 @@ async function main() {
   const scope = (process.argv[3] || "full").toLowerCase();
   const font = FONTS[fontKey] || FONTS.jetbrains;
 
-  const possiblePortFiles = [
-    path.join(process.env.HOME, "Library/Application Support/Antigravity/DevToolsActivePort"),
-    path.join(process.env.HOME, ".gemini/antigravity/DevToolsActivePort"),
-    path.join(process.env.HOME, ".gemini/config/DevToolsActivePort")
-  ];
-
-  // Busca adicional dinâmica em sessões ativas do Antigravity
-  try {
-    const brainBase = path.join(process.env.HOME, ".gemini/antigravity/brain");
-    if (fs.existsSync(brainBase)) {
-      const dirs = fs.readdirSync(brainBase);
-      for (const d of dirs) {
-        const pFile = path.join(brainBase, d, "DevToolsActivePort");
-        if (fs.existsSync(pFile)) {
-          possiblePortFiles.push(pFile);
-        }
-      }
-    }
-  } catch (e) {}
-
-  let port = null;
-  for (const f of possiblePortFiles) {
-    try {
-      if (fs.existsSync(f)) {
-        const lines = fs.readFileSync(f, "utf-8").trim().split("\n");
-        if (lines[0]) {
-          port = lines[0].trim();
-          break;
-        }
-      }
-    } catch (e) {}
-  }
-
-  if (!port) {
-    console.log("[i] Antigravity DevToolsActivePort não encontrado.");
+  const discovered = await discoverDevToolsPages();
+  if (!discovered) {
+    console.error("[!] Antigravity sem porta DevTools/CDP ativa. Reinicie o Antigravity com --remote-debugging-port=9222 para aplicar fontes ao vivo.");
+    process.exitCode = 1;
     return;
   }
 
-  let pages;
-  try {
-    const res = await fetch(`http://127.0.0.1:${port}/json`);
-    pages = await res.json();
-  } catch (err) {
-    console.log("[i] Erro ao conectar no DevTools:", err.message);
-    return;
-  }
+  const targets = selectPageTargets(discovered.pages);
 
-  const page = pages.find(p => p.type === "page");
-  if (!page || !page.webSocketDebuggerUrl) {
-    console.log("[i] Nenhuma página ativa encontrada!");
+  if (targets.length === 0) {
+    console.error("[!] Nenhuma página ativa encontrada no DevTools do Antigravity.");
+    process.exitCode = 1;
     return;
   }
 
@@ -293,7 +256,16 @@ async function main() {
     })()
   `;
 
-  // Update active_font.json state
+  const results = await injectIntoTargets(targets, jsCode);
+  const appliedResult = results.find(r => r.ok);
+
+  if (!appliedResult) {
+    console.error("[!] Falha ao injetar fonte via DevTools CDP:", JSON.stringify(results));
+    process.exitCode = 1;
+    return;
+  }
+
+  // Update active_font.json state only after confirmed injection
   const activeFontPath = path.join(process.env.HOME, ".gemini/config/active_font.json");
   try {
     fs.writeFileSync(activeFontPath, JSON.stringify({
@@ -305,51 +277,7 @@ async function main() {
     }, null, 2), "utf-8");
   } catch(e) {}
 
-  await new Promise((resolve) => {
-    const ws = new WebSocket(page.webSocketDebuggerUrl);
-    let timer = setTimeout(() => {
-      try { ws.close(); } catch(e) {}
-      resolve();
-    }, 1500);
-
-    ws.onopen = () => {
-      ws.send(JSON.stringify({
-        id: 1,
-        method: "Runtime.evaluate",
-        params: { expression: jsCode, returnByValue: true }
-      }));
-
-      ws.send(JSON.stringify({
-        id: 2,
-        method: "Page.addScriptToEvaluateOnNewDocument",
-        params: { source: jsCode }
-      }));
-    };
-
-    ws.onmessage = (evt) => {
-      try {
-        const data = JSON.parse(evt.data);
-        if (data.id === 1) {
-          clearTimeout(timer);
-          if (data.result && data.result.result && data.result.result.value) {
-            console.log("[✓] Fonte aplicada com sucesso:", JSON.stringify(data.result.result.value));
-          }
-          ws.close();
-          resolve();
-        }
-      } catch (e) {
-        clearTimeout(timer);
-        ws.close();
-        resolve();
-      }
-    };
-
-    ws.onerror = (err) => {
-      clearTimeout(timer);
-      console.error("[!] Erro WebSocket DevTools:", err.message);
-      resolve();
-    };
-  });
+  console.log("[✓] Fonte aplicada com sucesso:", JSON.stringify(appliedResult.value));
 }
 
 (async () => {

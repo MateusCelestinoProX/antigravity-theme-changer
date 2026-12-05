@@ -1164,27 +1164,42 @@ class ThemeHandler(http.server.SimpleHTTPRequestHandler):
                     Path.home() / ".gemini/antigravity/scratch/antigravity-theme-changer/scripts/apply_font.js"
                 ]
                 output = ""
+                err_output = ""
+                applied_ok = False
                 for s in candidate_scripts:
                     if s.exists():
                         try:
                             res = subprocess.run(["node", str(s), font_target, scope], capture_output=True, text=True, timeout=5)
                             output = res.stdout.strip()
+                            err_output = res.stderr.strip()
+                            applied_ok = (res.returncode == 0)
                         except Exception as font_err:
-                            output = str(font_err)
+                            err_output = str(font_err)
                         break
 
-                self.send_response(200)
+                self.send_response(200 if applied_ok else 503)
                 self.send_header("Content-Type", "application/json")
                 self.send_cors_headers()
                 self.end_headers()
-                resp = {
-                    "success": True,
-                    "font": font_target,
-                    "scope": scope,
-                    "name": valid_fonts[font_target],
-                    "message": f"Fonte {valid_fonts[font_target]} aplicada com sucesso no Google Antigravity!",
-                    "output": output
-                }
+                if applied_ok:
+                    resp = {
+                        "success": True,
+                        "font": font_target,
+                        "scope": scope,
+                        "name": valid_fonts[font_target],
+                        "message": f"Fonte {valid_fonts[font_target]} aplicada com sucesso no Google Antigravity!",
+                        "output": output
+                    }
+                else:
+                    detail = err_output or output or "DevTools/CDP do Antigravity inacessível (inicie com --remote-debugging-port=9222)."
+                    resp = {
+                        "success": False,
+                        "font": font_target,
+                        "scope": scope,
+                        "name": valid_fonts[font_target],
+                        "error": detail,
+                        "output": output
+                    }
                 self.wfile.write(json.dumps(resp).encode("utf-8"))
                 return
             except Exception as e:
