@@ -192,6 +192,42 @@ THEMES = {
             "primaryForegroundOverride": "#000000"
         }
     },
+    "orange": {
+        "name": "Full Hyper Plasma Orange",
+        "category": "full",
+        "description": "Laranja plasma incandescente sobre preto vulcânico de altíssimo impacto visual.",
+        "theme_mode": "THEME_MODE_DARK",
+        "seeds": {
+            "background": "#0E0500",
+            "primary": "#FF5E00",
+            "foregroundOverride": "#FF7A1A",
+            "primaryForegroundOverride": "#000000"
+        }
+    },
+    "violet": {
+        "name": "Full Quantum Neon Violet",
+        "category": "full",
+        "description": "Violeta quântico fluorescente puro sobre fundo abissal com contraste extremo.",
+        "theme_mode": "THEME_MODE_DARK",
+        "seeds": {
+            "background": "#080210",
+            "primary": "#B026FF",
+            "foregroundOverride": "#C76BFF",
+            "primaryForegroundOverride": "#FFFFFF"
+        }
+    },
+    "lime": {
+        "name": "Full Biohazard Acid Lime",
+        "category": "full",
+        "description": "Verde-limão radioativo estilo terminal biohazard com nitidez e energia máxima.",
+        "theme_mode": "THEME_MODE_DARK",
+        "seeds": {
+            "background": "#060B00",
+            "primary": "#B4FF00",
+            "foregroundOverride": "#B4FF00",
+            "primaryForegroundOverride": "#000000"
+        }
+    },
 
     # === CATEGORIA 2: MODO ESCURO (DARK COM FILTRO AVELUDADO) ===
     "cappuccino": {
@@ -326,125 +362,173 @@ THEMES = {
             "primaryForegroundOverride": "#080616"
         }
     },
+    "dark-teal": {
+        "name": "Deep Abyssal Teal",
+        "category": "dark",
+        "description": "Dark mode oceânico abissal com turquesa bioluminescente de alta clareza.",
+        "theme_mode": "THEME_MODE_DARK",
+        "seeds": {
+            "background": "#041114",
+            "primary": "#00E5CC",
+            "foregroundOverride": "#D6FFF9",
+            "primaryForegroundOverride": "#041114"
+        }
+    },
+    "dark-gold": {
+        "name": "Obsidian Champagne Gold",
+        "category": "dark",
+        "description": "Dark mode ébano neutro com acentos luxuosos em ouro champagne luminoso.",
+        "theme_mode": "THEME_MODE_DARK",
+        "seeds": {
+            "background": "#0D0C10",
+            "primary": "#FFD166",
+            "foregroundOverride": "#FFF8E1",
+            "primaryForegroundOverride": "#0D0C10"
+        }
+    },
+    "dark-magenta": {
+        "name": "Velvet Neon Orchid",
+        "category": "dark",
+        "description": "Dark mode aveludado em ameixa escura com destaques vibrantes em orquídea neon.",
+        "theme_mode": "THEME_MODE_DARK",
+        "seeds": {
+            "background": "#140916",
+            "primary": "#F43F9E",
+            "foregroundOverride": "#FCE7F3",
+            "primaryForegroundOverride": "#FFFFFF"
+        }
+    },
+    "dark-cobalt": {
+        "name": "Deep Cobalt Electric",
+        "category": "dark",
+        "description": "Dark mode azul-noite profundo com acentos em cobalto elétrico saturado.",
+        "theme_mode": "THEME_MODE_DARK",
+        "seeds": {
+            "background": "#060A18",
+            "primary": "#4D8BFF",
+            "foregroundOverride": "#E6EEFF",
+            "primaryForegroundOverride": "#060A18"
+        }
+    },
 
-    # === CATEGORIA 3: MODO CLARO (LIGHT + COR SECUNDÁRIA) ===
+    # === CATEGORIA 3: MODO CLARO (LIGHT LUMINARY ULTRA-SATURADO & BRILHANTE) ===
     "light-emerald": {
         "name": "Light Emerald",
         "category": "light",
-        "description": "Modo claro refinado com base pura e cor secundária em verde esmeralda vibrante.",
+        "description": "Modo claro luminoso com base cristalina e esmeralda neon hiper-saturado.",
         "theme_mode": "THEME_MODE_LIGHT",
         "seeds": {
-            "background": "#F7FDF9",
-            "primary": "#059669",
-            "foregroundOverride": "#064E3B",
+            "background": "#DAFFEB",
+            "primary": "#00D678",
+            "foregroundOverride": "#023822",
             "primaryForegroundOverride": "#FFFFFF"
         }
     },
     "light-sapphire": {
         "name": "Light Sapphire",
         "category": "light",
-        "description": "Modo claro cristalino com base suave e cor secundária em azul safira executivo.",
+        "description": "Modo claro cristalino com base radiante e azul safira elétrico saturado.",
         "theme_mode": "THEME_MODE_LIGHT",
         "seeds": {
-            "background": "#F8FAFC",
-            "primary": "#0284C7",
-            "foregroundOverride": "#0F172A",
+            "background": "#DFF1FF",
+            "primary": "#009EFF",
+            "foregroundOverride": "#06203B",
             "primaryForegroundOverride": "#FFFFFF"
         }
     },
     "light-ruby": {
         "name": "Light Ruby",
         "category": "light",
-        "description": "Modo claro energizante com base pura e cor secundária em vermelho rubi contemporâneo.",
+        "description": "Modo claro energizante com base pura e vermelho rubi laser ultra vibrante.",
         "theme_mode": "THEME_MODE_LIGHT",
         "seeds": {
-            "background": "#FFF8F8",
-            "primary": "#E11D48",
-            "foregroundOverride": "#1E293B",
+            "background": "#FFE4E8",
+            "primary": "#FF1748",
+            "foregroundOverride": "#2E0610",
             "primaryForegroundOverride": "#FFFFFF"
         }
     },
     "light-lavender": {
         "name": "Light Lavender",
         "category": "light",
-        "description": "Modo claro moderno e harmônico com cor secundária em violeta ametista suave.",
+        "description": "Modo claro luminoso com violeta ametista elétrico de alta saturação.",
         "theme_mode": "THEME_MODE_LIGHT",
         "seeds": {
-            "background": "#FAF8FF",
-            "primary": "#7C3AED",
-            "foregroundOverride": "#1E1B4B",
+            "background": "#F1E5FF",
+            "primary": "#994DFF",
+            "foregroundOverride": "#1E094D",
             "primaryForegroundOverride": "#FFFFFF"
         }
     },
     "light-amber": {
         "name": "Light Amber Sunburst",
         "category": "light",
-        "description": "Modo claro acolhedor com cor secundária em âmbar solar dourado.",
+        "description": "Modo claro radiante com âmbar solar brilhante e alta vibração cromática.",
         "theme_mode": "THEME_MODE_LIGHT",
         "seeds": {
-            "background": "#FFFDF5",
-            "primary": "#D97706",
-            "foregroundOverride": "#1C1917",
-            "primaryForegroundOverride": "#FFFFFF"
+            "background": "#FFF3D8",
+            "primary": "#FF9D00",
+            "foregroundOverride": "#2B1700",
+            "primaryForegroundOverride": "#1C0F00"
         }
     },
     "light-latte": {
         "name": "Light Coffee Latte",
         "category": "light",
-        "description": "Modo claro marfim suave com cor secundária em café latte e caramelo expresso.",
+        "description": "Modo claro creme luminoso com caramelo expresso torrado e brilho quente.",
         "theme_mode": "THEME_MODE_LIGHT",
         "seeds": {
-            "background": "#FAF7F2",
-            "primary": "#9A3412",
-            "foregroundOverride": "#291E1A",
+            "background": "#FDEDDE",
+            "primary": "#F06414",
+            "foregroundOverride": "#2B160A",
             "primaryForegroundOverride": "#FFFFFF"
         }
     },
     "light-rose": {
         "name": "Light Rosé Wine",
         "category": "light",
-        "description": "Modo claro delicado e requintado com cor secundária em vinho rosé champagne.",
+        "description": "Modo claro vibrante com rosé berry brilhante e saturação intensificada.",
         "theme_mode": "THEME_MODE_LIGHT",
         "seeds": {
-            "background": "#FFF5F7",
-            "primary": "#BE123C",
-            "foregroundOverride": "#1F1116",
+            "background": "#FFE4EF",
+            "primary": "#FF1F75",
+            "foregroundOverride": "#300616",
             "primaryForegroundOverride": "#FFFFFF"
         }
     },
     "light-teal": {
         "name": "Light Ocean Teal",
         "category": "light",
-        "description": "Modo claro arejado inspirado em águas marinhas com cor secundária em teal límpido.",
+        "description": "Modo claro arejado com turquesa oceânico brilhante de saturação máxima.",
         "theme_mode": "THEME_MODE_LIGHT",
         "seeds": {
-            "background": "#F2FBF9",
-            "primary": "#0D9488",
-            "foregroundOverride": "#0F172A",
+            "background": "#D9FFFA",
+            "primary": "#00CFBD",
+            "foregroundOverride": "#022E2B",
             "primaryForegroundOverride": "#FFFFFF"
         }
     },
     "light-coral": {
         "name": "Light Coral Peach",
         "category": "light",
-        "description": "Modo claro aquecido com acentos em laranja coral e pêssego ensolarado.",
+        "description": "Modo claro ensolarado com coral fluorescente vibrante e brilho intenso.",
         "theme_mode": "THEME_MODE_LIGHT",
         "seeds": {
-            "background": "#FFF9F6",
-            "primary": "#EA580C",
-            "foregroundOverride": "#1C1917",
+            "background": "#FFE9E0",
+            "primary": "#FF5924",
+            "foregroundOverride": "#2E1006",
             "primaryForegroundOverride": "#FFFFFF"
         }
     },
     "light-indigo": {
         "name": "Light Electric Indigo",
         "category": "light",
-        "description": "Modo claro contemporâneo de alto contraste com tinta azul índigo e violeta.",
+        "description": "Modo claro de altíssimo contraste com azul índigo elétrico ultra saturado.",
         "theme_mode": "THEME_MODE_LIGHT",
         "seeds": {
-            "background": "#F8F9FE",
-            "primary": "#4F46E5",
-            "foregroundOverride": "#0F172A",
+            "background": "#E5E7FF",
+            "primary": "#5959FF",
+            "foregroundOverride": "#0A0F47",
             "primaryForegroundOverride": "#FFFFFF"
         }
     },
@@ -455,44 +539,128 @@ THEMES = {
         "theme_mode": "THEME_MODE_LIGHT",
         "seeds": {
             "background": "#FFFFFF",
-            "primary": "#111827",
-            "foregroundOverride": "#111827",
+            "primary": "#0F172A",
+            "foregroundOverride": "#0F172A",
             "primaryForegroundOverride": "#FFFFFF"
         }
     },
     "light-pistachio": {
         "name": "Light Pistachio Gelato",
         "category": "light",
-        "description": "Modo claro aveludado com base marfim suave e acentos gourmet em verde pistache siciliano.",
+        "description": "Modo claro luminoso com base cítrica suave e verde pistache vibrante saturado.",
         "theme_mode": "THEME_MODE_LIGHT",
         "seeds": {
-            "background": "#F8FAF0",
-            "primary": "#65A30D",
-            "foregroundOverride": "#1A2E05",
-            "primaryForegroundOverride": "#FFFFFF"
+            "background": "#EFFFD9",
+            "primary": "#7DE600",
+            "foregroundOverride": "#152E00",
+            "primaryForegroundOverride": "#122400"
         }
     },
     "light-terracotta": {
         "name": "Light Tuscan Terracotta",
         "category": "light",
-        "description": "Modo claro toscano acolhedor com base linho e acentos artesanais em terracota queimada.",
+        "description": "Modo claro toscano brilhante com acentos intensos em terracota solar.",
         "theme_mode": "THEME_MODE_LIGHT",
         "seeds": {
-            "background": "#FDF8F6",
-            "primary": "#C2410C",
-            "foregroundOverride": "#27140B",
+            "background": "#FEE9DF",
+            "primary": "#FF571A",
+            "foregroundOverride": "#2E1106",
             "primaryForegroundOverride": "#FFFFFF"
         }
     },
     "light-azure": {
         "name": "Light Alpine Sky Azure",
         "category": "light",
-        "description": "Modo claro alpino glacial cristalino com acentos em azul cerúleo e céu radiante.",
+        "description": "Modo claro alpino glacial cristalino com azul cerúleo neon radiante.",
         "theme_mode": "THEME_MODE_LIGHT",
         "seeds": {
-            "background": "#F0F9FF",
-            "primary": "#00A3FF",
-            "foregroundOverride": "#082F49",
+            "background": "#DDF4FF",
+            "primary": "#00B5FF",
+            "foregroundOverride": "#042842",
+            "primaryForegroundOverride": "#FFFFFF"
+        }
+    },
+    "light-cyan": {
+        "name": "Light Electric Cyan",
+        "category": "light",
+        "description": "Modo claro ultra brilhante com ciano elétrico cristalino de saturação pura.",
+        "theme_mode": "THEME_MODE_LIGHT",
+        "seeds": {
+            "background": "#D9FCFF",
+            "primary": "#00DDF9",
+            "foregroundOverride": "#032B36",
+            "primaryForegroundOverride": "#021E26"
+        }
+    },
+    "light-magenta": {
+        "name": "Light Neon Fuchsia",
+        "category": "light",
+        "description": "Modo claro luminoso com magenta fúcsia 100% saturado de impacto imediato.",
+        "theme_mode": "THEME_MODE_LIGHT",
+        "seeds": {
+            "background": "#FFE3F7",
+            "primary": "#FF00A2",
+            "foregroundOverride": "#360322",
+            "primaryForegroundOverride": "#FFFFFF"
+        }
+    },
+    "light-lime": {
+        "name": "Light Cyber Citrus Lime",
+        "category": "light",
+        "description": "Modo claro cítrico vibrante com verde-limão elétrico de brilho máximo.",
+        "theme_mode": "THEME_MODE_LIGHT",
+        "seeds": {
+            "background": "#E8FFD9",
+            "primary": "#6EEF00",
+            "foregroundOverride": "#142E00",
+            "primaryForegroundOverride": "#0E1F00"
+        }
+    },
+    "light-gold": {
+        "name": "Light Solar Gold",
+        "category": "light",
+        "description": "Modo claro radiante com ouro solar brilhante e calor luminoso premium.",
+        "theme_mode": "THEME_MODE_LIGHT",
+        "seeds": {
+            "background": "#FFF7D6",
+            "primary": "#FFC800",
+            "foregroundOverride": "#291B00",
+            "primaryForegroundOverride": "#1C1200"
+        }
+    },
+    "light-mint": {
+        "name": "Light Neon Mint",
+        "category": "light",
+        "description": "Modo claro refrescante com menta fluorescente brilhante e alta saturação.",
+        "theme_mode": "THEME_MODE_LIGHT",
+        "seeds": {
+            "background": "#D9FFF1",
+            "primary": "#00EB9F",
+            "foregroundOverride": "#022E20",
+            "primaryForegroundOverride": "#012116"
+        }
+    },
+    "light-violet": {
+        "name": "Light Hyper Orchid",
+        "category": "light",
+        "description": "Modo claro vibrante com roxo orquídea elétrico de altíssima luminosidade.",
+        "theme_mode": "THEME_MODE_LIGHT",
+        "seeds": {
+            "background": "#F8E4FF",
+            "primary": "#C733FF",
+            "foregroundOverride": "#2B043D",
+            "primaryForegroundOverride": "#FFFFFF"
+        }
+    },
+    "light-cobalt": {
+        "name": "Light Hyper Cobalt",
+        "category": "light",
+        "description": "Modo claro cristalino com azul cobalto puro de máxima intensidade e nitidez.",
+        "theme_mode": "THEME_MODE_LIGHT",
+        "seeds": {
+            "background": "#E3ECFF",
+            "primary": "#2970FF",
+            "foregroundOverride": "#061847",
             "primaryForegroundOverride": "#FFFFFF"
         }
     }
@@ -517,18 +685,65 @@ def parse_target_font(args):
 
 def parse_target_theme(args):
     raw = " ".join(args).lower().strip()
-    
-    # Full / Monochromatic
-    if "cyan" in raw or "tron" in raw:
-        return "cyan"
-    elif "yellow" in raw or "amarelo" in raw or "acid" in raw:
-        return "yellow"
-    elif "magenta" in raw or "synthwave" in raw:
-        return "magenta"
-    elif "monochrome" in raw or "oled" in raw or "preto-e-branco" in raw:
-        return "monochrome"
-        
+    exact = raw.lstrip("-")
+    if exact in THEMES:
+        return exact
+
+    # Light Mode Specific Prefixes (check before dark/full keyword fallbacks)
+    if "light-cyan" in raw or "ciano-clar" in raw:
+        return "light-cyan"
+    elif "light-magenta" in raw or "fuchsia" in raw or "fucsia" in raw:
+        return "light-magenta"
+    elif "light-lime" in raw or "citrus" in raw or "citric" in raw or "limao-clar" in raw:
+        return "light-lime"
+    elif "light-gold" in raw or "solar-gold" in raw or "ouro-clar" in raw:
+        return "light-gold"
+    elif "light-mint" in raw or "-mint" in raw or "menta-clar" in raw:
+        return "light-mint"
+    elif "light-violet" in raw or "hyper-orchid" in raw or ("orchid" in raw and "velvet" not in raw and "dark" not in raw):
+        return "light-violet"
+    elif "light-cobalt" in raw or "hyper-cobalt" in raw or "cobalto-clar" in raw:
+        return "light-cobalt"
+    elif "pistachio" in raw or "pistache" in raw:
+        return "light-pistachio"
+    elif "terracotta" in raw or "terracota" in raw or "toscano" in raw or "tuscan" in raw or "argila" in raw:
+        return "light-terracotta"
+    elif "azure" in raw or "azur" in raw or "alpino" in raw or "alpine" in raw or "ceu" in raw or "céu" in raw:
+        return "light-azure"
+    elif "coral" in raw or "pessego" in raw or "peach" in raw:
+        return "light-coral"
+    elif "indigo" in raw or "eletrico" in raw:
+        return "light-indigo"
+    elif "emerald" in raw and "dark" not in raw and "floresta" not in raw and "forest" not in raw:
+        return "light-emerald"
+    elif "light-green" in raw or "light-verd" in raw or "verde-clar" in raw or "menta" in raw:
+        return "light-emerald"
+    elif "sapphire" in raw or "light-blue" in raw or "light-azul" in raw or "azul-clar" in raw or "safira-clar" in raw:
+        return "light-sapphire"
+    elif "ruby" in raw or "light-red" in raw or "light-verm" in raw or "vermelho-clar" in raw or "rubi" in raw:
+        return "light-ruby"
+    elif "lavender" in raw or "light-purple" in raw or "roxo-clar" in raw:
+        return "light-lavender"
+    elif "sunburst" in raw or "light-amber" in raw or "dourado-clar" in raw or "ambar-clar" in raw or "sol" in raw:
+        return "light-amber"
+    elif "latte" in raw or "light-cappucc" in raw or "cafe-clar" in raw or "creme" in raw:
+        return "light-latte"
+    elif "rose" in raw or "light-wine" in raw or "vinho-clar" in raw or "champagne" in raw:
+        return "light-rose"
+    elif "light-teal" in raw or ("teal" in raw and "deep" not in raw and "dark" not in raw and "abyss" not in raw) or "ocean" in raw or "ciano-clar" in raw:
+        return "light-teal"
+    elif "-white" in raw or "white" in raw or "branco" in raw:
+        return "white"
+
     # Dark Mode Variations
+    elif "dark-teal" in raw or "deep-teal" in raw or "abyssal" in raw:
+        return "dark-teal"
+    elif "dark-gold" in raw or "royal-gold" in raw or "champagne-gold" in raw:
+        return "dark-gold"
+    elif "dark-magenta" in raw or "velvet-orchid" in raw:
+        return "dark-magenta"
+    elif "dark-cobalt" in raw or "cobalt" in raw or "cobalto" in raw:
+        return "dark-cobalt"
     elif "dark-emerald" in raw or "floresta" in raw or "forest" in raw:
         return "dark-emerald"
     elif "nordic" in raw or "artico" in raw or "arctic" in raw:
@@ -543,49 +758,35 @@ def parse_target_theme(args):
         return "midnight"
     elif "-drac" in raw or "dracula" in raw or "-purple" in raw or "roxo" in raw or "ametista" in raw:
         return "dracula"
-    elif "-amber" in raw or "amber" in raw or "-dourad" in raw or "dourado" in raw or "gold" in raw or "ambar" in raw:
+    elif "-amber" in raw or "amber" in raw or "-dourad" in raw or "dourado" in raw or "ambar" in raw:
         return "amber"
-    elif "-green" in raw or "green" in raw or "verde" in raw or "matrix" in raw:
-        return "green"
-    elif "-red" in raw or "red" in raw or "vermelho" in raw:
-        return "red"
     elif "matcha" in raw or "cha-verde" in raw or "chá-verde" in raw:
         return "dark-matcha"
     elif "copper" in raw or "cobre" in raw or "basalt" in raw or "basalto" in raw or "bronze" in raw:
         return "dark-copper"
     elif "ultraviolet" in raw or "uv" in raw or "cosmic" in raw or "cosmico" in raw or "cósmico" in raw:
         return "dark-ultraviolet"
-        
-    # Light Mode Variations
-    elif "pistachio" in raw or "pistache" in raw:
-        return "light-pistachio"
-    elif "terracotta" in raw or "terracota" in raw or "toscano" in raw or "tuscan" in raw or "argila" in raw:
-        return "light-terracotta"
-    elif "azure" in raw or "azur" in raw or "alpino" in raw or "alpine" in raw or "ceu" in raw or "céu" in raw:
-        return "light-azure"
-    elif "coral" in raw or "pessego" in raw or "peach" in raw:
-        return "light-coral"
-    elif "indigo" in raw or "eletrico" in raw:
-        return "light-indigo"
-    elif "emerald" in raw or "light-green" in raw or "light-verd" in raw or "verde-clar" in raw or "menta" in raw:
-        return "light-emerald"
-    elif "sapphire" in raw or "light-blue" in raw or "light-azul" in raw or "azul-clar" in raw or "safira-clar" in raw:
-        return "light-sapphire"
-    elif "ruby" in raw or "light-red" in raw or "light-verm" in raw or "vermelho-clar" in raw or "rubi" in raw:
-        return "light-ruby"
-    elif "lavender" in raw or "light-purple" in raw or "violet" in raw or "roxo-clar" in raw:
-        return "light-lavender"
-    elif "sunburst" in raw or "light-amber" in raw or "dourado-clar" in raw or "ambar-clar" in raw or "sol" in raw:
-        return "light-amber"
-    elif "latte" in raw or "light-cappucc" in raw or "cafe-clar" in raw or "creme" in raw:
-        return "light-latte"
-    elif "rose" in raw or "light-wine" in raw or "vinho-clar" in raw or "champagne" in raw:
-        return "light-rose"
-    elif "teal" in raw or "ocean" in raw or "light-teal" in raw or "ciano-clar" in raw:
-        return "light-teal"
-    elif "-white" in raw or "white" in raw or "branco" in raw:
-        return "white"
-        
+
+    # Full / Monochromatic
+    elif "orange" in raw or "laranja" in raw or "plasma" in raw:
+        return "orange"
+    elif "violet" in raw or "violeta" in raw or "quantum" in raw:
+        return "violet"
+    elif "lime" in raw or "limao" in raw or "limão" in raw or "biohazard" in raw:
+        return "lime"
+    elif "cyan" in raw or "tron" in raw:
+        return "cyan"
+    elif "yellow" in raw or "amarelo" in raw or "acid" in raw:
+        return "yellow"
+    elif "magenta" in raw or "synthwave" in raw:
+        return "magenta"
+    elif "monochrome" in raw or "oled" in raw or "preto-e-branco" in raw:
+        return "monochrome"
+    elif "-green" in raw or "green" in raw or "verde" in raw or "matrix" in raw:
+        return "green"
+    elif "-red" in raw or "red" in raw or "vermelho" in raw:
+        return "red"
+
     return None
 
 def update_config_json(theme_key):
@@ -874,10 +1075,16 @@ def handle_status():
     print("━" * 60)
 
 def handle_list():
+    total = len(THEMES)
+    counts = {c: sum(1 for t in THEMES.values() if t.get("category") == c) for c in ("full", "dark", "light")}
     print("━" * 60)
-    print("🎨 CATÁLOGO COMPLETO DE 31 TEMAS DO GOOGLE ANTIGRAVITY")
+    print(f"🎨 CATÁLOGO COMPLETO DE {total} TEMAS DO GOOGLE ANTIGRAVITY")
     print("━" * 60)
-    cats = {"full": "⚡ 1. Full Monocromático (6)", "dark": "🌙 2. Dark Velvet Tinted (11)", "light": "☀️ 3. Light Luminary (14)"}
+    cats = {
+        "full": f"⚡ 1. Full Monocromático ({counts['full']})",
+        "dark": f"🌙 2. Dark Velvet Tinted ({counts['dark']})",
+        "light": f"☀️ 3. Light Luminary ({counts['light']})"
+    }
     for cat_key, cat_title in cats.items():
         print(f"\n{cat_title}:")
         for tid, t in THEMES.items():
@@ -1017,10 +1224,10 @@ def main():
         print("Uso:")
         print("  Trocar Tema:  python3 theme_changer.py theme -[FLAG]")
         print("  Trocar Fonte: python3 theme_changer.py font -[NOME]")
-        print("\n🎨 Categorias de Temas (31 Opções de Elite):")
-        print("  - Full Monocromático (6): -green, -red, -cyan, -yellow, -magenta, -monochrome")
-        print("  - Dark Velvet Tinted (11): -cappuccino, -wine, -midnight, -dracula, -amber, -dark-emerald, -nordic, -tokyo, -matcha, -copper, -ultraviolet")
-        print("  - Light Luminary (14):   -emerald, -sapphire, -ruby, -lavender, -sunburst, -latte, -rose, -teal, -coral, -indigo, -pistachio, -terracotta, -azure, -white")
+        print(f"\n🎨 Categorias de Temas ({len(THEMES)} Opções de Elite):")
+        print("  - Full Monocromático (9):  -green, -red, -cyan, -yellow, -magenta, -monochrome, -orange, -violet, -lime")
+        print("  - Dark Velvet Tinted (15): -cappuccino, -wine, -midnight, -dracula, -amber, -dark-emerald, -nordic, -tokyo, -matcha, -copper, -ultraviolet, -deep-teal, -royal-gold, -velvet-orchid, -cobalt")
+        print("  - Light Luminary (21):     -emerald, -sapphire, -ruby, -lavender, -sunburst, -latte, -rose, -teal, -coral, -indigo, -pistachio, -terracotta, -azure, -white, -light-cyan, -fuchsia, -citrus, -solar-gold, -mint, -orchid, -hyper-cobalt")
         print("\n🔤 Fontes Disponíveis (13 Fontes de Elite):")
         for k, v in FONTS.items():
             print(f"  - {v['tag']:<14} {v['name']:<28} [{v['badge']}] ({v['author']})")

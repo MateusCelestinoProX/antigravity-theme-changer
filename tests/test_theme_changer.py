@@ -4,7 +4,7 @@ test_theme_changer.py
 Auditoria automatizada do ecossistema Google Antigravity Theme Changer:
 - Verifica sintaxe de scripts Python (py_compile)
 - Verifica sintaxe de scripts JS (node --check)
-- Verifica integridade dos 31 temas e 13 fontes
+- Verifica integridade dos 45 temas e 13 fontes
 - Valida zero emojis no painel web
 - Valida os 11 tópicos e utilitários shell no HTML
 """
@@ -55,12 +55,12 @@ class TestAntigravityThemeChanger(unittest.TestCase):
         self.assertEqual(len(emojis_found), 0, f"Emojis encontrados no HTML: {set(emojis_found)}")
 
     def test_themes_count_and_categories(self):
-        """Verifica se todos os 31 temas estão catalogados nas 3 categorias."""
+        """Verifica se todos os 45 temas estão catalogados nas 3 categorias."""
         import sys
         sys.path.insert(0, str(BASE_DIR / "scripts"))
         try:
             import theme_changer
-            self.assertEqual(len(theme_changer.THEMES), 31, "Total de temas diferente de 31")
+            self.assertEqual(len(theme_changer.THEMES), 45, "Total de temas diferente de 45")
             
             categories = {"full": 0, "dark": 0, "light": 0}
             for k, v in theme_changer.THEMES.items():
@@ -68,9 +68,9 @@ class TestAntigravityThemeChanger(unittest.TestCase):
                 if cat in categories:
                     categories[cat] += 1
             
-            self.assertEqual(categories["full"], 6, "Categoria Full deve ter 6 temas")
-            self.assertEqual(categories["dark"], 11, "Categoria Dark deve ter 11 temas")
-            self.assertEqual(categories["light"], 14, "Categoria Light deve ter 14 temas")
+            self.assertEqual(categories["full"], 9, "Categoria Full deve ter 9 temas")
+            self.assertEqual(categories["dark"], 15, "Categoria Dark deve ter 15 temas")
+            self.assertEqual(categories["light"], 21, "Categoria Light deve ter 21 temas")
         finally:
             sys.path.pop(0)
 

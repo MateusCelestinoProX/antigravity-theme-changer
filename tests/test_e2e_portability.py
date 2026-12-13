@@ -133,7 +133,7 @@ class TestE2EPortabilityAndDocs(unittest.TestCase):
             self.assertIn(route, server_code, f"Rota '{route}' documentada mas não implementada em theme_server.py")
 
     def test_05_documentation_themes_and_fonts_consistency(self):
-        """Garante que todos os 31 temas e 13 fontes estão listados no README.md e na engine."""
+        """Garante que todos os 45 temas e 13 fontes estão listados no README.md e na engine."""
         readme = (BASE_DIR / "README.md").read_text(encoding="utf-8")
 
         for k, v in theme_changer.THEMES.items():
@@ -192,7 +192,7 @@ class TestE2EPortabilityAndDocs(unittest.TestCase):
             with urllib.request.urlopen(f"{base_url}/api/list", timeout=3) as resp:
                 self.assertEqual(resp.status, 200)
                 data = json.loads(resp.read().decode("utf-8"))
-                self.assertEqual(data.get("total_themes"), 31)
+                self.assertEqual(data.get("total_themes"), 45)
                 self.assertEqual(data.get("total_fonts"), 13)
 
             # 5. Fila do Scheduler: Consulta inicial

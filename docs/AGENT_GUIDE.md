@@ -82,7 +82,7 @@ python3 ~/.gemini/config/skills/theme-changer/scripts/theme_changer.py status
 ---
 
 ### 3. Listagem de Catálogo (`list`)
-Exibe o catálogo completo e categorizado de todos os 31 temas de elite e 13 fontes com ligaduras de programação.
+Exibe o catálogo completo e categorizado de todos os 45 temas de elite e 13 fontes com ligaduras de programação.
 
 ```text
 @theme-changer list
@@ -95,7 +95,7 @@ python3 ~/.gemini/config/skills/theme-changer/scripts/theme_changer.py list
 ---
 
 ### 4. Troca Instantânea de Tema (`theme -[FLAG]`)
-Aplica qualquer um dos 31 temas disponíveis. A alteração é persistida em `config.json`, sincronizada em `antigravity_state.pbtxt` e injetada no DOM via Chrome DevTools Protocol em <150ms.
+Aplica qualquer um dos 45 temas disponíveis. A alteração é persistida em `config.json`, sincronizada em `antigravity_state.pbtxt` e injetada no DOM via Chrome DevTools Protocol em <150ms.
 
 ```text
 @theme-changer theme -matcha

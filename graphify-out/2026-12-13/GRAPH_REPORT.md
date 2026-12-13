@@ -1,13 +1,18 @@
-# Graph Report - antigravity-theme-changer  (2026-09-12)
+# Graph Report - antigravity-theme-changer  (2026-12-05)
 
 ## Corpus Check
-- 20 files · ~120,353 words
+- 21 files · ~114,717 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 961 nodes · 1888 edges · 86 communities (53 shown, 31 thin omitted)
-- Extraction: 97% EXTRACTED · 3% INFERRED · 0% AMBIGUOUS · INFERRED: 48 edges (avg confidence: 0.85)
+- 984 nodes · 1926 edges · 83 communities (52 shown, 31 thin omitted)
+- Extraction: 97% EXTRACTED · 3% INFERRED · 0% AMBIGUOUS · INFERRED: 52 edges (avg confidence: 0.85)
 - Token cost: 0 input · 0 output
+
+## Graph Freshness
+- Built from commit: `76ef51f0`
+- Run `git rev-parse HEAD` and compare to check if the graph is stale.
+- Run `graphify update .` after code changes (no API cost).
 
 ## Community Hubs (Navigation)
 - 💻 Central de Utilitários de Terminal & Screensavers Estéticos macOS
@@ -22,7 +27,7 @@
 - Como você funciona
 - Skill: Theme Changer — Google Antigravity
 - apply_live_theme.js
-- apply_font.js
+- 🔄 Motor de Tripla Sincronização (Tri-Sync)
 - install.sh
 - js/webgl-backgrounds.js
 - web/js/webgl-backgrounds.js
@@ -38,6 +43,7 @@
 - parse
 - copy
 - set
+- Restauração e Posicionamento do Seletor de Agentes no Google Antigravity
 - set
 - copy
 - computeFrenetFrames
@@ -48,17 +54,15 @@
 - parse
 - distance
 - distance
-- 🔄 Motor de Tripla Sincronização (Tri-Sync)
 - 🔤 Mecanismo de Tipografia com Ligaduras de Código
+- 3. Solução Definitiva (Patch Cirúrgico no Electron)
 - squaredDistance
 - 🎯 Gramática de Comandos do Agente
 - addSegment
-- ⚡ Agendador & Fila de Mensagens Autônoma
 - addSegment
 - loadImage
 - loadImage
 - squaredDistance
-- 🎨 Catálogo de 31 Temas de Elite
 - setShaders
 - applyMatrix3
 - fromQuaternion
@@ -122,7 +126,7 @@
 ## Import Cycles
 - None detected.
 
-## Communities (86 total, 31 thin omitted)
+## Communities (83 total, 31 thin omitted)
 
 ### Community 0 - "💻 Central de Utilitários de Terminal & Screensavers Estéticos macOS"
 Cohesion: 0.06
@@ -133,7 +137,7 @@ Cohesion: 0.13
 Nodes (15): 🌐 Arquitetura do Servidor Local HTTP Multithread, 🏛️ Arquitetura Técnica — Google Antigravity Theme & Font Engine, Características Técnicas:, ⚡ Conexão em Tempo Real via Chrome DevTools Protocol (CDP), 🍏 Doutrina Visual Apple Liquid Glass, 💎 Engine de Backgrounds Procedurais WebGL (OGL.js), 🎨 Injeção Dinâmica de CSS e Gestão de Estilos, Protocolo de Injeção de Contexto (+7 more)
 
 ### Community 2 - "🤖 Guia Completo do Agente Theme Changer — Google Antigravity"
-Cohesion: 0.29
+Cohesion: 0.18
 Nodes (7): 🗣️ Compreensão de Linguagem Natural, Detalhes dos Campos:, 🤖 Guia Completo do Agente Theme Changer — Google Antigravity, ⚙️ Manifesto e Configuração YAML, 🛡️ Políticas de Execução e Ferramentas, 🏛️ Visão Geral e Arquitetura do Agente, 📌 Índice
 
 ### Community 3 - "theme_changer.py"
@@ -149,8 +153,8 @@ Cohesion: 0.07
 Nodes (28): 0. `GET /api/ping`, 10. `POST /api/scheduler/dispatch-now`, 11. `POST /api/scheduler/toggle-agent-state`, 12. `GET /api/scheduler/conversations`, 13. `GET /api/scheduler/projects` e `POST /api/scheduler/projects/create`, 14. `POST /api/scheduler/upload-context`, 15. `GET /api/agents` e `POST /api/agents/save` / `toggle` / `delete`, 16. `GET /api/mcps` e `POST /api/mcps/save` / `toggle` / `delete` (+20 more)
 
 ### Community 6 - "🍏 Google Antigravity — Theme Studio & Font Center"
-Cohesion: 0.15
-Nodes (13): 1. Inicialização Integrada em 1 Clique, 🏛️ Arquitetura Técnica, 🔤 Catálogo de 13 Fontes com Ligaduras, 💻 Central de Documentação Shell macOS Integrada, 🤖 Comandos do Agente Theme Changer, ✨ Destaques & Diferenciais, 💎 Engine de Backgrounds Procedurais WebGL (OGL.js), 🍏 Google Antigravity — Theme Studio & Font Center (+5 more)
+Cohesion: 0.10
+Nodes (21): 1. Inicialização Integrada em 1 Clique, 🎯 1. Modos de Destino Flexíveis, ⚡ 1. Temas Full Monocromáticos (6 Opções), ⏱️ 2. Gatilhos de Execução Inteligentes, 🌙 2. Temas Dark Velvet Tinted (11 Opções), 📎 3. Anexos Universais de Contexto, ☀️ 3. Temas Light Luminary (14 Opções), ⚡ Agendador & Fila de Mensagens Autônoma (+13 more)
 
 ### Community 7 - "scripts/theme_server.py"
 Cohesion: 0.09
@@ -169,12 +173,12 @@ Cohesion: 0.18
 Nodes (10): ⚡ Agendador & Fila de Mensagens Autônoma (`agentapi` Nativo), 🚀 Comandos Rápidos do CLI & Agente:, Como a Mágica Acontece (Arquitetura), Como Executar a Troca, 💎 Engine de Backgrounds WebGL (OGL.js), 🔤 Fontes de Programação com Ligaduras (13 Fontes):, ☀️ Modo Claro Luminary + Cor Secundária (14 Opções):, 🌙 Modo Escuro Velvet Tinted (11 Opções): (+2 more)
 
 ### Community 11 - "apply_live_theme.js"
-Cohesion: 0.33
-Nodes (4): FONTS, fs, path, THEMES_CSS
+Cohesion: 0.16
+Nodes (17): { discoverDevToolsPages, selectPageTargets, injectIntoTargets }, FONTS, fs, main(), path, { discoverDevToolsPages, selectPageTargets, injectIntoTargets }, FONTS, fs (+9 more)
 
-### Community 12 - "apply_font.js"
-Cohesion: 0.40
-Nodes (3): FONTS, fs, path
+### Community 12 - "🔄 Motor de Tripla Sincronização (Tri-Sync)"
+Cohesion: 0.50
+Nodes (4): 1. Camada de Configuração do Usuário (`config.json`), 2. Camada do Language Server (`antigravity_state.pbtxt`), 3. Camada de Injeção em Tempo Real (CDP), 🔄 Motor de Tripla Sincronização (Tri-Sync)
 
 ### Community 14 - "js/webgl-backgrounds.js"
 Cohesion: 0.17
@@ -224,6 +228,10 @@ Nodes (18): clone(), copy(), dr(), equals(), Fi(), Fr(), _getCatmullRomPoints(),
 Cohesion: 0.12
 Nodes (18): an(), br(), l(), o(), It(), load(), loadKTX(), mr() (+10 more)
 
+### Community 28 - "Restauração e Posicionamento do Seletor de Agentes no Google Antigravity"
+Cohesion: 0.18
+Nodes (10): 1. Contexto do Problema, 2.1 Estrutura do Frontend, 2.2 Análise do React Fiber e Árvore de Componentes, 2. Diagnóstico Técnico & Engenharia Reversa, 4. Procedimento de Empacotamento e Manutenção, 5. Verificação Visual, Empacotamento com Preservação de Binários Unpacked:, Extração: (+2 more)
+
 ### Community 29 - "set"
 Cohesion: 0.12
 Nodes (18): an(), br(), l(), o(), It(), load(), loadKTX(), mr() (+10 more)
@@ -264,13 +272,13 @@ Nodes (10): decompose(), determinant(), distance(), gi(), len(), me(), ne(), ot(
 Cohesion: 0.22
 Nodes (10): decompose(), determinant(), distance(), gi(), len(), me(), ne(), ot() (+2 more)
 
-### Community 39 - "🔄 Motor de Tripla Sincronização (Tri-Sync)"
-Cohesion: 0.50
-Nodes (4): 1. Camada de Configuração do Usuário (`config.json`), 2. Camada do Language Server (`antigravity_state.pbtxt`), 3. Camada de Injeção em Tempo Real (CDP), 🔄 Motor de Tripla Sincronização (Tri-Sync)
-
-### Community 40 - "🔤 Mecanismo de Tipografia com Ligaduras de Código"
+### Community 39 - "🔤 Mecanismo de Tipografia com Ligaduras de Código"
 Cohesion: 0.50
 Nodes (4): 1. Injeção de Fontes Web via Google Fonts, 2. Ativação Forçada de Ligaduras, 3. Escopos de Aplicação (Dual-Scope), 🔤 Mecanismo de Tipografia com Ligaduras de Código
+
+### Community 40 - "3. Solução Definitiva (Patch Cirúrgico no Electron)"
+Cohesion: 0.50
+Nodes (4): 3.1 Eliminação do Seletor Turbo, 3.2 Realocação do Seletor de Agentes para a Barra Geral de Chat, 3.3 Habilitação Permanente do DevTools, 3. Solução Definitiva (Patch Cirúrgico no Electron)
 
 ### Community 41 - "squaredDistance"
 Cohesion: 0.67
@@ -283,10 +291,6 @@ Nodes (8): 1. Inicialização Integrada (`init`), 2. Consulta de Estado em Tempo
 ### Community 43 - "addSegment"
 Cohesion: 0.40
 Nodes (5): addSegment(), bezierCurveTo(), lastPoint(), lineTo(), quadraticCurveTo()
-
-### Community 44 - "⚡ Agendador & Fila de Mensagens Autônoma"
-Cohesion: 0.50
-Nodes (4): 🎯 1. Modos de Destino Flexíveis, ⏱️ 2. Gatilhos de Execução Inteligentes, 📎 3. Anexos Universais de Contexto, ⚡ Agendador & Fila de Mensagens Autônoma
 
 ### Community 45 - "addSegment"
 Cohesion: 0.40
@@ -303,10 +307,6 @@ Nodes (4): as(), hn(), loadImage(), on()
 ### Community 48 - "squaredDistance"
 Cohesion: 0.67
 Nodes (4): Kt(), squaredDistance(), squaredLen(), xi()
-
-### Community 49 - "🎨 Catálogo de 31 Temas de Elite"
-Cohesion: 0.50
-Nodes (4): ⚡ 1. Temas Full Monocromáticos (6 Opções), 🌙 2. Temas Dark Velvet Tinted (11 Opções), ☀️ 3. Temas Light Luminary (14 Opções), 🎨 Catálogo de 31 Temas de Elite
 
 ### Community 51 - "applyMatrix3"
 Cohesion: 0.67
@@ -337,23 +337,23 @@ Cohesion: 0.13
 Nodes (8): Garante que todas as rotas documentadas em API_REFERENCE.md existem no…, Garante que todos os 31 temas e 13 fontes estão listados no README.md e na…, Teste E2E real: inicia o servidor em porta efêmera e executa ciclo completo de…, tests/test_e2e_portability.py Suíte de Testes Ponta a Ponta (E2E) para Máxima…, Garante que nenhum script do projeto exige pacotes pip de terceiros., Garante que o script install.sh tem sintaxe bash válida e permissões corretas., Valida que todos os manuais técnicos citados no README.md existem fisicamente., TestE2EPortabilityAndDocs
 
 ## Knowledge Gaps
-- **117 isolated node(s):** `install.sh script`, `OPTIMIZED_DPR`, `fs`, `path`, `FONTS` (+112 more)
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 230 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **131 isolated node(s):** `install.sh script`, `OPTIMIZED_DPR`, `fs`, `path`, `{ discoverDevToolsPages, selectPageTargets, injectIntoTargets }` (+126 more)
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 241 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
 - **31 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `💻 Central de Utilitários de Terminal & Screensavers Estéticos macOS` connect `💻 Central de Utilitários de Terminal & Screensavers Estéticos macOS` to `README.md`?**
+- **Why does `💻 Central de Utilitários de Terminal & Screensavers Estéticos macOS` connect `💻 Central de Utilitários de Terminal & Screensavers Estéticos macOS` to `🤖 Guia Completo do Agente Theme Changer — Google Antigravity`?**
   _High betweenness centrality (0.008) - this node is a cross-community bridge._
-- **Why does `🏛️ Arquitetura Técnica — Google Antigravity Theme & Font Engine` connect `🏛️ Arquitetura Técnica — Google Antigravity Theme & Font Engine` to `🔤 Mecanismo de Tipografia com Ligaduras de Código`, `README.md`, `🔄 Motor de Tripla Sincronização (Tri-Sync)`?**
-  _High betweenness centrality (0.005) - this node is a cross-community bridge._
+- **Why does `🏛️ Arquitetura Técnica — Google Antigravity Theme & Font Engine` connect `🏛️ Arquitetura Técnica — Google Antigravity Theme & Font Engine` to `🤖 Guia Completo do Agente Theme Changer — Google Antigravity`, `🔄 Motor de Tripla Sincronização (Tri-Sync)`, `🔤 Mecanismo de Tipografia com Ligaduras de Código`?**
+  _High betweenness centrality (0.006) - this node is a cross-community bridge._
 - **Are the 10 inferred relationships involving `constructor()` (e.g. with `b()` and `l()`) actually correct?**
   _`constructor()` has 10 INFERRED edges - model-reasoned connections that need verification._
 - **Are the 10 inferred relationships involving `constructor()` (e.g. with `b()` and `l()`) actually correct?**
   _`constructor()` has 10 INFERRED edges - model-reasoned connections that need verification._
 - **What connects `install.sh script`, `OPTIMIZED_DPR`, `fs` to the rest of the system?**
-  _117 weakly-connected nodes found - possible documentation gaps or missing edges._
+  _131 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `💻 Central de Utilitários de Terminal & Screensavers Estéticos macOS` be split into smaller, more focused modules?**
   _Cohesion score 0.058823529411764705 - nodes in this community are weakly interconnected._
 - **Should `🏛️ Arquitetura Técnica — Google Antigravity Theme & Font Engine` be split into smaller, more focused modules?**

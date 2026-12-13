@@ -77,7 +77,7 @@
       "file_type": "code",
       "norm_label": "main()",
       "source_file": "scripts/apply_live_theme.js",
-      "source_location": "L518"
+      "source_location": "L686"
     },
     {
       "id": "scripts_cdp_helper_discoverdevtoolspages",
@@ -5189,7 +5189,7 @@
       "file_type": "code",
       "norm_label": "apply_font_live()",
       "source_file": "scripts/theme_changer.py",
-      "source_location": "L702"
+      "source_location": "L903"
     },
     {
       "id": "scripts_theme_changer_apply_live",
@@ -5201,7 +5201,7 @@
       "file_type": "code",
       "norm_label": "apply_live()",
       "source_file": "scripts/theme_changer.py",
-      "source_location": "L692"
+      "source_location": "L893"
     },
     {
       "id": "scripts_theme_changer_get_script_path",
@@ -5213,7 +5213,7 @@
       "file_type": "code",
       "norm_label": "get_script_path()",
       "source_file": "scripts/theme_changer.py",
-      "source_location": "L665"
+      "source_location": "L866"
     },
     {
       "id": "scripts_theme_changer_get_server_script",
@@ -5225,7 +5225,7 @@
       "file_type": "code",
       "norm_label": "get_server_script()",
       "source_file": "scripts/theme_changer.py",
-      "source_location": "L674"
+      "source_location": "L875"
     },
     {
       "id": "scripts_theme_changer_handle_init",
@@ -5237,7 +5237,7 @@
       "file_type": "code",
       "norm_label": "handle_init()",
       "source_file": "scripts/theme_changer.py",
-      "source_location": "L757"
+      "source_location": "L958"
     },
     {
       "id": "scripts_theme_changer_handle_list",
@@ -5249,7 +5249,7 @@
       "file_type": "code",
       "norm_label": "handle_list()",
       "source_file": "scripts/theme_changer.py",
-      "source_location": "L876"
+      "source_location": "L1077"
     },
     {
       "id": "scripts_theme_changer_handle_service",
@@ -5261,7 +5261,7 @@
       "file_type": "code",
       "norm_label": "handle_service()",
       "source_file": "scripts/theme_changer.py",
-      "source_location": "L893"
+      "source_location": "L1100"
     },
     {
       "id": "scripts_theme_changer_handle_status",
@@ -5273,7 +5273,7 @@
       "file_type": "code",
       "norm_label": "handle_status()",
       "source_file": "scripts/theme_changer.py",
-      "source_location": "L826"
+      "source_location": "L1027"
     },
     {
       "id": "scripts_theme_changer_is_server_running",
@@ -5285,7 +5285,7 @@
       "file_type": "code",
       "norm_label": "is_server_running()",
       "source_file": "scripts/theme_changer.py",
-      "source_location": "L721"
+      "source_location": "L922"
     },
     {
       "id": "scripts_theme_changer_main",
@@ -5297,7 +5297,7 @@
       "file_type": "code",
       "norm_label": "main()",
       "source_file": "scripts/theme_changer.py",
-      "source_location": "L966"
+      "source_location": "L1173"
     },
     {
       "id": "scripts_theme_changer_parse_target_font",
@@ -5309,7 +5309,7 @@
       "file_type": "code",
       "norm_label": "parse_target_font()",
       "source_file": "scripts/theme_changer.py",
-      "source_location": "L501"
+      "source_location": "L669"
     },
     {
       "id": "scripts_theme_changer_parse_target_theme",
@@ -5321,7 +5321,7 @@
       "file_type": "code",
       "norm_label": "parse_target_theme()",
       "source_file": "scripts/theme_changer.py",
-      "source_location": "L518"
+      "source_location": "L686"
     },
     {
       "id": "scripts_theme_changer_update_config_json",
@@ -5333,7 +5333,7 @@
       "file_type": "code",
       "norm_label": "update_config_json()",
       "source_file": "scripts/theme_changer.py",
-      "source_location": "L591"
+      "source_location": "L792"
     },
     {
       "id": "scripts_theme_changer_update_pbtxt",
@@ -5345,7 +5345,7 @@
       "file_type": "code",
       "norm_label": "update_pbtxt()",
       "source_file": "scripts/theme_changer.py",
-      "source_location": "L617"
+      "source_location": "L818"
     },
     {
       "id": "web_js_ogl_clone",
@@ -9572,6 +9572,78 @@
       "source_location": "L7"
     },
     {
+      "id": "docs_architecture_1_camada_de_configura\u00e7\u00e3o_do_usu\u00e1rio_config_json",
+      "label": "1. Camada de Configura\u00e7\u00e3o do Usu\u00e1rio (`config.json`)",
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "\ud83c\udfdb\ufe0f Arquitetura T\u00e9cnica \u2014 Google Antigravity Theme & Font Engine",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "1. camada de configuracao do usuario (`config.json`)",
+      "source_file": "docs/ARCHITECTURE.md",
+      "source_location": "L54"
+    },
+    {
+      "id": "docs_architecture_1_inje\u00e7\u00e3o_de_fontes_web_via_google_fonts",
+      "label": "1. Inje\u00e7\u00e3o de Fontes Web via Google Fonts",
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "\ud83c\udfdb\ufe0f Arquitetura T\u00e9cnica \u2014 Google Antigravity Theme & Font Engine",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "1. injecao de fontes web via google fonts",
+      "source_file": "docs/ARCHITECTURE.md",
+      "source_location": "L135"
+    },
+    {
+      "id": "docs_architecture_2_ativa\u00e7\u00e3o_for\u00e7ada_de_ligaduras",
+      "label": "2. Ativa\u00e7\u00e3o For\u00e7ada de Ligaduras",
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "\ud83c\udfdb\ufe0f Arquitetura T\u00e9cnica \u2014 Google Antigravity Theme & Font Engine",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "2. ativacao forcada de ligaduras",
+      "source_file": "docs/ARCHITECTURE.md",
+      "source_location": "L138"
+    },
+    {
+      "id": "docs_architecture_2_camada_do_language_server_antigravity_state_pbtxt",
+      "label": "2. Camada do Language Server (`antigravity_state.pbtxt`)",
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "\ud83c\udfdb\ufe0f Arquitetura T\u00e9cnica \u2014 Google Antigravity Theme & Font Engine",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "2. camada do language server (`antigravity_state.pbtxt`)",
+      "source_file": "docs/ARCHITECTURE.md",
+      "source_location": "L71"
+    },
+    {
+      "id": "docs_architecture_3_camada_de_inje\u00e7\u00e3o_em_tempo_real_cdp",
+      "label": "3. Camada de Inje\u00e7\u00e3o em Tempo Real (CDP)",
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "\ud83c\udfdb\ufe0f Arquitetura T\u00e9cnica \u2014 Google Antigravity Theme & Font Engine",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "3. camada de injecao em tempo real (cdp)",
+      "source_file": "docs/ARCHITECTURE.md",
+      "source_location": "L75"
+    },
+    {
+      "id": "docs_architecture_3_escopos_de_aplica\u00e7\u00e3o_dual_scope",
+      "label": "3. Escopos de Aplica\u00e7\u00e3o (Dual-Scope)",
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "\ud83c\udfdb\ufe0f Arquitetura T\u00e9cnica \u2014 Google Antigravity Theme & Font Engine",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "3. escopos de aplicacao (dual-scope)",
+      "source_file": "docs/ARCHITECTURE.md",
+      "source_location": "L146"
+    },
+    {
       "id": "docs_architecture_arquitetura_do_servidor_local_http_multithread",
       "label": "\ud83c\udf10 Arquitetura do Servidor Local HTTP Multithread",
       "_origin": "ast",
@@ -9654,6 +9726,30 @@
       "norm_label": "\ud83c\udfa8 injecao dinamica de css e gestao de estilos",
       "source_file": "docs/ARCHITECTURE.md",
       "source_location": "L109"
+    },
+    {
+      "id": "docs_architecture_mecanismo_de_tipografia_com_ligaduras_de_c\u00f3digo",
+      "label": "\ud83d\udd24 Mecanismo de Tipografia com Ligaduras de C\u00f3digo",
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "\ud83c\udfdb\ufe0f Arquitetura T\u00e9cnica \u2014 Google Antigravity Theme & Font Engine",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "\ud83d\udd24 mecanismo de tipografia com ligaduras de codigo",
+      "source_file": "docs/ARCHITECTURE.md",
+      "source_location": "L131"
+    },
+    {
+      "id": "docs_architecture_motor_de_tripla_sincroniza\u00e7\u00e3o_tri_sync",
+      "label": "\ud83d\udd04 Motor de Tripla Sincroniza\u00e7\u00e3o (Tri-Sync)",
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "\ud83c\udfdb\ufe0f Arquitetura T\u00e9cnica \u2014 Google Antigravity Theme & Font Engine",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "\ud83d\udd04 motor de tripla sincronizacao (tri-sync)",
+      "source_file": "docs/ARCHITECTURE.md",
+      "source_location": "L50"
     },
     {
       "id": "docs_architecture_protocolo_de_inje\u00e7\u00e3o_de_contexto",
@@ -9768,18 +9864,6 @@
       "source_location": "L1"
     },
     {
-      "id": "skills_theme_changer_skill_agendador_fila_de_mensagens_aut\u00f4noma_agentapi_nativo",
-      "label": "\u26a1 Agendador & Fila de Mensagens Aut\u00f4noma (`agentapi` Nativo)",
-      "_origin": "ast",
-      "community": 10,
-      "community_name": "Skill: Theme Changer \u2014 Google Antigravity",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "\u26a1 agendador & fila de mensagens autonoma (`agentapi` nativo)",
-      "source_file": "skills/theme-changer/SKILL.md",
-      "source_location": "L108"
-    },
-    {
       "id": "skills_theme_changer_skill_comandos_r\u00e1pidos_do_cli_agente",
       "label": "\ud83d\ude80 Comandos R\u00e1pidos do CLI & Agente:",
       "_origin": "ast",
@@ -9801,7 +9885,7 @@
       "node_kind": "heading",
       "norm_label": "como a magica acontece (arquitetura)",
       "source_file": "skills/theme-changer/SKILL.md",
-      "source_location": "L138"
+      "source_location": "L120"
     },
     {
       "id": "skills_theme_changer_skill_como_executar_a_troca",
@@ -9813,19 +9897,7 @@
       "node_kind": "heading",
       "norm_label": "como executar a troca",
       "source_file": "skills/theme-changer/SKILL.md",
-      "source_location": "L92"
-    },
-    {
-      "id": "skills_theme_changer_skill_engine_de_backgrounds_webgl_ogl_js",
-      "label": "\ud83d\udc8e Engine de Backgrounds WebGL (OGL.js)",
-      "_origin": "ast",
-      "community": 10,
-      "community_name": "Skill: Theme Changer \u2014 Google Antigravity",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "\ud83d\udc8e engine de backgrounds webgl (ogl.js)",
-      "source_file": "skills/theme-changer/SKILL.md",
-      "source_location": "L130"
+      "source_location": "L106"
     },
     {
       "id": "skills_theme_changer_skill_fontes_de_programa\u00e7\u00e3o_com_ligaduras_13_fontes",
@@ -9837,31 +9909,31 @@
       "node_kind": "heading",
       "norm_label": "\ud83d\udd24 fontes de programacao com ligaduras (13 fontes):",
       "source_file": "skills/theme-changer/SKILL.md",
-      "source_location": "L77"
+      "source_location": "L91"
     },
     {
-      "id": "skills_theme_changer_skill_modo_claro_luminary_cor_secund\u00e1ria_14_op\u00e7\u00f5es",
-      "label": "\u2600\ufe0f Modo Claro Luminary + Cor Secund\u00e1ria (14 Op\u00e7\u00f5es):",
+      "id": "skills_theme_changer_skill_modo_claro_luminary_ultra_saturado_brilhante_21_op\u00e7\u00f5es",
+      "label": "\u2600\ufe0f Modo Claro Luminary Ultra-Saturado & Brilhante (21 Op\u00e7\u00f5es):",
       "_origin": "ast",
       "community": 10,
       "community_name": "Skill: Theme Changer \u2014 Google Antigravity",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "\u2600\ufe0f modo claro luminary + cor secundaria (14 opcoes):",
+      "norm_label": "\u2600\ufe0f modo claro luminary ultra-saturado & brilhante (21 opcoes):",
       "source_file": "skills/theme-changer/SKILL.md",
-      "source_location": "L61"
+      "source_location": "L68"
     },
     {
-      "id": "skills_theme_changer_skill_modo_escuro_velvet_tinted_11_op\u00e7\u00f5es",
-      "label": "\ud83c\udf19 Modo Escuro Velvet Tinted (11 Op\u00e7\u00f5es):",
+      "id": "skills_theme_changer_skill_modo_escuro_velvet_tinted_15_op\u00e7\u00f5es",
+      "label": "\ud83c\udf19 Modo Escuro Velvet Tinted (15 Op\u00e7\u00f5es):",
       "_origin": "ast",
       "community": 10,
       "community_name": "Skill: Theme Changer \u2014 Google Antigravity",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "\ud83c\udf19 modo escuro velvet tinted (11 opcoes):",
+      "norm_label": "\ud83c\udf19 modo escuro velvet tinted (15 opcoes):",
       "source_file": "skills/theme-changer/SKILL.md",
-      "source_location": "L48"
+      "source_location": "L51"
     },
     {
       "id": "skills_theme_changer_skill_skill_theme_changer_google_antigravity",
@@ -9876,14 +9948,14 @@
       "source_location": "L10"
     },
     {
-      "id": "skills_theme_changer_skill_temas_full_monocrom\u00e1ticos_6_op\u00e7\u00f5es",
-      "label": "\u26a1 Temas Full Monocrom\u00e1ticos (6 Op\u00e7\u00f5es):",
+      "id": "skills_theme_changer_skill_temas_full_monocrom\u00e1ticos_9_op\u00e7\u00f5es",
+      "label": "\u26a1 Temas Full Monocrom\u00e1ticos (9 Op\u00e7\u00f5es):",
       "_origin": "ast",
       "community": 10,
       "community_name": "Skill: Theme Changer \u2014 Google Antigravity",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "\u26a1 temas full monocromaticos (6 opcoes):",
+      "norm_label": "\u26a1 temas full monocromaticos (9 opcoes):",
       "source_file": "skills/theme-changer/SKILL.md",
       "source_location": "L40"
     },
@@ -10042,52 +10114,52 @@
       "source_location": "L2"
     },
     {
-      "id": "docs_architecture_1_camada_de_configura\u00e7\u00e3o_do_usu\u00e1rio_config_json",
-      "label": "1. Camada de Configura\u00e7\u00e3o do Usu\u00e1rio (`config.json`)",
+      "id": "docs_agent_guide",
+      "label": "AGENT_GUIDE.md",
       "_origin": "ast",
       "community": 12,
-      "community_name": "\ud83d\udd04 Motor de Tripla Sincroniza\u00e7\u00e3o (Tri-Sync)",
+      "community_name": "README.md",
       "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "1. camada de configuracao do usuario (`config.json`)",
-      "source_file": "docs/ARCHITECTURE.md",
-      "source_location": "L54"
+      "node_kind": "page",
+      "norm_label": "agent_guide.md",
+      "source_file": "docs/AGENT_GUIDE.md",
+      "source_location": "L1"
     },
     {
-      "id": "docs_architecture_2_camada_do_language_server_antigravity_state_pbtxt",
-      "label": "2. Camada do Language Server (`antigravity_state.pbtxt`)",
+      "id": "docs_architecture",
+      "label": "ARCHITECTURE.md",
       "_origin": "ast",
       "community": 12,
-      "community_name": "\ud83d\udd04 Motor de Tripla Sincroniza\u00e7\u00e3o (Tri-Sync)",
+      "community_name": "README.md",
       "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "2. camada do language server (`antigravity_state.pbtxt`)",
+      "node_kind": "page",
+      "norm_label": "architecture.md",
       "source_file": "docs/ARCHITECTURE.md",
-      "source_location": "L71"
+      "source_location": "L1"
     },
     {
-      "id": "docs_architecture_3_camada_de_inje\u00e7\u00e3o_em_tempo_real_cdp",
-      "label": "3. Camada de Inje\u00e7\u00e3o em Tempo Real (CDP)",
+      "id": "docs_shell_utilities",
+      "label": "SHELL_UTILITIES.md",
       "_origin": "ast",
       "community": 12,
-      "community_name": "\ud83d\udd04 Motor de Tripla Sincroniza\u00e7\u00e3o (Tri-Sync)",
+      "community_name": "README.md",
       "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "3. camada de injecao em tempo real (cdp)",
-      "source_file": "docs/ARCHITECTURE.md",
-      "source_location": "L75"
+      "node_kind": "page",
+      "norm_label": "shell_utilities.md",
+      "source_file": "docs/SHELL_UTILITIES.md",
+      "source_location": "L1"
     },
     {
-      "id": "docs_architecture_motor_de_tripla_sincroniza\u00e7\u00e3o_tri_sync",
-      "label": "\ud83d\udd04 Motor de Tripla Sincroniza\u00e7\u00e3o (Tri-Sync)",
+      "id": "readme",
+      "label": "README.md",
       "_origin": "ast",
       "community": 12,
-      "community_name": "\ud83d\udd04 Motor de Tripla Sincroniza\u00e7\u00e3o (Tri-Sync)",
+      "community_name": "README.md",
       "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "\ud83d\udd04 motor de tripla sincronizacao (tri-sync)",
-      "source_file": "docs/ARCHITECTURE.md",
-      "source_location": "L50"
+      "node_kind": "page",
+      "norm_label": "readme.md",
+      "source_file": "README.md",
+      "source_location": "L1"
     },
     {
       "id": "install",
@@ -10162,18 +10234,6 @@
       "norm_label": "optimized_dpr",
       "source_file": "web/js/webgl-backgrounds.js",
       "source_location": "L11"
-    },
-    {
-      "id": "docs_agent_guide",
-      "label": "AGENT_GUIDE.md",
-      "_origin": "ast",
-      "community": 2,
-      "community_name": "\ud83e\udd16 Guia Completo do Agente Theme Changer \u2014 Google Antigravity",
-      "file_type": "document",
-      "node_kind": "page",
-      "norm_label": "agent_guide.md",
-      "source_file": "docs/AGENT_GUIDE.md",
-      "source_location": "L1"
     },
     {
       "id": "docs_agent_guide_compreens\u00e3o_de_linguagem_natural",
@@ -10258,42 +10318,6 @@
       "norm_label": "\ud83d\udccc indice",
       "source_file": "docs/AGENT_GUIDE.md",
       "source_location": "L7"
-    },
-    {
-      "id": "docs_architecture",
-      "label": "ARCHITECTURE.md",
-      "_origin": "ast",
-      "community": 2,
-      "community_name": "\ud83e\udd16 Guia Completo do Agente Theme Changer \u2014 Google Antigravity",
-      "file_type": "document",
-      "node_kind": "page",
-      "norm_label": "architecture.md",
-      "source_file": "docs/ARCHITECTURE.md",
-      "source_location": "L1"
-    },
-    {
-      "id": "docs_shell_utilities",
-      "label": "SHELL_UTILITIES.md",
-      "_origin": "ast",
-      "community": 2,
-      "community_name": "\ud83e\udd16 Guia Completo do Agente Theme Changer \u2014 Google Antigravity",
-      "file_type": "document",
-      "node_kind": "page",
-      "norm_label": "shell_utilities.md",
-      "source_file": "docs/SHELL_UTILITIES.md",
-      "source_location": "L1"
-    },
-    {
-      "id": "readme",
-      "label": "README.md",
-      "_origin": "ast",
-      "community": 2,
-      "community_name": "\ud83e\udd16 Guia Completo do Agente Theme Changer \u2014 Google Antigravity",
-      "file_type": "document",
-      "node_kind": "page",
-      "norm_label": "readme.md",
-      "source_file": "README.md",
-      "source_location": "L1"
     },
     {
       "id": "docs_agent_selector_restoration",
@@ -10439,6 +10463,17 @@
       "source_location": "L1"
     },
     {
+      "id": "scripts_theme_changer_rationale_1101",
+      "label": "Gerencia o LaunchAgent do macOS para persist\u00eancia autom\u00e1tica.",
+      "_origin": "ast",
+      "community": 3,
+      "community_name": "theme_changer.py",
+      "file_type": "rationale",
+      "norm_label": "gerencia o launchagent do macos para persistencia automatica.",
+      "source_file": "scripts/theme_changer.py",
+      "source_location": "L1101"
+    },
+    {
       "id": "scripts_theme_changer_rationale_2",
       "label": "Antigravity Theme & Font Changer Engine Full, Dark & Light Mode themes + 13\u2026",
       "_origin": "ast",
@@ -10450,63 +10485,52 @@
       "source_location": "L2"
     },
     {
-      "id": "scripts_theme_changer_rationale_894",
-      "label": "Gerencia o LaunchAgent do macOS para persist\u00eancia autom\u00e1tica.",
-      "_origin": "ast",
-      "community": 3,
-      "community_name": "theme_changer.py",
-      "file_type": "rationale",
-      "norm_label": "gerencia o launchagent do macos para persistencia automatica.",
-      "source_file": "scripts/theme_changer.py",
-      "source_location": "L894"
-    },
-    {
-      "id": "docs_architecture_1_inje\u00e7\u00e3o_de_fontes_web_via_google_fonts",
-      "label": "1. Inje\u00e7\u00e3o de Fontes Web via Google Fonts",
+      "id": "readme_1_modos_de_destino_flex\u00edveis",
+      "label": "\ud83c\udfaf 1. Modos de Destino Flex\u00edveis",
       "_origin": "ast",
       "community": 39,
-      "community_name": "\ud83d\udd24 Mecanismo de Tipografia com Ligaduras de C\u00f3digo",
+      "community_name": "\u26a1 Agendador & Fila de Mensagens Aut\u00f4noma",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "1. injecao de fontes web via google fonts",
-      "source_file": "docs/ARCHITECTURE.md",
-      "source_location": "L135"
+      "norm_label": "\ud83c\udfaf 1. modos de destino flexiveis",
+      "source_file": "README.md",
+      "source_location": "L95"
     },
     {
-      "id": "docs_architecture_2_ativa\u00e7\u00e3o_for\u00e7ada_de_ligaduras",
-      "label": "2. Ativa\u00e7\u00e3o For\u00e7ada de Ligaduras",
+      "id": "readme_2_gatilhos_de_execu\u00e7\u00e3o_inteligentes",
+      "label": "\u23f1\ufe0f 2. Gatilhos de Execu\u00e7\u00e3o Inteligentes",
       "_origin": "ast",
       "community": 39,
-      "community_name": "\ud83d\udd24 Mecanismo de Tipografia com Ligaduras de C\u00f3digo",
+      "community_name": "\u26a1 Agendador & Fila de Mensagens Aut\u00f4noma",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "2. ativacao forcada de ligaduras",
-      "source_file": "docs/ARCHITECTURE.md",
-      "source_location": "L138"
+      "norm_label": "\u23f1\ufe0f 2. gatilhos de execucao inteligentes",
+      "source_file": "README.md",
+      "source_location": "L103"
     },
     {
-      "id": "docs_architecture_3_escopos_de_aplica\u00e7\u00e3o_dual_scope",
-      "label": "3. Escopos de Aplica\u00e7\u00e3o (Dual-Scope)",
+      "id": "readme_3_anexos_universais_de_contexto",
+      "label": "\ud83d\udcce 3. Anexos Universais de Contexto",
       "_origin": "ast",
       "community": 39,
-      "community_name": "\ud83d\udd24 Mecanismo de Tipografia com Ligaduras de C\u00f3digo",
+      "community_name": "\u26a1 Agendador & Fila de Mensagens Aut\u00f4noma",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "3. escopos de aplicacao (dual-scope)",
-      "source_file": "docs/ARCHITECTURE.md",
-      "source_location": "L146"
+      "norm_label": "\ud83d\udcce 3. anexos universais de contexto",
+      "source_file": "README.md",
+      "source_location": "L109"
     },
     {
-      "id": "docs_architecture_mecanismo_de_tipografia_com_ligaduras_de_c\u00f3digo",
-      "label": "\ud83d\udd24 Mecanismo de Tipografia com Ligaduras de C\u00f3digo",
+      "id": "readme_agendador_fila_de_mensagens_aut\u00f4noma",
+      "label": "\u26a1 Agendador & Fila de Mensagens Aut\u00f4noma",
       "_origin": "ast",
       "community": 39,
-      "community_name": "\ud83d\udd24 Mecanismo de Tipografia com Ligaduras de C\u00f3digo",
+      "community_name": "\u26a1 Agendador & Fila de Mensagens Aut\u00f4noma",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "\ud83d\udd24 mecanismo de tipografia com ligaduras de codigo",
-      "source_file": "docs/ARCHITECTURE.md",
-      "source_location": "L131"
+      "norm_label": "\u26a1 agendador & fila de mensagens autonoma",
+      "source_file": "README.md",
+      "source_location": "L91"
     },
     {
       "id": "tests_test_theme_changer",
@@ -10598,12 +10622,12 @@
     },
     {
       "id": "tests_test_theme_changer_rationale_58",
-      "label": "Verifica se todos os 31 temas est\u00e3o catalogados nas 3 categorias.",
+      "label": "Verifica se todos os 45 temas est\u00e3o catalogados nas 3 categorias.",
       "_origin": "ast",
       "community": 4,
       "community_name": "TestAntigravityThemeChanger",
       "file_type": "rationale",
-      "norm_label": "verifica se todos os 31 temas estao catalogados nas 3 categorias.",
+      "norm_label": "verifica se todos os 45 temas estao catalogados nas 3 categorias.",
       "source_file": "tests/test_theme_changer.py",
       "source_location": "L58"
     },
@@ -10783,6 +10807,54 @@
       "norm_label": "\ud83c\udfaf gramatica de comandos do agente",
       "source_file": "docs/AGENT_GUIDE.md",
       "source_location": "L54"
+    },
+    {
+      "id": "readme_1_temas_full_monocrom\u00e1ticos_9_op\u00e7\u00f5es",
+      "label": "\u26a1 1. Temas Full Monocrom\u00e1ticos (9 Op\u00e7\u00f5es)",
+      "_origin": "ast",
+      "community": 44,
+      "community_name": "\ud83c\udfa8 Cat\u00e1logo de 45 Temas de Elite",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "\u26a1 1. temas full monocromaticos (9 opcoes)",
+      "source_file": "README.md",
+      "source_location": "L169"
+    },
+    {
+      "id": "readme_2_temas_dark_velvet_tinted_15_op\u00e7\u00f5es",
+      "label": "\ud83c\udf19 2. Temas Dark Velvet Tinted (15 Op\u00e7\u00f5es)",
+      "_origin": "ast",
+      "community": 44,
+      "community_name": "\ud83c\udfa8 Cat\u00e1logo de 45 Temas de Elite",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "\ud83c\udf19 2. temas dark velvet tinted (15 opcoes)",
+      "source_file": "README.md",
+      "source_location": "L182"
+    },
+    {
+      "id": "readme_3_temas_light_luminary_ultra_saturados_21_op\u00e7\u00f5es",
+      "label": "\u2600\ufe0f 3. Temas Light Luminary Ultra-Saturados (21 Op\u00e7\u00f5es)",
+      "_origin": "ast",
+      "community": 44,
+      "community_name": "\ud83c\udfa8 Cat\u00e1logo de 45 Temas de Elite",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "\u2600\ufe0f 3. temas light luminary ultra-saturados (21 opcoes)",
+      "source_file": "README.md",
+      "source_location": "L201"
+    },
+    {
+      "id": "readme_cat\u00e1logo_de_45_temas_de_elite",
+      "label": "\ud83c\udfa8 Cat\u00e1logo de 45 Temas de Elite",
+      "_origin": "ast",
+      "community": 44,
+      "community_name": "\ud83c\udfa8 Cat\u00e1logo de 45 Temas de Elite",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "\ud83c\udfa8 catalogo de 45 temas de elite",
+      "source_file": "README.md",
+      "source_location": "L167"
     },
     {
       "id": "docs_api_reference",
@@ -11145,90 +11217,6 @@
       "source_location": "L74"
     },
     {
-      "id": "readme_1_modos_de_destino_flex\u00edveis",
-      "label": "\ud83c\udfaf 1. Modos de Destino Flex\u00edveis",
-      "_origin": "ast",
-      "community": 6,
-      "community_name": "\ud83c\udf4f Google Antigravity \u2014 Theme Studio & Font Center",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "\ud83c\udfaf 1. modos de destino flexiveis",
-      "source_file": "README.md",
-      "source_location": "L95"
-    },
-    {
-      "id": "readme_1_temas_full_monocrom\u00e1ticos_6_op\u00e7\u00f5es",
-      "label": "\u26a1 1. Temas Full Monocrom\u00e1ticos (6 Op\u00e7\u00f5es)",
-      "_origin": "ast",
-      "community": 6,
-      "community_name": "\ud83c\udf4f Google Antigravity \u2014 Theme Studio & Font Center",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "\u26a1 1. temas full monocromaticos (6 opcoes)",
-      "source_file": "README.md",
-      "source_location": "L169"
-    },
-    {
-      "id": "readme_2_gatilhos_de_execu\u00e7\u00e3o_inteligentes",
-      "label": "\u23f1\ufe0f 2. Gatilhos de Execu\u00e7\u00e3o Inteligentes",
-      "_origin": "ast",
-      "community": 6,
-      "community_name": "\ud83c\udf4f Google Antigravity \u2014 Theme Studio & Font Center",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "\u23f1\ufe0f 2. gatilhos de execucao inteligentes",
-      "source_file": "README.md",
-      "source_location": "L103"
-    },
-    {
-      "id": "readme_2_temas_dark_velvet_tinted_11_op\u00e7\u00f5es",
-      "label": "\ud83c\udf19 2. Temas Dark Velvet Tinted (11 Op\u00e7\u00f5es)",
-      "_origin": "ast",
-      "community": 6,
-      "community_name": "\ud83c\udf4f Google Antigravity \u2014 Theme Studio & Font Center",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "\ud83c\udf19 2. temas dark velvet tinted (11 opcoes)",
-      "source_file": "README.md",
-      "source_location": "L179"
-    },
-    {
-      "id": "readme_3_anexos_universais_de_contexto",
-      "label": "\ud83d\udcce 3. Anexos Universais de Contexto",
-      "_origin": "ast",
-      "community": 6,
-      "community_name": "\ud83c\udf4f Google Antigravity \u2014 Theme Studio & Font Center",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "\ud83d\udcce 3. anexos universais de contexto",
-      "source_file": "README.md",
-      "source_location": "L109"
-    },
-    {
-      "id": "readme_3_temas_light_luminary_14_op\u00e7\u00f5es",
-      "label": "\u2600\ufe0f 3. Temas Light Luminary (14 Op\u00e7\u00f5es)",
-      "_origin": "ast",
-      "community": 6,
-      "community_name": "\ud83c\udf4f Google Antigravity \u2014 Theme Studio & Font Center",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "\u2600\ufe0f 3. temas light luminary (14 opcoes)",
-      "source_file": "README.md",
-      "source_location": "L194"
-    },
-    {
-      "id": "readme_agendador_fila_de_mensagens_aut\u00f4noma",
-      "label": "\u26a1 Agendador & Fila de Mensagens Aut\u00f4noma",
-      "_origin": "ast",
-      "community": 6,
-      "community_name": "\ud83c\udf4f Google Antigravity \u2014 Theme Studio & Font Center",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "\u26a1 agendador & fila de mensagens autonoma",
-      "source_file": "README.md",
-      "source_location": "L91"
-    },
-    {
       "id": "readme_arquitetura_t\u00e9cnica",
       "label": "\ud83c\udfdb\ufe0f Arquitetura T\u00e9cnica",
       "_origin": "ast",
@@ -11238,7 +11226,7 @@
       "node_kind": "heading",
       "norm_label": "\ud83c\udfdb\ufe0f arquitetura tecnica",
       "source_file": "README.md",
-      "source_location": "L259"
+      "source_location": "L273"
     },
     {
       "id": "readme_cat\u00e1logo_de_13_fontes_com_ligaduras",
@@ -11250,19 +11238,7 @@
       "node_kind": "heading",
       "norm_label": "\ud83d\udd24 catalogo de 13 fontes com ligaduras",
       "source_file": "README.md",
-      "source_location": "L214"
-    },
-    {
-      "id": "readme_cat\u00e1logo_de_31_temas_de_elite",
-      "label": "\ud83c\udfa8 Cat\u00e1logo de 31 Temas de Elite",
-      "_origin": "ast",
-      "community": 6,
-      "community_name": "\ud83c\udf4f Google Antigravity \u2014 Theme Studio & Font Center",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "\ud83c\udfa8 catalogo de 31 temas de elite",
-      "source_file": "README.md",
-      "source_location": "L167"
+      "source_location": "L228"
     },
     {
       "id": "readme_central_de_documenta\u00e7\u00e3o_shell_macos_integrada",
@@ -11274,7 +11250,7 @@
       "node_kind": "heading",
       "norm_label": "\ud83d\udcbb central de documentacao shell macos integrada",
       "source_file": "README.md",
-      "source_location": "L283"
+      "source_location": "L297"
     },
     {
       "id": "readme_comandos_do_agente_theme_changer",
@@ -11370,7 +11346,7 @@
       "node_kind": "heading",
       "norm_label": "\ud83d\udcc4 licenca",
       "source_file": "README.md",
-      "source_location": "L305"
+      "source_location": "L319"
     },
     {
       "id": "readme_uso_via_linha_de_comando_cli",
@@ -11382,7 +11358,7 @@
       "node_kind": "heading",
       "norm_label": "\ud83d\udda5\ufe0f uso via linha de comando (cli)",
       "source_file": "README.md",
-      "source_location": "L234"
+      "source_location": "L248"
     },
     {
       "id": "scripts_theme_server",
@@ -11496,12 +11472,12 @@
     },
     {
       "id": "tests_test_e2e_portability_rationale_136",
-      "label": "Garante que todos os 31 temas e 13 fontes est\u00e3o listados no README.md e na\u2026",
+      "label": "Garante que todos os 45 temas e 13 fontes est\u00e3o listados no README.md e na\u2026",
       "_origin": "ast",
       "community": 78,
       "community_name": "TestE2EPortabilityAndDocs",
       "file_type": "rationale",
-      "norm_label": "garante que todos os 31 temas e 13 fontes estao listados no readme.md e na...",
+      "norm_label": "garante que todos os 45 temas e 13 fontes estao listados no readme.md e na...",
       "source_file": "tests/test_e2e_portability.py",
       "source_location": "L136"
     },
@@ -11674,40 +11650,40 @@
       "source_location": "L1"
     },
     {
-      "id": "agents_theme_changer_1_temas_full_monocrom\u00e1ticos_alto_contraste_cyberpunk",
-      "label": "1. Temas Full Monocrom\u00e1ticos (Alto Contraste / Cyberpunk)",
+      "id": "agents_theme_changer_1_temas_full_monocrom\u00e1ticos_9_op\u00e7\u00f5es_alto_contraste_cyberpunk",
+      "label": "1. Temas Full Monocrom\u00e1ticos (9 Op\u00e7\u00f5es \u2014 Alto Contraste / Cyberpunk)",
       "_origin": "ast",
       "community": 9,
       "community_name": "Como voc\u00ea funciona",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "1. temas full monocromaticos (alto contraste / cyberpunk)",
+      "norm_label": "1. temas full monocromaticos (9 opcoes \u2014 alto contraste / cyberpunk)",
       "source_file": "agents/theme-changer.md",
       "source_location": "L30"
     },
     {
-      "id": "agents_theme_changer_2_temas_dark_mode_filtros_aveludados_tinted",
-      "label": "2. Temas Dark Mode (Filtros Aveludados Tinted)",
+      "id": "agents_theme_changer_2_temas_dark_mode_15_op\u00e7\u00f5es_filtros_aveludados_tinted",
+      "label": "2. Temas Dark Mode (15 Op\u00e7\u00f5es \u2014 Filtros Aveludados Tinted)",
       "_origin": "ast",
       "community": 9,
       "community_name": "Como voc\u00ea funciona",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "2. temas dark mode (filtros aveludados tinted)",
+      "norm_label": "2. temas dark mode (15 opcoes \u2014 filtros aveludados tinted)",
       "source_file": "agents/theme-changer.md",
-      "source_location": "L38"
+      "source_location": "L41"
     },
     {
-      "id": "agents_theme_changer_3_temas_light_mode_base_clara_cor_secund\u00e1ria_vibrante",
-      "label": "3. Temas Light Mode (Base Clara + Cor Secund\u00e1ria Vibrante)",
+      "id": "agents_theme_changer_3_temas_light_mode_ultra_saturados_brilhantes_21_op\u00e7\u00f5es",
+      "label": "3. Temas Light Mode Ultra-Saturados & Brilhantes (21 Op\u00e7\u00f5es)",
       "_origin": "ast",
       "community": 9,
       "community_name": "Como voc\u00ea funciona",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "3. temas light mode (base clara + cor secundaria vibrante)",
+      "norm_label": "3. temas light mode ultra-saturados & brilhantes (21 opcoes)",
       "source_file": "agents/theme-changer.md",
-      "source_location": "L51"
+      "source_location": "L58"
     },
     {
       "id": "agents_theme_changer_4_fontes_de_programa\u00e7\u00e3o_com_ligaduras_13_op\u00e7\u00f5es",
@@ -11719,19 +11695,7 @@
       "node_kind": "heading",
       "norm_label": "4. fontes de programacao com ligaduras (13 opcoes)",
       "source_file": "agents/theme-changer.md",
-      "source_location": "L67"
-    },
-    {
-      "id": "agents_theme_changer_5_agendador_fila_de_mensagens_aut\u00f4noma",
-      "label": "5. Agendador & Fila de Mensagens Aut\u00f4noma",
-      "_origin": "ast",
-      "community": 9,
-      "community_name": "Como voc\u00ea funciona",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "5. agendador & fila de mensagens autonoma",
-      "source_file": "agents/theme-changer.md",
-      "source_location": "L82"
+      "source_location": "L81"
     },
     {
       "id": "agents_theme_changer_comandos_r\u00e1pidos_do_agente",
@@ -11767,7 +11731,7 @@
       "node_kind": "heading",
       "norm_label": "o que voce faz nos bastidores",
       "source_file": "agents/theme-changer.md",
-      "source_location": "L100"
+      "source_location": "L106"
     },
     {
       "id": "agents_theme_changer_theme_changer_agent_google_antigravity",
@@ -16724,7 +16688,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "scripts/apply_live_theme.js",
-      "source_location": "L522",
+      "source_location": "L690",
       "weight": 1.0
     },
     {
@@ -16736,7 +16700,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "scripts/apply_live_theme.js",
-      "source_location": "L528",
+      "source_location": "L696",
       "weight": 1.0
     },
     {
@@ -16748,7 +16712,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "scripts/apply_live_theme.js",
-      "source_location": "L684",
+      "source_location": "L855",
       "weight": 1.0
     },
     {
@@ -16772,7 +16736,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "scripts/theme_changer.py",
-      "source_location": "L703",
+      "source_location": "L904",
       "weight": 1.0
     },
     {
@@ -16784,7 +16748,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "scripts/theme_changer.py",
-      "source_location": "L693",
+      "source_location": "L894",
       "weight": 1.0
     },
     {
@@ -16796,7 +16760,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "scripts/theme_changer.py",
-      "source_location": "L763",
+      "source_location": "L964",
       "weight": 1.0
     },
     {
@@ -16808,7 +16772,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "scripts/theme_changer.py",
-      "source_location": "L785",
+      "source_location": "L986",
       "weight": 1.0
     },
     {
@@ -16820,7 +16784,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "scripts/theme_changer.py",
-      "source_location": "L898",
+      "source_location": "L1105",
       "weight": 1.0
     },
     {
@@ -16832,7 +16796,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "scripts/theme_changer.py",
-      "source_location": "L952",
+      "source_location": "L1159",
       "weight": 1.0
     },
     {
@@ -16844,7 +16808,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "scripts/theme_changer.py",
-      "source_location": "L962",
+      "source_location": "L1169",
       "weight": 1.0
     },
     {
@@ -16856,67 +16820,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "scripts/theme_changer.py",
-      "source_location": "L831",
-      "weight": 1.0
-    },
-    {
-      "source": "scripts_theme_changer_main",
-      "target": "scripts_theme_changer_apply_font_live",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "scripts/theme_changer.py",
-      "source_location": "L1003",
-      "weight": 1.0
-    },
-    {
-      "source": "scripts_theme_changer_main",
-      "target": "scripts_theme_changer_parse_target_theme",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "scripts/theme_changer.py",
-      "source_location": "L1014",
-      "weight": 1.0
-    },
-    {
-      "source": "scripts_theme_changer_main",
-      "target": "scripts_theme_changer_update_config_json",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "scripts/theme_changer.py",
-      "source_location": "L1031",
-      "weight": 1.0
-    },
-    {
-      "source": "scripts_theme_changer_main",
-      "target": "scripts_theme_changer_update_pbtxt",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "scripts/theme_changer.py",
       "source_location": "L1032",
-      "weight": 1.0
-    },
-    {
-      "source": "scripts_theme_changer_main",
-      "target": "scripts_theme_changer_apply_live",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "scripts/theme_changer.py",
-      "source_location": "L1033",
       "weight": 1.0
     },
     {
@@ -16928,7 +16832,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "scripts/theme_changer.py",
-      "source_location": "L973",
+      "source_location": "L1180",
       "weight": 1.0
     },
     {
@@ -16940,7 +16844,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "scripts/theme_changer.py",
-      "source_location": "L978",
+      "source_location": "L1185",
       "weight": 1.0
     },
     {
@@ -16952,7 +16856,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "scripts/theme_changer.py",
-      "source_location": "L983",
+      "source_location": "L1190",
       "weight": 1.0
     },
     {
@@ -16964,7 +16868,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "scripts/theme_changer.py",
-      "source_location": "L988",
+      "source_location": "L1195",
       "weight": 1.0
     },
     {
@@ -16976,7 +16880,67 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "scripts/theme_changer.py",
-      "source_location": "L995",
+      "source_location": "L1202",
+      "weight": 1.0
+    },
+    {
+      "source": "scripts_theme_changer_main",
+      "target": "scripts_theme_changer_apply_font_live",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "scripts/theme_changer.py",
+      "source_location": "L1210",
+      "weight": 1.0
+    },
+    {
+      "source": "scripts_theme_changer_main",
+      "target": "scripts_theme_changer_parse_target_theme",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "scripts/theme_changer.py",
+      "source_location": "L1221",
+      "weight": 1.0
+    },
+    {
+      "source": "scripts_theme_changer_main",
+      "target": "scripts_theme_changer_update_config_json",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "scripts/theme_changer.py",
+      "source_location": "L1238",
+      "weight": 1.0
+    },
+    {
+      "source": "scripts_theme_changer_main",
+      "target": "scripts_theme_changer_update_pbtxt",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "scripts/theme_changer.py",
+      "source_location": "L1239",
+      "weight": 1.0
+    },
+    {
+      "source": "scripts_theme_changer_main",
+      "target": "scripts_theme_changer_apply_live",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "scripts/theme_changer.py",
+      "source_location": "L1240",
       "weight": 1.0
     },
     {
@@ -23183,7 +23147,7 @@
     },
     {
       "source": "agents_theme_changer_como_voc\u00ea_funciona",
-      "target": "agents_theme_changer_1_temas_full_monocrom\u00e1ticos_alto_contraste_cyberpunk",
+      "target": "agents_theme_changer_1_temas_full_monocrom\u00e1ticos_9_op\u00e7\u00f5es_alto_contraste_cyberpunk",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -23194,24 +23158,24 @@
     },
     {
       "source": "agents_theme_changer_como_voc\u00ea_funciona",
-      "target": "agents_theme_changer_2_temas_dark_mode_filtros_aveludados_tinted",
+      "target": "agents_theme_changer_2_temas_dark_mode_15_op\u00e7\u00f5es_filtros_aveludados_tinted",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "agents/theme-changer.md",
-      "source_location": "L38",
+      "source_location": "L41",
       "weight": 1.0
     },
     {
       "source": "agents_theme_changer_como_voc\u00ea_funciona",
-      "target": "agents_theme_changer_3_temas_light_mode_base_clara_cor_secund\u00e1ria_vibrante",
+      "target": "agents_theme_changer_3_temas_light_mode_ultra_saturados_brilhantes_21_op\u00e7\u00f5es",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "agents/theme-changer.md",
-      "source_location": "L51",
+      "source_location": "L58",
       "weight": 1.0
     },
     {
@@ -23222,18 +23186,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "agents/theme-changer.md",
-      "source_location": "L67",
-      "weight": 1.0
-    },
-    {
-      "source": "agents_theme_changer_como_voc\u00ea_funciona",
-      "target": "agents_theme_changer_5_agendador_fila_de_mensagens_aut\u00f4noma",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "agents/theme-changer.md",
-      "source_location": "L82",
+      "source_location": "L81",
       "weight": 1.0
     },
     {
@@ -23244,7 +23197,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "agents/theme-changer.md",
-      "source_location": "L100",
+      "source_location": "L106",
       "weight": 1.0
     },
     {
@@ -27989,8 +27942,8 @@
       "weight": 1.0
     },
     {
-      "source": "readme_cat\u00e1logo_de_31_temas_de_elite",
-      "target": "readme_1_temas_full_monocrom\u00e1ticos_6_op\u00e7\u00f5es",
+      "source": "readme_cat\u00e1logo_de_45_temas_de_elite",
+      "target": "readme_1_temas_full_monocrom\u00e1ticos_9_op\u00e7\u00f5es",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -28000,25 +27953,25 @@
       "weight": 1.0
     },
     {
-      "source": "readme_cat\u00e1logo_de_31_temas_de_elite",
-      "target": "readme_2_temas_dark_velvet_tinted_11_op\u00e7\u00f5es",
+      "source": "readme_cat\u00e1logo_de_45_temas_de_elite",
+      "target": "readme_2_temas_dark_velvet_tinted_15_op\u00e7\u00f5es",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "README.md",
-      "source_location": "L179",
+      "source_location": "L182",
       "weight": 1.0
     },
     {
-      "source": "readme_cat\u00e1logo_de_31_temas_de_elite",
-      "target": "readme_3_temas_light_luminary_14_op\u00e7\u00f5es",
+      "source": "readme_cat\u00e1logo_de_45_temas_de_elite",
+      "target": "readme_3_temas_light_luminary_ultra_saturados_21_op\u00e7\u00f5es",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "README.md",
-      "source_location": "L194",
+      "source_location": "L201",
       "weight": 1.0
     },
     {
@@ -28056,7 +28009,7 @@
     },
     {
       "source": "readme_google_antigravity_theme_studio_font_center",
-      "target": "readme_cat\u00e1logo_de_31_temas_de_elite",
+      "target": "readme_cat\u00e1logo_de_45_temas_de_elite",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -28073,7 +28026,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "README.md",
-      "source_location": "L214",
+      "source_location": "L228",
       "weight": 1.0
     },
     {
@@ -28095,7 +28048,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "README.md",
-      "source_location": "L234",
+      "source_location": "L248",
       "weight": 1.0
     },
     {
@@ -28106,7 +28059,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "README.md",
-      "source_location": "L259",
+      "source_location": "L273",
       "weight": 1.0
     },
     {
@@ -28117,7 +28070,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "README.md",
-      "source_location": "L283",
+      "source_location": "L297",
       "weight": 1.0
     },
     {
@@ -28128,7 +28081,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "README.md",
-      "source_location": "L305",
+      "source_location": "L319",
       "weight": 1.0
     },
     {
@@ -28293,7 +28246,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "scripts/apply_live_theme.js",
-      "source_location": "L518",
+      "source_location": "L686",
       "weight": 1.0
     },
     {
@@ -28331,123 +28284,13 @@
     },
     {
       "source": "scripts_theme_changer",
-      "target": "scripts_theme_changer_parse_target_font",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "scripts/theme_changer.py",
-      "source_location": "L501",
-      "weight": 1.0
-    },
-    {
-      "source": "scripts_theme_changer",
-      "target": "scripts_theme_changer_parse_target_theme",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "scripts/theme_changer.py",
-      "source_location": "L518",
-      "weight": 1.0
-    },
-    {
-      "source": "scripts_theme_changer",
-      "target": "scripts_theme_changer_update_config_json",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "scripts/theme_changer.py",
-      "source_location": "L591",
-      "weight": 1.0
-    },
-    {
-      "source": "scripts_theme_changer",
-      "target": "scripts_theme_changer_update_pbtxt",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "scripts/theme_changer.py",
-      "source_location": "L617",
-      "weight": 1.0
-    },
-    {
-      "source": "scripts_theme_changer",
-      "target": "scripts_theme_changer_get_script_path",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "scripts/theme_changer.py",
-      "source_location": "L665",
-      "weight": 1.0
-    },
-    {
-      "source": "scripts_theme_changer",
-      "target": "scripts_theme_changer_get_server_script",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "scripts/theme_changer.py",
-      "source_location": "L674",
-      "weight": 1.0
-    },
-    {
-      "source": "scripts_theme_changer",
-      "target": "scripts_theme_changer_apply_live",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "scripts/theme_changer.py",
-      "source_location": "L692",
-      "weight": 1.0
-    },
-    {
-      "source": "scripts_theme_changer",
-      "target": "scripts_theme_changer_apply_font_live",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "scripts/theme_changer.py",
-      "source_location": "L702",
-      "weight": 1.0
-    },
-    {
-      "source": "scripts_theme_changer",
-      "target": "scripts_theme_changer_is_server_running",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "scripts/theme_changer.py",
-      "source_location": "L721",
-      "weight": 1.0
-    },
-    {
-      "source": "scripts_theme_changer",
-      "target": "scripts_theme_changer_handle_init",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "scripts/theme_changer.py",
-      "source_location": "L757",
-      "weight": 1.0
-    },
-    {
-      "source": "scripts_theme_changer",
       "target": "scripts_theme_changer_handle_status",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "scripts/theme_changer.py",
-      "source_location": "L826",
+      "source_location": "L1027",
       "weight": 1.0
     },
     {
@@ -28458,7 +28301,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "scripts/theme_changer.py",
-      "source_location": "L876",
+      "source_location": "L1077",
       "weight": 1.0
     },
     {
@@ -28469,7 +28312,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "scripts/theme_changer.py",
-      "source_location": "L893",
+      "source_location": "L1100",
       "weight": 1.0
     },
     {
@@ -28480,7 +28323,117 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "scripts/theme_changer.py",
-      "source_location": "L966",
+      "source_location": "L1173",
+      "weight": 1.0
+    },
+    {
+      "source": "scripts_theme_changer",
+      "target": "scripts_theme_changer_parse_target_font",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "scripts/theme_changer.py",
+      "source_location": "L669",
+      "weight": 1.0
+    },
+    {
+      "source": "scripts_theme_changer",
+      "target": "scripts_theme_changer_parse_target_theme",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "scripts/theme_changer.py",
+      "source_location": "L686",
+      "weight": 1.0
+    },
+    {
+      "source": "scripts_theme_changer",
+      "target": "scripts_theme_changer_update_config_json",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "scripts/theme_changer.py",
+      "source_location": "L792",
+      "weight": 1.0
+    },
+    {
+      "source": "scripts_theme_changer",
+      "target": "scripts_theme_changer_update_pbtxt",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "scripts/theme_changer.py",
+      "source_location": "L818",
+      "weight": 1.0
+    },
+    {
+      "source": "scripts_theme_changer",
+      "target": "scripts_theme_changer_get_script_path",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "scripts/theme_changer.py",
+      "source_location": "L866",
+      "weight": 1.0
+    },
+    {
+      "source": "scripts_theme_changer",
+      "target": "scripts_theme_changer_get_server_script",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "scripts/theme_changer.py",
+      "source_location": "L875",
+      "weight": 1.0
+    },
+    {
+      "source": "scripts_theme_changer",
+      "target": "scripts_theme_changer_apply_live",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "scripts/theme_changer.py",
+      "source_location": "L893",
+      "weight": 1.0
+    },
+    {
+      "source": "scripts_theme_changer",
+      "target": "scripts_theme_changer_apply_font_live",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "scripts/theme_changer.py",
+      "source_location": "L903",
+      "weight": 1.0
+    },
+    {
+      "source": "scripts_theme_changer",
+      "target": "scripts_theme_changer_is_server_running",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "scripts/theme_changer.py",
+      "source_location": "L922",
+      "weight": 1.0
+    },
+    {
+      "source": "scripts_theme_changer",
+      "target": "scripts_theme_changer_handle_init",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "scripts/theme_changer.py",
+      "source_location": "L958",
       "weight": 1.0
     },
     {
@@ -28782,13 +28735,13 @@
     },
     {
       "source": "skills_theme_changer_skill_skill_theme_changer_google_antigravity",
-      "target": "skills_theme_changer_skill_agendador_fila_de_mensagens_aut\u00f4noma_agentapi_nativo",
+      "target": "skills_theme_changer_skill_como_executar_a_troca",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "skills/theme-changer/SKILL.md",
-      "source_location": "L108",
+      "source_location": "L106",
       "weight": 1.0
     },
     {
@@ -28804,29 +28757,18 @@
     },
     {
       "source": "skills_theme_changer_skill_skill_theme_changer_google_antigravity",
-      "target": "skills_theme_changer_skill_engine_de_backgrounds_webgl_ogl_js",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "skills/theme-changer/SKILL.md",
-      "source_location": "L130",
-      "weight": 1.0
-    },
-    {
-      "source": "skills_theme_changer_skill_skill_theme_changer_google_antigravity",
       "target": "skills_theme_changer_skill_como_a_m\u00e1gica_acontece_arquitetura",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "skills/theme-changer/SKILL.md",
-      "source_location": "L138",
+      "source_location": "L120",
       "weight": 1.0
     },
     {
       "source": "skills_theme_changer_skill_skill_theme_changer_google_antigravity",
-      "target": "skills_theme_changer_skill_temas_full_monocrom\u00e1ticos_6_op\u00e7\u00f5es",
+      "target": "skills_theme_changer_skill_temas_full_monocrom\u00e1ticos_9_op\u00e7\u00f5es",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -28837,24 +28779,24 @@
     },
     {
       "source": "skills_theme_changer_skill_skill_theme_changer_google_antigravity",
-      "target": "skills_theme_changer_skill_modo_escuro_velvet_tinted_11_op\u00e7\u00f5es",
+      "target": "skills_theme_changer_skill_modo_escuro_velvet_tinted_15_op\u00e7\u00f5es",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "skills/theme-changer/SKILL.md",
-      "source_location": "L48",
+      "source_location": "L51",
       "weight": 1.0
     },
     {
       "source": "skills_theme_changer_skill_skill_theme_changer_google_antigravity",
-      "target": "skills_theme_changer_skill_modo_claro_luminary_cor_secund\u00e1ria_14_op\u00e7\u00f5es",
+      "target": "skills_theme_changer_skill_modo_claro_luminary_ultra_saturado_brilhante_21_op\u00e7\u00f5es",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "skills/theme-changer/SKILL.md",
-      "source_location": "L61",
+      "source_location": "L68",
       "weight": 1.0
     },
     {
@@ -28865,18 +28807,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "skills/theme-changer/SKILL.md",
-      "source_location": "L77",
-      "weight": 1.0
-    },
-    {
-      "source": "skills_theme_changer_skill_skill_theme_changer_google_antigravity",
-      "target": "skills_theme_changer_skill_como_executar_a_troca",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "skills/theme-changer/SKILL.md",
-      "source_location": "L92",
+      "source_location": "L91",
       "weight": 1.0
     },
     {
@@ -32917,6 +32848,17 @@
       "weight": 1.0
     },
     {
+      "source": "scripts_theme_changer_rationale_1101",
+      "target": "scripts_theme_changer_handle_service",
+      "relation": "rationale_for",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "scripts/theme_changer.py",
+      "source_location": "L1101",
+      "weight": 1.0
+    },
+    {
       "source": "scripts_theme_changer_rationale_2",
       "target": "scripts_theme_changer",
       "relation": "rationale_for",
@@ -32925,17 +32867,6 @@
       "confidence_score": 1.0,
       "source_file": "scripts/theme_changer.py",
       "source_location": "L2",
-      "weight": 1.0
-    },
-    {
-      "source": "scripts_theme_changer_rationale_894",
-      "target": "scripts_theme_changer_handle_service",
-      "relation": "rationale_for",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "scripts/theme_changer.py",
-      "source_location": "L894",
       "weight": 1.0
     },
     {
@@ -33971,5 +33902,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "76ef51f00e78fa7ef6a0c77a8b823b2dffc77c28"
+  "built_at_commit": "2a20424aede0395544a3e567ee9f82bede636a4f"
 }

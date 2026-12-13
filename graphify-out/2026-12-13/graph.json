@@ -30,6 +30,19 @@
       "source_location": "L947"
     },
     {
+      "id": "tests_test_e2e_portability_teste2eportabilityanddocs",
+      "label": "TestE2EPortabilityAndDocs",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "community": 78,
+      "community_name": "TestE2EPortabilityAndDocs",
+      "file_type": "code",
+      "norm_label": "teste2eportabilityanddocs",
+      "source_file": "tests/test_e2e_portability.py",
+      "source_location": "L31"
+    },
+    {
       "id": "theme_server_themehandler",
       "label": "ThemeHandler",
       "_callable": true,
@@ -43,6 +56,18 @@
       "source_location": "L947"
     },
     {
+      "id": "scripts_apply_font_main",
+      "label": "main()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 11,
+      "community_name": "apply_live_theme.js",
+      "file_type": "code",
+      "norm_label": "main()",
+      "source_file": "scripts/apply_font.js",
+      "source_location": "L141"
+    },
+    {
       "id": "scripts_apply_live_theme_main",
       "label": "main()",
       "_callable": true,
@@ -52,19 +77,67 @@
       "file_type": "code",
       "norm_label": "main()",
       "source_file": "scripts/apply_live_theme.js",
-      "source_location": "L517"
+      "source_location": "L518"
     },
     {
-      "id": "scripts_apply_font_main",
-      "label": "main()",
+      "id": "scripts_cdp_helper_discoverdevtoolspages",
+      "label": "discoverDevToolsPages()",
       "_callable": true,
       "_origin": "ast",
-      "community": 12,
-      "community_name": "apply_font.js",
+      "community": 11,
+      "community_name": "apply_live_theme.js",
       "file_type": "code",
-      "norm_label": "main()",
-      "source_file": "scripts/apply_font.js",
-      "source_location": "L140"
+      "norm_label": "discoverdevtoolspages()",
+      "source_file": "scripts/cdp_helper.js",
+      "source_location": "L22"
+    },
+    {
+      "id": "scripts_cdp_helper_getcandidateportfiles",
+      "label": "getCandidatePortFiles()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 11,
+      "community_name": "apply_live_theme.js",
+      "file_type": "code",
+      "norm_label": "getcandidateportfiles()",
+      "source_file": "scripts/cdp_helper.js",
+      "source_location": "L4"
+    },
+    {
+      "id": "scripts_cdp_helper_injectintopage",
+      "label": "injectIntoPage()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 11,
+      "community_name": "apply_live_theme.js",
+      "file_type": "code",
+      "norm_label": "injectintopage()",
+      "source_file": "scripts/cdp_helper.js",
+      "source_location": "L69"
+    },
+    {
+      "id": "scripts_cdp_helper_injectintotargets",
+      "label": "injectIntoTargets()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 11,
+      "community_name": "apply_live_theme.js",
+      "file_type": "code",
+      "norm_label": "injectintotargets()",
+      "source_file": "scripts/cdp_helper.js",
+      "source_location": "L114"
+    },
+    {
+      "id": "scripts_cdp_helper_selectpagetargets",
+      "label": "selectPageTargets()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 11,
+      "community_name": "apply_live_theme.js",
+      "file_type": "code",
+      "norm_label": "selectpagetargets()",
+      "source_file": "scripts/cdp_helper.js",
+      "source_location": "L62"
     },
     {
       "id": "js_ogl_setsize",
@@ -5164,7 +5237,7 @@
       "file_type": "code",
       "norm_label": "handle_init()",
       "source_file": "scripts/theme_changer.py",
-      "source_location": "L755"
+      "source_location": "L757"
     },
     {
       "id": "scripts_theme_changer_handle_list",
@@ -5176,7 +5249,7 @@
       "file_type": "code",
       "norm_label": "handle_list()",
       "source_file": "scripts/theme_changer.py",
-      "source_location": "L874"
+      "source_location": "L876"
     },
     {
       "id": "scripts_theme_changer_handle_service",
@@ -5188,7 +5261,7 @@
       "file_type": "code",
       "norm_label": "handle_service()",
       "source_file": "scripts/theme_changer.py",
-      "source_location": "L891"
+      "source_location": "L893"
     },
     {
       "id": "scripts_theme_changer_handle_status",
@@ -5200,7 +5273,7 @@
       "file_type": "code",
       "norm_label": "handle_status()",
       "source_file": "scripts/theme_changer.py",
-      "source_location": "L824"
+      "source_location": "L826"
     },
     {
       "id": "scripts_theme_changer_is_server_running",
@@ -5212,7 +5285,7 @@
       "file_type": "code",
       "norm_label": "is_server_running()",
       "source_file": "scripts/theme_changer.py",
-      "source_location": "L719"
+      "source_location": "L721"
     },
     {
       "id": "scripts_theme_changer_main",
@@ -5224,7 +5297,7 @@
       "file_type": "code",
       "norm_label": "main()",
       "source_file": "scripts/theme_changer.py",
-      "source_location": "L964"
+      "source_location": "L966"
     },
     {
       "id": "scripts_theme_changer_parse_target_font",
@@ -7960,7 +8033,7 @@
       "file_type": "code",
       "norm_label": "create_server()",
       "source_file": "scripts/theme_server.py",
-      "source_location": "L1790"
+      "source_location": "L1807"
     },
     {
       "id": "scripts_theme_server_delete_agent_from_disk",
@@ -8152,7 +8225,7 @@
       "file_type": "code",
       "norm_label": "run()",
       "source_file": "scripts/theme_server.py",
-      "source_location": "L1816"
+      "source_location": "L1833"
     },
     {
       "id": "scripts_theme_server_save_agent_to_disk",
@@ -8260,7 +8333,7 @@
       "file_type": "code",
       "norm_label": ".do_post()",
       "source_file": "scripts/theme_server.py",
-      "source_location": "L1440"
+      "source_location": "L1457"
     },
     {
       "id": "scripts_theme_server_themehandler_init",
@@ -8503,28 +8576,76 @@
       "source_location": "L8"
     },
     {
-      "id": "web_js_ogl_getmaxscaleonaxis",
-      "label": "getMaxScaleOnAxis()",
+      "id": "tests_test_e2e_portability_teste2eportabilityanddocs_test_01_pure_standard_library_portability",
+      "label": ".test_01_pure_standard_library_portability()",
       "_callable": true,
       "_origin": "ast",
       "community": 78,
-      "community_name": "getMaxScaleOnAxis",
+      "community_name": "TestE2EPortabilityAndDocs",
       "file_type": "code",
-      "norm_label": "getmaxscaleonaxis()",
-      "source_file": "web/js/ogl.js",
-      "source_location": "L8"
+      "norm_label": ".test_01_pure_standard_library_portability()",
+      "source_file": "tests/test_e2e_portability.py",
+      "source_location": "L33"
     },
     {
-      "id": "web_js_ogl_ir",
-      "label": "ir()",
+      "id": "tests_test_e2e_portability_teste2eportabilityanddocs_test_02_installer_syntax_and_executables",
+      "label": ".test_02_installer_syntax_and_executables()",
       "_callable": true,
       "_origin": "ast",
       "community": 78,
-      "community_name": "getMaxScaleOnAxis",
+      "community_name": "TestE2EPortabilityAndDocs",
       "file_type": "code",
-      "norm_label": "ir()",
-      "source_file": "web/js/ogl.js",
-      "source_location": "L8"
+      "norm_label": ".test_02_installer_syntax_and_executables()",
+      "source_file": "tests/test_e2e_portability.py",
+      "source_location": "L62"
+    },
+    {
+      "id": "tests_test_e2e_portability_teste2eportabilityanddocs_test_03_documentation_links_and_files_integrity",
+      "label": ".test_03_documentation_links_and_files_integrity()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 78,
+      "community_name": "TestE2EPortabilityAndDocs",
+      "file_type": "code",
+      "norm_label": ".test_03_documentation_links_and_files_integrity()",
+      "source_file": "tests/test_e2e_portability.py",
+      "source_location": "L82"
+    },
+    {
+      "id": "tests_test_e2e_portability_teste2eportabilityanddocs_test_04_documentation_api_routes_coverage",
+      "label": ".test_04_documentation_api_routes_coverage()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 78,
+      "community_name": "TestE2EPortabilityAndDocs",
+      "file_type": "code",
+      "norm_label": ".test_04_documentation_api_routes_coverage()",
+      "source_file": "tests/test_e2e_portability.py",
+      "source_location": "L103"
+    },
+    {
+      "id": "tests_test_e2e_portability_teste2eportabilityanddocs_test_05_documentation_themes_and_fonts_consistency",
+      "label": ".test_05_documentation_themes_and_fonts_consistency()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 78,
+      "community_name": "TestE2EPortabilityAndDocs",
+      "file_type": "code",
+      "norm_label": ".test_05_documentation_themes_and_fonts_consistency()",
+      "source_file": "tests/test_e2e_portability.py",
+      "source_location": "L135"
+    },
+    {
+      "id": "tests_test_e2e_portability_teste2eportabilityanddocs_test_06_e2e_http_server_and_scheduler_lifecycle",
+      "label": ".test_06_e2e_http_server_and_scheduler_lifecycle()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 78,
+      "community_name": "TestE2EPortabilityAndDocs",
+      "file_type": "code",
+      "norm_label": ".test_06_e2e_http_server_and_scheduler_lifecycle()",
+      "source_file": "tests/test_e2e_portability.py",
+      "source_location": "L148"
     },
     {
       "id": "web_js_ogl_getscaling",
@@ -8572,7 +8693,7 @@
       "file_type": "code",
       "norm_label": "create_server()",
       "source_file": "theme_server.py",
-      "source_location": "L1790"
+      "source_location": "L1807"
     },
     {
       "id": "theme_server_delete_agent_from_disk",
@@ -8764,7 +8885,7 @@
       "file_type": "code",
       "norm_label": "run()",
       "source_file": "theme_server.py",
-      "source_location": "L1816"
+      "source_location": "L1833"
     },
     {
       "id": "theme_server_save_agent_to_disk",
@@ -8872,7 +8993,7 @@
       "file_type": "code",
       "norm_label": ".do_post()",
       "source_file": "theme_server.py",
-      "source_location": "L1440"
+      "source_location": "L1457"
     },
     {
       "id": "theme_server_themehandler_init",
@@ -9015,6 +9136,30 @@
       "community_name": "translate",
       "file_type": "code",
       "norm_label": "yr()",
+      "source_file": "web/js/ogl.js",
+      "source_location": "L8"
+    },
+    {
+      "id": "web_js_ogl_getmaxscaleonaxis",
+      "label": "getMaxScaleOnAxis()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 85,
+      "community_name": "getMaxScaleOnAxis",
+      "file_type": "code",
+      "norm_label": "getmaxscaleonaxis()",
+      "source_file": "web/js/ogl.js",
+      "source_location": "L8"
+    },
+    {
+      "id": "web_js_ogl_ir",
+      "label": "ir()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 85,
+      "community_name": "getMaxScaleOnAxis",
+      "file_type": "code",
+      "norm_label": "ir()",
       "source_file": "web/js/ogl.js",
       "source_location": "L8"
     },
@@ -9743,6 +9888,61 @@
       "source_location": "L40"
     },
     {
+      "id": "scripts_apply_font",
+      "label": "apply_font.js",
+      "_origin": "ast",
+      "community": 11,
+      "community_name": "apply_live_theme.js",
+      "file_type": "code",
+      "norm_label": "apply_font.js",
+      "source_file": "scripts/apply_font.js",
+      "source_location": "L1"
+    },
+    {
+      "id": "scripts_apply_font_discoverdevtoolspages_selectpagetargets_injectintotargets",
+      "label": "{ discoverDevToolsPages, selectPageTargets, injectIntoTargets }",
+      "_origin": "ast",
+      "community": 11,
+      "community_name": "apply_live_theme.js",
+      "file_type": "code",
+      "norm_label": "{ discoverdevtoolspages, selectpagetargets, injectintotargets }",
+      "source_file": "scripts/apply_font.js",
+      "source_location": "L3"
+    },
+    {
+      "id": "scripts_apply_font_fonts",
+      "label": "FONTS",
+      "_origin": "ast",
+      "community": 11,
+      "community_name": "apply_live_theme.js",
+      "file_type": "code",
+      "norm_label": "fonts",
+      "source_file": "scripts/apply_font.js",
+      "source_location": "L5"
+    },
+    {
+      "id": "scripts_apply_font_fs",
+      "label": "fs",
+      "_origin": "ast",
+      "community": 11,
+      "community_name": "apply_live_theme.js",
+      "file_type": "code",
+      "norm_label": "fs",
+      "source_file": "scripts/apply_font.js",
+      "source_location": "L1"
+    },
+    {
+      "id": "scripts_apply_font_path",
+      "label": "path",
+      "_origin": "ast",
+      "community": 11,
+      "community_name": "apply_live_theme.js",
+      "file_type": "code",
+      "norm_label": "path",
+      "source_file": "scripts/apply_font.js",
+      "source_location": "L2"
+    },
+    {
       "id": "scripts_apply_live_theme",
       "label": "apply_live_theme.js",
       "_origin": "ast",
@@ -9754,6 +9954,17 @@
       "source_location": "L1"
     },
     {
+      "id": "scripts_apply_live_theme_discoverdevtoolspages_selectpagetargets_injectintotargets",
+      "label": "{ discoverDevToolsPages, selectPageTargets, injectIntoTargets }",
+      "_origin": "ast",
+      "community": 11,
+      "community_name": "apply_live_theme.js",
+      "file_type": "code",
+      "norm_label": "{ discoverdevtoolspages, selectpagetargets, injectintotargets }",
+      "source_file": "scripts/apply_live_theme.js",
+      "source_location": "L3"
+    },
+    {
       "id": "scripts_apply_live_theme_fonts",
       "label": "FONTS",
       "_origin": "ast",
@@ -9762,7 +9973,7 @@
       "file_type": "code",
       "norm_label": "fonts",
       "source_file": "scripts/apply_live_theme.js",
-      "source_location": "L4"
+      "source_location": "L5"
     },
     {
       "id": "scripts_apply_live_theme_fs",
@@ -9795,51 +10006,88 @@
       "file_type": "code",
       "norm_label": "themes_css",
       "source_file": "scripts/apply_live_theme.js",
-      "source_location": "L137"
+      "source_location": "L138"
     },
     {
-      "id": "scripts_apply_font",
-      "label": "apply_font.js",
+      "id": "scripts_cdp_helper",
+      "label": "cdp_helper.js",
       "_origin": "ast",
-      "community": 12,
-      "community_name": "apply_font.js",
+      "community": 11,
+      "community_name": "apply_live_theme.js",
       "file_type": "code",
-      "norm_label": "apply_font.js",
-      "source_file": "scripts/apply_font.js",
+      "norm_label": "cdp_helper.js",
+      "source_file": "scripts/cdp_helper.js",
       "source_location": "L1"
     },
     {
-      "id": "scripts_apply_font_fonts",
-      "label": "FONTS",
-      "_origin": "ast",
-      "community": 12,
-      "community_name": "apply_font.js",
-      "file_type": "code",
-      "norm_label": "fonts",
-      "source_file": "scripts/apply_font.js",
-      "source_location": "L4"
-    },
-    {
-      "id": "scripts_apply_font_fs",
+      "id": "scripts_cdp_helper_fs",
       "label": "fs",
       "_origin": "ast",
-      "community": 12,
-      "community_name": "apply_font.js",
+      "community": 11,
+      "community_name": "apply_live_theme.js",
       "file_type": "code",
       "norm_label": "fs",
-      "source_file": "scripts/apply_font.js",
+      "source_file": "scripts/cdp_helper.js",
       "source_location": "L1"
     },
     {
-      "id": "scripts_apply_font_path",
+      "id": "scripts_cdp_helper_path",
       "label": "path",
       "_origin": "ast",
-      "community": 12,
-      "community_name": "apply_font.js",
+      "community": 11,
+      "community_name": "apply_live_theme.js",
       "file_type": "code",
       "norm_label": "path",
-      "source_file": "scripts/apply_font.js",
+      "source_file": "scripts/cdp_helper.js",
       "source_location": "L2"
+    },
+    {
+      "id": "docs_architecture_1_camada_de_configura\u00e7\u00e3o_do_usu\u00e1rio_config_json",
+      "label": "1. Camada de Configura\u00e7\u00e3o do Usu\u00e1rio (`config.json`)",
+      "_origin": "ast",
+      "community": 12,
+      "community_name": "\ud83d\udd04 Motor de Tripla Sincroniza\u00e7\u00e3o (Tri-Sync)",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "1. camada de configuracao do usuario (`config.json`)",
+      "source_file": "docs/ARCHITECTURE.md",
+      "source_location": "L54"
+    },
+    {
+      "id": "docs_architecture_2_camada_do_language_server_antigravity_state_pbtxt",
+      "label": "2. Camada do Language Server (`antigravity_state.pbtxt`)",
+      "_origin": "ast",
+      "community": 12,
+      "community_name": "\ud83d\udd04 Motor de Tripla Sincroniza\u00e7\u00e3o (Tri-Sync)",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "2. camada do language server (`antigravity_state.pbtxt`)",
+      "source_file": "docs/ARCHITECTURE.md",
+      "source_location": "L71"
+    },
+    {
+      "id": "docs_architecture_3_camada_de_inje\u00e7\u00e3o_em_tempo_real_cdp",
+      "label": "3. Camada de Inje\u00e7\u00e3o em Tempo Real (CDP)",
+      "_origin": "ast",
+      "community": 12,
+      "community_name": "\ud83d\udd04 Motor de Tripla Sincroniza\u00e7\u00e3o (Tri-Sync)",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "3. camada de injecao em tempo real (cdp)",
+      "source_file": "docs/ARCHITECTURE.md",
+      "source_location": "L75"
+    },
+    {
+      "id": "docs_architecture_motor_de_tripla_sincroniza\u00e7\u00e3o_tri_sync",
+      "label": "\ud83d\udd04 Motor de Tripla Sincroniza\u00e7\u00e3o (Tri-Sync)",
+      "_origin": "ast",
+      "community": 12,
+      "community_name": "\ud83d\udd04 Motor de Tripla Sincroniza\u00e7\u00e3o (Tri-Sync)",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "\ud83d\udd04 motor de tripla sincronizacao (tri-sync)",
+      "source_file": "docs/ARCHITECTURE.md",
+      "source_location": "L50"
     },
     {
       "id": "install",
@@ -9914,6 +10162,18 @@
       "norm_label": "optimized_dpr",
       "source_file": "web/js/webgl-backgrounds.js",
       "source_location": "L11"
+    },
+    {
+      "id": "docs_agent_guide",
+      "label": "AGENT_GUIDE.md",
+      "_origin": "ast",
+      "community": 2,
+      "community_name": "\ud83e\udd16 Guia Completo do Agente Theme Changer \u2014 Google Antigravity",
+      "file_type": "document",
+      "node_kind": "page",
+      "norm_label": "agent_guide.md",
+      "source_file": "docs/AGENT_GUIDE.md",
+      "source_location": "L1"
     },
     {
       "id": "docs_agent_guide_compreens\u00e3o_de_linguagem_natural",
@@ -10000,23 +10260,11 @@
       "source_location": "L7"
     },
     {
-      "id": "docs_agent_guide",
-      "label": "AGENT_GUIDE.md",
-      "_origin": "ast",
-      "community": 28,
-      "community_name": "README.md",
-      "file_type": "document",
-      "node_kind": "page",
-      "norm_label": "agent_guide.md",
-      "source_file": "docs/AGENT_GUIDE.md",
-      "source_location": "L1"
-    },
-    {
       "id": "docs_architecture",
       "label": "ARCHITECTURE.md",
       "_origin": "ast",
-      "community": 28,
-      "community_name": "README.md",
+      "community": 2,
+      "community_name": "\ud83e\udd16 Guia Completo do Agente Theme Changer \u2014 Google Antigravity",
       "file_type": "document",
       "node_kind": "page",
       "norm_label": "architecture.md",
@@ -10027,8 +10275,8 @@
       "id": "docs_shell_utilities",
       "label": "SHELL_UTILITIES.md",
       "_origin": "ast",
-      "community": 28,
-      "community_name": "README.md",
+      "community": 2,
+      "community_name": "\ud83e\udd16 Guia Completo do Agente Theme Changer \u2014 Google Antigravity",
       "file_type": "document",
       "node_kind": "page",
       "norm_label": "shell_utilities.md",
@@ -10039,12 +10287,144 @@
       "id": "readme",
       "label": "README.md",
       "_origin": "ast",
-      "community": 28,
-      "community_name": "README.md",
+      "community": 2,
+      "community_name": "\ud83e\udd16 Guia Completo do Agente Theme Changer \u2014 Google Antigravity",
       "file_type": "document",
       "node_kind": "page",
       "norm_label": "readme.md",
       "source_file": "README.md",
+      "source_location": "L1"
+    },
+    {
+      "id": "docs_agent_selector_restoration",
+      "label": "AGENT_SELECTOR_RESTORATION.md",
+      "_origin": "ast",
+      "community": 28,
+      "community_name": "Restaura\u00e7\u00e3o e Posicionamento do Seletor de Agentes no Google Antigravity",
+      "file_type": "document",
+      "node_kind": "page",
+      "norm_label": "agent_selector_restoration.md",
+      "source_file": "docs/AGENT_SELECTOR_RESTORATION.md",
+      "source_location": "L1"
+    },
+    {
+      "id": "docs_agent_selector_restoration_1_contexto_do_problema",
+      "label": "1. Contexto do Problema",
+      "_origin": "ast",
+      "community": 28,
+      "community_name": "Restaura\u00e7\u00e3o e Posicionamento do Seletor de Agentes no Google Antigravity",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "1. contexto do problema",
+      "source_file": "docs/AGENT_SELECTOR_RESTORATION.md",
+      "source_location": "L7"
+    },
+    {
+      "id": "docs_agent_selector_restoration_2_1_estrutura_do_frontend",
+      "label": "2.1 Estrutura do Frontend",
+      "_origin": "ast",
+      "community": 28,
+      "community_name": "Restaura\u00e7\u00e3o e Posicionamento do Seletor de Agentes no Google Antigravity",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "2.1 estrutura do frontend",
+      "source_file": "docs/AGENT_SELECTOR_RESTORATION.md",
+      "source_location": "L17"
+    },
+    {
+      "id": "docs_agent_selector_restoration_2_2_an\u00e1lise_do_react_fiber_e_\u00e1rvore_de_componentes",
+      "label": "2.2 An\u00e1lise do React Fiber e \u00c1rvore de Componentes",
+      "_origin": "ast",
+      "community": 28,
+      "community_name": "Restaura\u00e7\u00e3o e Posicionamento do Seletor de Agentes no Google Antigravity",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "2.2 analise do react fiber e arvore de componentes",
+      "source_file": "docs/AGENT_SELECTOR_RESTORATION.md",
+      "source_location": "L23"
+    },
+    {
+      "id": "docs_agent_selector_restoration_2_diagn\u00f3stico_t\u00e9cnico_engenharia_reversa",
+      "label": "2. Diagn\u00f3stico T\u00e9cnico & Engenharia Reversa",
+      "_origin": "ast",
+      "community": 28,
+      "community_name": "Restaura\u00e7\u00e3o e Posicionamento do Seletor de Agentes no Google Antigravity",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "2. diagnostico tecnico & engenharia reversa",
+      "source_file": "docs/AGENT_SELECTOR_RESTORATION.md",
+      "source_location": "L15"
+    },
+    {
+      "id": "docs_agent_selector_restoration_4_procedimento_de_empacotamento_e_manuten\u00e7\u00e3o",
+      "label": "4. Procedimento de Empacotamento e Manuten\u00e7\u00e3o",
+      "_origin": "ast",
+      "community": 28,
+      "community_name": "Restaura\u00e7\u00e3o e Posicionamento do Seletor de Agentes no Google Antigravity",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "4. procedimento de empacotamento e manutencao",
+      "source_file": "docs/AGENT_SELECTOR_RESTORATION.md",
+      "source_location": "L83"
+    },
+    {
+      "id": "docs_agent_selector_restoration_5_verifica\u00e7\u00e3o_visual",
+      "label": "5. Verifica\u00e7\u00e3o Visual",
+      "_origin": "ast",
+      "community": 28,
+      "community_name": "Restaura\u00e7\u00e3o e Posicionamento do Seletor de Agentes no Google Antigravity",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "5. verificacao visual",
+      "source_file": "docs/AGENT_SELECTOR_RESTORATION.md",
+      "source_location": "L104"
+    },
+    {
+      "id": "docs_agent_selector_restoration_empacotamento_com_preserva\u00e7\u00e3o_de_bin\u00e1rios_unpacked",
+      "label": "Empacotamento com Preserva\u00e7\u00e3o de Bin\u00e1rios Unpacked:",
+      "_origin": "ast",
+      "community": 28,
+      "community_name": "Restaura\u00e7\u00e3o e Posicionamento do Seletor de Agentes no Google Antigravity",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "empacotamento com preservacao de binarios unpacked:",
+      "source_file": "docs/AGENT_SELECTOR_RESTORATION.md",
+      "source_location": "L92"
+    },
+    {
+      "id": "docs_agent_selector_restoration_extra\u00e7\u00e3o",
+      "label": "Extra\u00e7\u00e3o:",
+      "_origin": "ast",
+      "community": 28,
+      "community_name": "Restaura\u00e7\u00e3o e Posicionamento do Seletor de Agentes no Google Antigravity",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "extracao:",
+      "source_file": "docs/AGENT_SELECTOR_RESTORATION.md",
+      "source_location": "L87"
+    },
+    {
+      "id": "docs_agent_selector_restoration_re_assinatura_de_c\u00f3digo_macos",
+      "label": "Re-assinatura de C\u00f3digo macOS:",
+      "_origin": "ast",
+      "community": 28,
+      "community_name": "Restaura\u00e7\u00e3o e Posicionamento do Seletor de Agentes no Google Antigravity",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "re-assinatura de codigo macos:",
+      "source_file": "docs/AGENT_SELECTOR_RESTORATION.md",
+      "source_location": "L97"
+    },
+    {
+      "id": "docs_agent_selector_restoration_restaura\u00e7\u00e3o_e_posicionamento_do_seletor_de_agentes_no_google_antigravity",
+      "label": "Restaura\u00e7\u00e3o e Posicionamento do Seletor de Agentes no Google Antigravity",
+      "_origin": "ast",
+      "community": 28,
+      "community_name": "Restaura\u00e7\u00e3o e Posicionamento do Seletor de Agentes no Google Antigravity",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "restauracao e posicionamento do seletor de agentes no google antigravity",
+      "source_file": "docs/AGENT_SELECTOR_RESTORATION.md",
       "source_location": "L1"
     },
     {
@@ -10070,7 +10450,7 @@
       "source_location": "L2"
     },
     {
-      "id": "scripts_theme_changer_rationale_892",
+      "id": "scripts_theme_changer_rationale_894",
       "label": "Gerencia o LaunchAgent do macOS para persist\u00eancia autom\u00e1tica.",
       "_origin": "ast",
       "community": 3,
@@ -10078,55 +10458,55 @@
       "file_type": "rationale",
       "norm_label": "gerencia o launchagent do macos para persistencia automatica.",
       "source_file": "scripts/theme_changer.py",
-      "source_location": "L892"
+      "source_location": "L894"
     },
     {
-      "id": "docs_architecture_1_camada_de_configura\u00e7\u00e3o_do_usu\u00e1rio_config_json",
-      "label": "1. Camada de Configura\u00e7\u00e3o do Usu\u00e1rio (`config.json`)",
+      "id": "docs_architecture_1_inje\u00e7\u00e3o_de_fontes_web_via_google_fonts",
+      "label": "1. Inje\u00e7\u00e3o de Fontes Web via Google Fonts",
       "_origin": "ast",
       "community": 39,
-      "community_name": "\ud83d\udd04 Motor de Tripla Sincroniza\u00e7\u00e3o (Tri-Sync)",
+      "community_name": "\ud83d\udd24 Mecanismo de Tipografia com Ligaduras de C\u00f3digo",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "1. camada de configuracao do usuario (`config.json`)",
+      "norm_label": "1. injecao de fontes web via google fonts",
       "source_file": "docs/ARCHITECTURE.md",
-      "source_location": "L54"
+      "source_location": "L135"
     },
     {
-      "id": "docs_architecture_2_camada_do_language_server_antigravity_state_pbtxt",
-      "label": "2. Camada do Language Server (`antigravity_state.pbtxt`)",
+      "id": "docs_architecture_2_ativa\u00e7\u00e3o_for\u00e7ada_de_ligaduras",
+      "label": "2. Ativa\u00e7\u00e3o For\u00e7ada de Ligaduras",
       "_origin": "ast",
       "community": 39,
-      "community_name": "\ud83d\udd04 Motor de Tripla Sincroniza\u00e7\u00e3o (Tri-Sync)",
+      "community_name": "\ud83d\udd24 Mecanismo de Tipografia com Ligaduras de C\u00f3digo",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "2. camada do language server (`antigravity_state.pbtxt`)",
+      "norm_label": "2. ativacao forcada de ligaduras",
       "source_file": "docs/ARCHITECTURE.md",
-      "source_location": "L71"
+      "source_location": "L138"
     },
     {
-      "id": "docs_architecture_3_camada_de_inje\u00e7\u00e3o_em_tempo_real_cdp",
-      "label": "3. Camada de Inje\u00e7\u00e3o em Tempo Real (CDP)",
+      "id": "docs_architecture_3_escopos_de_aplica\u00e7\u00e3o_dual_scope",
+      "label": "3. Escopos de Aplica\u00e7\u00e3o (Dual-Scope)",
       "_origin": "ast",
       "community": 39,
-      "community_name": "\ud83d\udd04 Motor de Tripla Sincroniza\u00e7\u00e3o (Tri-Sync)",
+      "community_name": "\ud83d\udd24 Mecanismo de Tipografia com Ligaduras de C\u00f3digo",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "3. camada de injecao em tempo real (cdp)",
+      "norm_label": "3. escopos de aplicacao (dual-scope)",
       "source_file": "docs/ARCHITECTURE.md",
-      "source_location": "L75"
+      "source_location": "L146"
     },
     {
-      "id": "docs_architecture_motor_de_tripla_sincroniza\u00e7\u00e3o_tri_sync",
-      "label": "\ud83d\udd04 Motor de Tripla Sincroniza\u00e7\u00e3o (Tri-Sync)",
+      "id": "docs_architecture_mecanismo_de_tipografia_com_ligaduras_de_c\u00f3digo",
+      "label": "\ud83d\udd24 Mecanismo de Tipografia com Ligaduras de C\u00f3digo",
       "_origin": "ast",
       "community": 39,
-      "community_name": "\ud83d\udd04 Motor de Tripla Sincroniza\u00e7\u00e3o (Tri-Sync)",
+      "community_name": "\ud83d\udd24 Mecanismo de Tipografia com Ligaduras de C\u00f3digo",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "\ud83d\udd04 motor de tripla sincronizacao (tri-sync)",
+      "norm_label": "\ud83d\udd24 mecanismo de tipografia com ligaduras de codigo",
       "source_file": "docs/ARCHITECTURE.md",
-      "source_location": "L50"
+      "source_location": "L131"
     },
     {
       "id": "tests_test_theme_changer",
@@ -10261,52 +10641,52 @@
       "source_location": "L96"
     },
     {
-      "id": "docs_architecture_1_inje\u00e7\u00e3o_de_fontes_web_via_google_fonts",
-      "label": "1. Inje\u00e7\u00e3o de Fontes Web via Google Fonts",
+      "id": "docs_agent_selector_restoration_3_1_elimina\u00e7\u00e3o_do_seletor_turbo",
+      "label": "3.1 Elimina\u00e7\u00e3o do Seletor Turbo",
       "_origin": "ast",
       "community": 40,
-      "community_name": "\ud83d\udd24 Mecanismo de Tipografia com Ligaduras de C\u00f3digo",
+      "community_name": "3. Solu\u00e7\u00e3o Definitiva (Patch Cir\u00fargico no Electron)",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "1. injecao de fontes web via google fonts",
-      "source_file": "docs/ARCHITECTURE.md",
-      "source_location": "L135"
+      "norm_label": "3.1 eliminacao do seletor turbo",
+      "source_file": "docs/AGENT_SELECTOR_RESTORATION.md",
+      "source_location": "L55"
     },
     {
-      "id": "docs_architecture_2_ativa\u00e7\u00e3o_for\u00e7ada_de_ligaduras",
-      "label": "2. Ativa\u00e7\u00e3o For\u00e7ada de Ligaduras",
+      "id": "docs_agent_selector_restoration_3_2_realoca\u00e7\u00e3o_do_seletor_de_agentes_para_a_barra_geral_de_chat",
+      "label": "3.2 Realoca\u00e7\u00e3o do Seletor de Agentes para a Barra Geral de Chat",
       "_origin": "ast",
       "community": 40,
-      "community_name": "\ud83d\udd24 Mecanismo de Tipografia com Ligaduras de C\u00f3digo",
+      "community_name": "3. Solu\u00e7\u00e3o Definitiva (Patch Cir\u00fargico no Electron)",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "2. ativacao forcada de ligaduras",
-      "source_file": "docs/ARCHITECTURE.md",
-      "source_location": "L138"
+      "norm_label": "3.2 realocacao do seletor de agentes para a barra geral de chat",
+      "source_file": "docs/AGENT_SELECTOR_RESTORATION.md",
+      "source_location": "L67"
     },
     {
-      "id": "docs_architecture_3_escopos_de_aplica\u00e7\u00e3o_dual_scope",
-      "label": "3. Escopos de Aplica\u00e7\u00e3o (Dual-Scope)",
+      "id": "docs_agent_selector_restoration_3_3_habilita\u00e7\u00e3o_permanente_do_devtools",
+      "label": "3.3 Habilita\u00e7\u00e3o Permanente do DevTools",
       "_origin": "ast",
       "community": 40,
-      "community_name": "\ud83d\udd24 Mecanismo de Tipografia com Ligaduras de C\u00f3digo",
+      "community_name": "3. Solu\u00e7\u00e3o Definitiva (Patch Cir\u00fargico no Electron)",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "3. escopos de aplicacao (dual-scope)",
-      "source_file": "docs/ARCHITECTURE.md",
-      "source_location": "L146"
+      "norm_label": "3.3 habilitacao permanente do devtools",
+      "source_file": "docs/AGENT_SELECTOR_RESTORATION.md",
+      "source_location": "L76"
     },
     {
-      "id": "docs_architecture_mecanismo_de_tipografia_com_ligaduras_de_c\u00f3digo",
-      "label": "\ud83d\udd24 Mecanismo de Tipografia com Ligaduras de C\u00f3digo",
+      "id": "docs_agent_selector_restoration_3_solu\u00e7\u00e3o_definitiva_patch_cir\u00fargico_no_electron",
+      "label": "3. Solu\u00e7\u00e3o Definitiva (Patch Cir\u00fargico no Electron)",
       "_origin": "ast",
       "community": 40,
-      "community_name": "\ud83d\udd24 Mecanismo de Tipografia com Ligaduras de C\u00f3digo",
+      "community_name": "3. Solu\u00e7\u00e3o Definitiva (Patch Cir\u00fargico no Electron)",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "\ud83d\udd24 mecanismo de tipografia com ligaduras de codigo",
-      "source_file": "docs/ARCHITECTURE.md",
-      "source_location": "L131"
+      "norm_label": "3. solucao definitiva (patch cirurgico no electron)",
+      "source_file": "docs/AGENT_SELECTOR_RESTORATION.md",
+      "source_location": "L51"
     },
     {
       "id": "docs_agent_guide_1_inicializa\u00e7\u00e3o_integrada_init",
@@ -10403,102 +10783,6 @@
       "norm_label": "\ud83c\udfaf gramatica de comandos do agente",
       "source_file": "docs/AGENT_GUIDE.md",
       "source_location": "L54"
-    },
-    {
-      "id": "readme_1_modos_de_destino_flex\u00edveis",
-      "label": "\ud83c\udfaf 1. Modos de Destino Flex\u00edveis",
-      "_origin": "ast",
-      "community": 44,
-      "community_name": "\u26a1 Agendador & Fila de Mensagens Aut\u00f4noma",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "\ud83c\udfaf 1. modos de destino flexiveis",
-      "source_file": "README.md",
-      "source_location": "L94"
-    },
-    {
-      "id": "readme_2_gatilhos_de_execu\u00e7\u00e3o_inteligentes",
-      "label": "\u23f1\ufe0f 2. Gatilhos de Execu\u00e7\u00e3o Inteligentes",
-      "_origin": "ast",
-      "community": 44,
-      "community_name": "\u26a1 Agendador & Fila de Mensagens Aut\u00f4noma",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "\u23f1\ufe0f 2. gatilhos de execucao inteligentes",
-      "source_file": "README.md",
-      "source_location": "L102"
-    },
-    {
-      "id": "readme_3_anexos_universais_de_contexto",
-      "label": "\ud83d\udcce 3. Anexos Universais de Contexto",
-      "_origin": "ast",
-      "community": 44,
-      "community_name": "\u26a1 Agendador & Fila de Mensagens Aut\u00f4noma",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "\ud83d\udcce 3. anexos universais de contexto",
-      "source_file": "README.md",
-      "source_location": "L108"
-    },
-    {
-      "id": "readme_agendador_fila_de_mensagens_aut\u00f4noma",
-      "label": "\u26a1 Agendador & Fila de Mensagens Aut\u00f4noma",
-      "_origin": "ast",
-      "community": 44,
-      "community_name": "\u26a1 Agendador & Fila de Mensagens Aut\u00f4noma",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "\u26a1 agendador & fila de mensagens autonoma",
-      "source_file": "README.md",
-      "source_location": "L90"
-    },
-    {
-      "id": "readme_1_temas_full_monocrom\u00e1ticos_6_op\u00e7\u00f5es",
-      "label": "\u26a1 1. Temas Full Monocrom\u00e1ticos (6 Op\u00e7\u00f5es)",
-      "_origin": "ast",
-      "community": 49,
-      "community_name": "\ud83c\udfa8 Cat\u00e1logo de 31 Temas de Elite",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "\u26a1 1. temas full monocromaticos (6 opcoes)",
-      "source_file": "README.md",
-      "source_location": "L168"
-    },
-    {
-      "id": "readme_2_temas_dark_velvet_tinted_11_op\u00e7\u00f5es",
-      "label": "\ud83c\udf19 2. Temas Dark Velvet Tinted (11 Op\u00e7\u00f5es)",
-      "_origin": "ast",
-      "community": 49,
-      "community_name": "\ud83c\udfa8 Cat\u00e1logo de 31 Temas de Elite",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "\ud83c\udf19 2. temas dark velvet tinted (11 opcoes)",
-      "source_file": "README.md",
-      "source_location": "L178"
-    },
-    {
-      "id": "readme_3_temas_light_luminary_14_op\u00e7\u00f5es",
-      "label": "\u2600\ufe0f 3. Temas Light Luminary (14 Op\u00e7\u00f5es)",
-      "_origin": "ast",
-      "community": 49,
-      "community_name": "\ud83c\udfa8 Cat\u00e1logo de 31 Temas de Elite",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "\u2600\ufe0f 3. temas light luminary (14 opcoes)",
-      "source_file": "README.md",
-      "source_location": "L193"
-    },
-    {
-      "id": "readme_cat\u00e1logo_de_31_temas_de_elite",
-      "label": "\ud83c\udfa8 Cat\u00e1logo de 31 Temas de Elite",
-      "_origin": "ast",
-      "community": 49,
-      "community_name": "\ud83c\udfa8 Cat\u00e1logo de 31 Temas de Elite",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "\ud83c\udfa8 catalogo de 31 temas de elite",
-      "source_file": "README.md",
-      "source_location": "L166"
     },
     {
       "id": "docs_api_reference",
@@ -10858,7 +11142,91 @@
       "node_kind": "heading",
       "norm_label": "1. inicializacao integrada em 1 clique",
       "source_file": "README.md",
-      "source_location": "L73"
+      "source_location": "L74"
+    },
+    {
+      "id": "readme_1_modos_de_destino_flex\u00edveis",
+      "label": "\ud83c\udfaf 1. Modos de Destino Flex\u00edveis",
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "\ud83c\udf4f Google Antigravity \u2014 Theme Studio & Font Center",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "\ud83c\udfaf 1. modos de destino flexiveis",
+      "source_file": "README.md",
+      "source_location": "L95"
+    },
+    {
+      "id": "readme_1_temas_full_monocrom\u00e1ticos_6_op\u00e7\u00f5es",
+      "label": "\u26a1 1. Temas Full Monocrom\u00e1ticos (6 Op\u00e7\u00f5es)",
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "\ud83c\udf4f Google Antigravity \u2014 Theme Studio & Font Center",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "\u26a1 1. temas full monocromaticos (6 opcoes)",
+      "source_file": "README.md",
+      "source_location": "L169"
+    },
+    {
+      "id": "readme_2_gatilhos_de_execu\u00e7\u00e3o_inteligentes",
+      "label": "\u23f1\ufe0f 2. Gatilhos de Execu\u00e7\u00e3o Inteligentes",
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "\ud83c\udf4f Google Antigravity \u2014 Theme Studio & Font Center",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "\u23f1\ufe0f 2. gatilhos de execucao inteligentes",
+      "source_file": "README.md",
+      "source_location": "L103"
+    },
+    {
+      "id": "readme_2_temas_dark_velvet_tinted_11_op\u00e7\u00f5es",
+      "label": "\ud83c\udf19 2. Temas Dark Velvet Tinted (11 Op\u00e7\u00f5es)",
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "\ud83c\udf4f Google Antigravity \u2014 Theme Studio & Font Center",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "\ud83c\udf19 2. temas dark velvet tinted (11 opcoes)",
+      "source_file": "README.md",
+      "source_location": "L179"
+    },
+    {
+      "id": "readme_3_anexos_universais_de_contexto",
+      "label": "\ud83d\udcce 3. Anexos Universais de Contexto",
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "\ud83c\udf4f Google Antigravity \u2014 Theme Studio & Font Center",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "\ud83d\udcce 3. anexos universais de contexto",
+      "source_file": "README.md",
+      "source_location": "L109"
+    },
+    {
+      "id": "readme_3_temas_light_luminary_14_op\u00e7\u00f5es",
+      "label": "\u2600\ufe0f 3. Temas Light Luminary (14 Op\u00e7\u00f5es)",
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "\ud83c\udf4f Google Antigravity \u2014 Theme Studio & Font Center",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "\u2600\ufe0f 3. temas light luminary (14 opcoes)",
+      "source_file": "README.md",
+      "source_location": "L194"
+    },
+    {
+      "id": "readme_agendador_fila_de_mensagens_aut\u00f4noma",
+      "label": "\u26a1 Agendador & Fila de Mensagens Aut\u00f4noma",
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "\ud83c\udf4f Google Antigravity \u2014 Theme Studio & Font Center",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "\u26a1 agendador & fila de mensagens autonoma",
+      "source_file": "README.md",
+      "source_location": "L91"
     },
     {
       "id": "readme_arquitetura_t\u00e9cnica",
@@ -10870,7 +11238,7 @@
       "node_kind": "heading",
       "norm_label": "\ud83c\udfdb\ufe0f arquitetura tecnica",
       "source_file": "README.md",
-      "source_location": "L258"
+      "source_location": "L259"
     },
     {
       "id": "readme_cat\u00e1logo_de_13_fontes_com_ligaduras",
@@ -10882,7 +11250,19 @@
       "node_kind": "heading",
       "norm_label": "\ud83d\udd24 catalogo de 13 fontes com ligaduras",
       "source_file": "README.md",
-      "source_location": "L213"
+      "source_location": "L214"
+    },
+    {
+      "id": "readme_cat\u00e1logo_de_31_temas_de_elite",
+      "label": "\ud83c\udfa8 Cat\u00e1logo de 31 Temas de Elite",
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "\ud83c\udf4f Google Antigravity \u2014 Theme Studio & Font Center",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "\ud83c\udfa8 catalogo de 31 temas de elite",
+      "source_file": "README.md",
+      "source_location": "L167"
     },
     {
       "id": "readme_central_de_documenta\u00e7\u00e3o_shell_macos_integrada",
@@ -10894,7 +11274,7 @@
       "node_kind": "heading",
       "norm_label": "\ud83d\udcbb central de documentacao shell macos integrada",
       "source_file": "README.md",
-      "source_location": "L282"
+      "source_location": "L283"
     },
     {
       "id": "readme_comandos_do_agente_theme_changer",
@@ -10906,7 +11286,7 @@
       "node_kind": "heading",
       "norm_label": "\ud83e\udd16 comandos do agente theme changer",
       "source_file": "README.md",
-      "source_location": "L129"
+      "source_location": "L130"
     },
     {
       "id": "readme_destaques_diferenciais",
@@ -10918,7 +11298,7 @@
       "node_kind": "heading",
       "norm_label": "\u2728 destaques & diferenciais",
       "source_file": "README.md",
-      "source_location": "L34"
+      "source_location": "L35"
     },
     {
       "id": "readme_engine_de_backgrounds_procedurais_webgl_ogl_js",
@@ -10930,7 +11310,7 @@
       "node_kind": "heading",
       "norm_label": "\ud83d\udc8e engine de backgrounds procedurais webgl (ogl.js)",
       "source_file": "README.md",
-      "source_location": "L120"
+      "source_location": "L121"
     },
     {
       "id": "readme_google_antigravity_theme_studio_font_center",
@@ -10966,7 +11346,7 @@
       "node_kind": "heading",
       "norm_label": "\ud83d\udce6 instalacao automatizada",
       "source_file": "README.md",
-      "source_location": "L148"
+      "source_location": "L149"
     },
     {
       "id": "readme_in\u00edcio_r\u00e1pido",
@@ -10978,7 +11358,7 @@
       "node_kind": "heading",
       "norm_label": "\ud83d\ude80 inicio rapido",
       "source_file": "README.md",
-      "source_location": "L71"
+      "source_location": "L72"
     },
     {
       "id": "readme_licen\u00e7a",
@@ -10990,7 +11370,7 @@
       "node_kind": "heading",
       "norm_label": "\ud83d\udcc4 licenca",
       "source_file": "README.md",
-      "source_location": "L304"
+      "source_location": "L305"
     },
     {
       "id": "readme_uso_via_linha_de_comando_cli",
@@ -11002,7 +11382,7 @@
       "node_kind": "heading",
       "norm_label": "\ud83d\udda5\ufe0f uso via linha de comando (cli)",
       "source_file": "README.md",
-      "source_location": "L233"
+      "source_location": "L234"
     },
     {
       "id": "scripts_theme_server",
@@ -11091,6 +11471,94 @@
       "norm_label": "executa o envio real da mensagem agendada usando o cli nativo agentapi do...",
       "source_file": "scripts/theme_server.py",
       "source_location": "L721"
+    },
+    {
+      "id": "tests_test_e2e_portability",
+      "label": "test_e2e_portability.py",
+      "_origin": "ast",
+      "community": 78,
+      "community_name": "TestE2EPortabilityAndDocs",
+      "file_type": "code",
+      "norm_label": "test_e2e_portability.py",
+      "source_file": "tests/test_e2e_portability.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "tests_test_e2e_portability_rationale_104",
+      "label": "Garante que todas as rotas documentadas em API_REFERENCE.md existem no\u2026",
+      "_origin": "ast",
+      "community": 78,
+      "community_name": "TestE2EPortabilityAndDocs",
+      "file_type": "rationale",
+      "norm_label": "garante que todas as rotas documentadas em api_reference.md existem no...",
+      "source_file": "tests/test_e2e_portability.py",
+      "source_location": "L104"
+    },
+    {
+      "id": "tests_test_e2e_portability_rationale_136",
+      "label": "Garante que todos os 31 temas e 13 fontes est\u00e3o listados no README.md e na\u2026",
+      "_origin": "ast",
+      "community": 78,
+      "community_name": "TestE2EPortabilityAndDocs",
+      "file_type": "rationale",
+      "norm_label": "garante que todos os 31 temas e 13 fontes estao listados no readme.md e na...",
+      "source_file": "tests/test_e2e_portability.py",
+      "source_location": "L136"
+    },
+    {
+      "id": "tests_test_e2e_portability_rationale_149",
+      "label": "Teste E2E real: inicia o servidor em porta ef\u00eamera e executa ciclo completo de\u2026",
+      "_origin": "ast",
+      "community": 78,
+      "community_name": "TestE2EPortabilityAndDocs",
+      "file_type": "rationale",
+      "norm_label": "teste e2e real: inicia o servidor em porta efemera e executa ciclo completo de...",
+      "source_file": "tests/test_e2e_portability.py",
+      "source_location": "L149"
+    },
+    {
+      "id": "tests_test_e2e_portability_rationale_2",
+      "label": "tests/test_e2e_portability.py Su\u00edte de Testes Ponta a Ponta (E2E) para M\u00e1xima\u2026",
+      "_origin": "ast",
+      "community": 78,
+      "community_name": "TestE2EPortabilityAndDocs",
+      "file_type": "rationale",
+      "norm_label": "tests/test_e2e_portability.py suite de testes ponta a ponta (e2e) para maxima...",
+      "source_file": "tests/test_e2e_portability.py",
+      "source_location": "L2"
+    },
+    {
+      "id": "tests_test_e2e_portability_rationale_34",
+      "label": "Garante que nenhum script do projeto exige pacotes pip de terceiros.",
+      "_origin": "ast",
+      "community": 78,
+      "community_name": "TestE2EPortabilityAndDocs",
+      "file_type": "rationale",
+      "norm_label": "garante que nenhum script do projeto exige pacotes pip de terceiros.",
+      "source_file": "tests/test_e2e_portability.py",
+      "source_location": "L34"
+    },
+    {
+      "id": "tests_test_e2e_portability_rationale_63",
+      "label": "Garante que o script install.sh tem sintaxe bash v\u00e1lida e permiss\u00f5es corretas.",
+      "_origin": "ast",
+      "community": 78,
+      "community_name": "TestE2EPortabilityAndDocs",
+      "file_type": "rationale",
+      "norm_label": "garante que o script install.sh tem sintaxe bash valida e permissoes corretas.",
+      "source_file": "tests/test_e2e_portability.py",
+      "source_location": "L63"
+    },
+    {
+      "id": "tests_test_e2e_portability_rationale_83",
+      "label": "Valida que todos os manuais t\u00e9cnicos citados no README.md existem fisicamente.",
+      "_origin": "ast",
+      "community": 78,
+      "community_name": "TestE2EPortabilityAndDocs",
+      "file_type": "rationale",
+      "norm_label": "valida que todos os manuais tecnicos citados no readme.md existem fisicamente.",
+      "source_file": "tests/test_e2e_portability.py",
+      "source_location": "L83"
     },
     {
       "id": "theme_server",
@@ -16212,6 +16680,90 @@
       "weight": 1.0
     },
     {
+      "source": "scripts_apply_font_main",
+      "target": "scripts_cdp_helper_discoverdevtoolspages",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "scripts/apply_font.js",
+      "source_location": "L146",
+      "weight": 1.0
+    },
+    {
+      "source": "scripts_apply_font_main",
+      "target": "scripts_cdp_helper_selectpagetargets",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "scripts/apply_font.js",
+      "source_location": "L153",
+      "weight": 1.0
+    },
+    {
+      "source": "scripts_apply_font_main",
+      "target": "scripts_cdp_helper_injectintotargets",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "scripts/apply_font.js",
+      "source_location": "L259",
+      "weight": 1.0
+    },
+    {
+      "source": "scripts_apply_live_theme_main",
+      "target": "scripts_cdp_helper_discoverdevtoolspages",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "scripts/apply_live_theme.js",
+      "source_location": "L522",
+      "weight": 1.0
+    },
+    {
+      "source": "scripts_apply_live_theme_main",
+      "target": "scripts_cdp_helper_selectpagetargets",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "scripts/apply_live_theme.js",
+      "source_location": "L528",
+      "weight": 1.0
+    },
+    {
+      "source": "scripts_apply_live_theme_main",
+      "target": "scripts_cdp_helper_injectintotargets",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "scripts/apply_live_theme.js",
+      "source_location": "L684",
+      "weight": 1.0
+    },
+    {
+      "source": "scripts_cdp_helper_injectintotargets",
+      "target": "scripts_cdp_helper_injectintopage",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "scripts/cdp_helper.js",
+      "source_location": "L115",
+      "weight": 1.0
+    },
+    {
       "source": "scripts_theme_changer_apply_font_live",
       "target": "scripts_theme_changer_get_script_path",
       "relation": "calls",
@@ -16244,7 +16796,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "scripts/theme_changer.py",
-      "source_location": "L761",
+      "source_location": "L763",
       "weight": 1.0
     },
     {
@@ -16256,7 +16808,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "scripts/theme_changer.py",
-      "source_location": "L783",
+      "source_location": "L785",
       "weight": 1.0
     },
     {
@@ -16268,7 +16820,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "scripts/theme_changer.py",
-      "source_location": "L896",
+      "source_location": "L898",
       "weight": 1.0
     },
     {
@@ -16280,7 +16832,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "scripts/theme_changer.py",
-      "source_location": "L950",
+      "source_location": "L952",
       "weight": 1.0
     },
     {
@@ -16292,7 +16844,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "scripts/theme_changer.py",
-      "source_location": "L960",
+      "source_location": "L962",
       "weight": 1.0
     },
     {
@@ -16304,7 +16856,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "scripts/theme_changer.py",
-      "source_location": "L829",
+      "source_location": "L831",
       "weight": 1.0
     },
     {
@@ -16316,7 +16868,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "scripts/theme_changer.py",
-      "source_location": "L1001",
+      "source_location": "L1003",
       "weight": 1.0
     },
     {
@@ -16328,7 +16880,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "scripts/theme_changer.py",
-      "source_location": "L1012",
+      "source_location": "L1014",
       "weight": 1.0
     },
     {
@@ -16340,7 +16892,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "scripts/theme_changer.py",
-      "source_location": "L1029",
+      "source_location": "L1031",
       "weight": 1.0
     },
     {
@@ -16352,7 +16904,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "scripts/theme_changer.py",
-      "source_location": "L1030",
+      "source_location": "L1032",
       "weight": 1.0
     },
     {
@@ -16364,7 +16916,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "scripts/theme_changer.py",
-      "source_location": "L1031",
+      "source_location": "L1033",
       "weight": 1.0
     },
     {
@@ -16376,7 +16928,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "scripts/theme_changer.py",
-      "source_location": "L971",
+      "source_location": "L973",
       "weight": 1.0
     },
     {
@@ -16388,7 +16940,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "scripts/theme_changer.py",
-      "source_location": "L976",
+      "source_location": "L978",
       "weight": 1.0
     },
     {
@@ -16400,7 +16952,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "scripts/theme_changer.py",
-      "source_location": "L981",
+      "source_location": "L983",
       "weight": 1.0
     },
     {
@@ -16412,7 +16964,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "scripts/theme_changer.py",
-      "source_location": "L986",
+      "source_location": "L988",
       "weight": 1.0
     },
     {
@@ -16424,7 +16976,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "scripts/theme_changer.py",
-      "source_location": "L993",
+      "source_location": "L995",
       "weight": 1.0
     },
     {
@@ -16496,7 +17048,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "scripts/theme_server.py",
-      "source_location": "L1817",
+      "source_location": "L1834",
       "weight": 1.0
     },
     {
@@ -16508,7 +17060,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "scripts/theme_server.py",
-      "source_location": "L1818",
+      "source_location": "L1835",
       "weight": 1.0
     },
     {
@@ -16544,7 +17096,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "scripts/theme_server.py",
-      "source_location": "L1330",
+      "source_location": "L1347",
       "weight": 1.0
     },
     {
@@ -16556,7 +17108,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "scripts/theme_server.py",
-      "source_location": "L1331",
+      "source_location": "L1348",
       "weight": 1.0
     },
     {
@@ -16568,7 +17120,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "scripts/theme_server.py",
-      "source_location": "L1342",
+      "source_location": "L1359",
       "weight": 1.0
     },
     {
@@ -16580,7 +17132,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "scripts/theme_server.py",
-      "source_location": "L1354",
+      "source_location": "L1371",
       "weight": 1.0
     },
     {
@@ -16592,7 +17144,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "scripts/theme_server.py",
-      "source_location": "L1362",
+      "source_location": "L1379",
       "weight": 1.0
     },
     {
@@ -16604,7 +17156,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "scripts/theme_server.py",
-      "source_location": "L1393",
+      "source_location": "L1410",
       "weight": 1.0
     },
     {
@@ -16616,7 +17168,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "scripts/theme_server.py",
-      "source_location": "L1427",
+      "source_location": "L1444",
       "weight": 1.0
     },
     {
@@ -16652,7 +17204,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "scripts/theme_server.py",
-      "source_location": "L1459",
+      "source_location": "L1476",
       "weight": 1.0
     },
     {
@@ -16664,7 +17216,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "scripts/theme_server.py",
-      "source_location": "L1472",
+      "source_location": "L1489",
       "weight": 1.0
     },
     {
@@ -16676,7 +17228,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "scripts/theme_server.py",
-      "source_location": "L1480",
+      "source_location": "L1497",
       "weight": 1.0
     },
     {
@@ -16688,7 +17240,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "scripts/theme_server.py",
-      "source_location": "L1506",
+      "source_location": "L1523",
       "weight": 1.0
     },
     {
@@ -16700,7 +17252,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "scripts/theme_server.py",
-      "source_location": "L1521",
+      "source_location": "L1538",
       "weight": 1.0
     },
     {
@@ -16712,7 +17264,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "scripts/theme_server.py",
-      "source_location": "L1535",
+      "source_location": "L1552",
       "weight": 1.0
     },
     {
@@ -16724,7 +17276,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "scripts/theme_server.py",
-      "source_location": "L1550",
+      "source_location": "L1567",
       "weight": 1.0
     },
     {
@@ -16736,7 +17288,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "scripts/theme_server.py",
-      "source_location": "L1567",
+      "source_location": "L1584",
       "weight": 1.0
     },
     {
@@ -16748,7 +17300,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "scripts/theme_server.py",
-      "source_location": "L1579",
+      "source_location": "L1596",
       "weight": 1.0
     },
     {
@@ -16760,7 +17312,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "scripts/theme_server.py",
-      "source_location": "L1628",
+      "source_location": "L1645",
       "weight": 1.0
     },
     {
@@ -16772,7 +17324,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "scripts/theme_server.py",
-      "source_location": "L1658",
+      "source_location": "L1675",
       "weight": 1.0
     },
     {
@@ -16784,7 +17336,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "scripts/theme_server.py",
-      "source_location": "L1660",
+      "source_location": "L1677",
       "weight": 1.0
     },
     {
@@ -16796,7 +17348,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "scripts/theme_server.py",
-      "source_location": "L1712",
+      "source_location": "L1729",
       "weight": 1.0
     },
     {
@@ -16880,7 +17432,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "theme_server.py",
-      "source_location": "L1817",
+      "source_location": "L1834",
       "weight": 1.0
     },
     {
@@ -16892,7 +17444,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "theme_server.py",
-      "source_location": "L1818",
+      "source_location": "L1835",
       "weight": 1.0
     },
     {
@@ -16928,7 +17480,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "theme_server.py",
-      "source_location": "L1330",
+      "source_location": "L1347",
       "weight": 1.0
     },
     {
@@ -16940,7 +17492,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "theme_server.py",
-      "source_location": "L1331",
+      "source_location": "L1348",
       "weight": 1.0
     },
     {
@@ -16952,7 +17504,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "theme_server.py",
-      "source_location": "L1342",
+      "source_location": "L1359",
       "weight": 1.0
     },
     {
@@ -16964,7 +17516,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "theme_server.py",
-      "source_location": "L1354",
+      "source_location": "L1371",
       "weight": 1.0
     },
     {
@@ -16976,7 +17528,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "theme_server.py",
-      "source_location": "L1362",
+      "source_location": "L1379",
       "weight": 1.0
     },
     {
@@ -16988,7 +17540,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "theme_server.py",
-      "source_location": "L1393",
+      "source_location": "L1410",
       "weight": 1.0
     },
     {
@@ -17000,7 +17552,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "theme_server.py",
-      "source_location": "L1427",
+      "source_location": "L1444",
       "weight": 1.0
     },
     {
@@ -17036,7 +17588,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "theme_server.py",
-      "source_location": "L1459",
+      "source_location": "L1476",
       "weight": 1.0
     },
     {
@@ -17048,7 +17600,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "theme_server.py",
-      "source_location": "L1472",
+      "source_location": "L1489",
       "weight": 1.0
     },
     {
@@ -17060,7 +17612,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "theme_server.py",
-      "source_location": "L1480",
+      "source_location": "L1497",
       "weight": 1.0
     },
     {
@@ -17072,7 +17624,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "theme_server.py",
-      "source_location": "L1506",
+      "source_location": "L1523",
       "weight": 1.0
     },
     {
@@ -17084,7 +17636,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "theme_server.py",
-      "source_location": "L1521",
+      "source_location": "L1538",
       "weight": 1.0
     },
     {
@@ -17096,7 +17648,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "theme_server.py",
-      "source_location": "L1535",
+      "source_location": "L1552",
       "weight": 1.0
     },
     {
@@ -17108,7 +17660,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "theme_server.py",
-      "source_location": "L1550",
+      "source_location": "L1567",
       "weight": 1.0
     },
     {
@@ -17120,7 +17672,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "theme_server.py",
-      "source_location": "L1567",
+      "source_location": "L1584",
       "weight": 1.0
     },
     {
@@ -17132,7 +17684,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "theme_server.py",
-      "source_location": "L1579",
+      "source_location": "L1596",
       "weight": 1.0
     },
     {
@@ -17144,7 +17696,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "theme_server.py",
-      "source_location": "L1628",
+      "source_location": "L1645",
       "weight": 1.0
     },
     {
@@ -17156,7 +17708,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "theme_server.py",
-      "source_location": "L1658",
+      "source_location": "L1675",
       "weight": 1.0
     },
     {
@@ -17168,7 +17720,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "theme_server.py",
-      "source_location": "L1660",
+      "source_location": "L1677",
       "weight": 1.0
     },
     {
@@ -17180,7 +17732,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "theme_server.py",
-      "source_location": "L1712",
+      "source_location": "L1729",
       "weight": 1.0
     },
     {
@@ -22476,6 +23028,90 @@
       "weight": 1.0
     },
     {
+      "source": "scripts_apply_font",
+      "target": "scripts_cdp_helper_discoverdevtoolspages",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "scripts/apply_font.js",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "scripts_apply_font",
+      "target": "scripts_cdp_helper_injectintotargets",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "scripts/apply_font.js",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "scripts_apply_font",
+      "target": "scripts_cdp_helper_selectpagetargets",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "scripts/apply_font.js",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "scripts_apply_live_theme",
+      "target": "scripts_cdp_helper_discoverdevtoolspages",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "scripts/apply_live_theme.js",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "scripts_apply_live_theme",
+      "target": "scripts_cdp_helper_injectintotargets",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "scripts/apply_live_theme.js",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "scripts_apply_live_theme",
+      "target": "scripts_cdp_helper_selectpagetargets",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "scripts/apply_live_theme.js",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "tests_test_e2e_portability",
+      "target": "theme_server",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "tests/test_e2e_portability.py",
+      "source_location": "L28",
+      "weight": 1.0
+    },
+    {
       "source": "js_webgl_backgrounds",
       "target": "js_ogl",
       "relation": "imports_from",
@@ -22485,6 +23121,30 @@
       "context": "import",
       "source_file": "js/webgl-backgrounds.js",
       "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "scripts_apply_font",
+      "target": "scripts_cdp_helper",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "scripts/apply_font.js",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "scripts_apply_live_theme",
+      "target": "scripts_cdp_helper",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "scripts/apply_live_theme.js",
+      "source_location": "L3",
       "weight": 1.0
     },
     {
@@ -22761,6 +23421,160 @@
       "confidence_score": 1.0,
       "source_file": "docs/AGENT_GUIDE.md",
       "source_location": "L46",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_agent_selector_restoration",
+      "target": "docs_agent_selector_restoration_restaura\u00e7\u00e3o_e_posicionamento_do_seletor_de_agentes_no_google_antigravity",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/AGENT_SELECTOR_RESTORATION.md",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_agent_selector_restoration_2_diagn\u00f3stico_t\u00e9cnico_engenharia_reversa",
+      "target": "docs_agent_selector_restoration_2_1_estrutura_do_frontend",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/AGENT_SELECTOR_RESTORATION.md",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_agent_selector_restoration_2_diagn\u00f3stico_t\u00e9cnico_engenharia_reversa",
+      "target": "docs_agent_selector_restoration_2_2_an\u00e1lise_do_react_fiber_e_\u00e1rvore_de_componentes",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/AGENT_SELECTOR_RESTORATION.md",
+      "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_agent_selector_restoration_3_solu\u00e7\u00e3o_definitiva_patch_cir\u00fargico_no_electron",
+      "target": "docs_agent_selector_restoration_3_1_elimina\u00e7\u00e3o_do_seletor_turbo",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/AGENT_SELECTOR_RESTORATION.md",
+      "source_location": "L55",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_agent_selector_restoration_3_solu\u00e7\u00e3o_definitiva_patch_cir\u00fargico_no_electron",
+      "target": "docs_agent_selector_restoration_3_2_realoca\u00e7\u00e3o_do_seletor_de_agentes_para_a_barra_geral_de_chat",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/AGENT_SELECTOR_RESTORATION.md",
+      "source_location": "L67",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_agent_selector_restoration_3_solu\u00e7\u00e3o_definitiva_patch_cir\u00fargico_no_electron",
+      "target": "docs_agent_selector_restoration_3_3_habilita\u00e7\u00e3o_permanente_do_devtools",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/AGENT_SELECTOR_RESTORATION.md",
+      "source_location": "L76",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_agent_selector_restoration_4_procedimento_de_empacotamento_e_manuten\u00e7\u00e3o",
+      "target": "docs_agent_selector_restoration_extra\u00e7\u00e3o",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/AGENT_SELECTOR_RESTORATION.md",
+      "source_location": "L87",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_agent_selector_restoration_4_procedimento_de_empacotamento_e_manuten\u00e7\u00e3o",
+      "target": "docs_agent_selector_restoration_empacotamento_com_preserva\u00e7\u00e3o_de_bin\u00e1rios_unpacked",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/AGENT_SELECTOR_RESTORATION.md",
+      "source_location": "L92",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_agent_selector_restoration_4_procedimento_de_empacotamento_e_manuten\u00e7\u00e3o",
+      "target": "docs_agent_selector_restoration_re_assinatura_de_c\u00f3digo_macos",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/AGENT_SELECTOR_RESTORATION.md",
+      "source_location": "L97",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_agent_selector_restoration_restaura\u00e7\u00e3o_e_posicionamento_do_seletor_de_agentes_no_google_antigravity",
+      "target": "docs_agent_selector_restoration_5_verifica\u00e7\u00e3o_visual",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/AGENT_SELECTOR_RESTORATION.md",
+      "source_location": "L104",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_agent_selector_restoration_restaura\u00e7\u00e3o_e_posicionamento_do_seletor_de_agentes_no_google_antigravity",
+      "target": "docs_agent_selector_restoration_2_diagn\u00f3stico_t\u00e9cnico_engenharia_reversa",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/AGENT_SELECTOR_RESTORATION.md",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_agent_selector_restoration_restaura\u00e7\u00e3o_e_posicionamento_do_seletor_de_agentes_no_google_antigravity",
+      "target": "docs_agent_selector_restoration_3_solu\u00e7\u00e3o_definitiva_patch_cir\u00fargico_no_electron",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/AGENT_SELECTOR_RESTORATION.md",
+      "source_location": "L51",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_agent_selector_restoration_restaura\u00e7\u00e3o_e_posicionamento_do_seletor_de_agentes_no_google_antigravity",
+      "target": "docs_agent_selector_restoration_1_contexto_do_problema",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/AGENT_SELECTOR_RESTORATION.md",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_agent_selector_restoration_restaura\u00e7\u00e3o_e_posicionamento_do_seletor_de_agentes_no_google_antigravity",
+      "target": "docs_agent_selector_restoration_4_procedimento_de_empacotamento_e_manuten\u00e7\u00e3o",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/AGENT_SELECTOR_RESTORATION.md",
+      "source_location": "L83",
       "weight": 1.0
     },
     {
@@ -27149,7 +27963,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "README.md",
-      "source_location": "L102",
+      "source_location": "L103",
       "weight": 1.0
     },
     {
@@ -27160,7 +27974,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "README.md",
-      "source_location": "L108",
+      "source_location": "L109",
       "weight": 1.0
     },
     {
@@ -27171,7 +27985,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "README.md",
-      "source_location": "L94",
+      "source_location": "L95",
       "weight": 1.0
     },
     {
@@ -27182,7 +27996,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "README.md",
-      "source_location": "L168",
+      "source_location": "L169",
       "weight": 1.0
     },
     {
@@ -27193,7 +28007,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "README.md",
-      "source_location": "L178",
+      "source_location": "L179",
       "weight": 1.0
     },
     {
@@ -27204,7 +28018,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "README.md",
-      "source_location": "L193",
+      "source_location": "L194",
       "weight": 1.0
     },
     {
@@ -27215,7 +28029,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "README.md",
-      "source_location": "L120",
+      "source_location": "L121",
       "weight": 1.0
     },
     {
@@ -27226,7 +28040,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "README.md",
-      "source_location": "L129",
+      "source_location": "L130",
       "weight": 1.0
     },
     {
@@ -27237,7 +28051,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "README.md",
-      "source_location": "L148",
+      "source_location": "L149",
       "weight": 1.0
     },
     {
@@ -27248,7 +28062,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "README.md",
-      "source_location": "L166",
+      "source_location": "L167",
       "weight": 1.0
     },
     {
@@ -27259,7 +28073,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "README.md",
-      "source_location": "L213",
+      "source_location": "L214",
       "weight": 1.0
     },
     {
@@ -27281,7 +28095,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "README.md",
-      "source_location": "L233",
+      "source_location": "L234",
       "weight": 1.0
     },
     {
@@ -27292,7 +28106,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "README.md",
-      "source_location": "L258",
+      "source_location": "L259",
       "weight": 1.0
     },
     {
@@ -27303,7 +28117,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "README.md",
-      "source_location": "L282",
+      "source_location": "L283",
       "weight": 1.0
     },
     {
@@ -27314,7 +28128,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "README.md",
-      "source_location": "L304",
+      "source_location": "L305",
       "weight": 1.0
     },
     {
@@ -27325,7 +28139,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "README.md",
-      "source_location": "L34",
+      "source_location": "L35",
       "weight": 1.0
     },
     {
@@ -27336,7 +28150,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "README.md",
-      "source_location": "L71",
+      "source_location": "L72",
       "weight": 1.0
     },
     {
@@ -27347,7 +28161,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "README.md",
-      "source_location": "L90",
+      "source_location": "L91",
       "weight": 1.0
     },
     {
@@ -27358,7 +28172,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "README.md",
-      "source_location": "L73",
+      "source_location": "L74",
       "weight": 1.0
     },
     {
@@ -27380,7 +28194,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "scripts/apply_font.js",
-      "source_location": "L140",
+      "source_location": "L141",
       "weight": 1.0
     },
     {
@@ -27396,13 +28210,24 @@
     },
     {
       "source": "scripts_apply_font",
+      "target": "scripts_apply_font_discoverdevtoolspages_selectpagetargets_injectintotargets",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "scripts/apply_font.js",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "scripts_apply_font",
       "target": "scripts_apply_font_fonts",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "scripts/apply_font.js",
-      "source_location": "L4",
+      "source_location": "L5",
       "weight": 1.0
     },
     {
@@ -27424,7 +28249,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "scripts/apply_live_theme.js",
-      "source_location": "L137",
+      "source_location": "L138",
       "weight": 1.0
     },
     {
@@ -27440,13 +28265,24 @@
     },
     {
       "source": "scripts_apply_live_theme",
+      "target": "scripts_apply_live_theme_discoverdevtoolspages_selectpagetargets_injectintotargets",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "scripts/apply_live_theme.js",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "scripts_apply_live_theme",
       "target": "scripts_apply_live_theme_fonts",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "scripts/apply_live_theme.js",
-      "source_location": "L4",
+      "source_location": "L5",
       "weight": 1.0
     },
     {
@@ -27457,7 +28293,40 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "scripts/apply_live_theme.js",
-      "source_location": "L517",
+      "source_location": "L518",
+      "weight": 1.0
+    },
+    {
+      "source": "scripts_cdp_helper",
+      "target": "scripts_cdp_helper_fs",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "scripts/cdp_helper.js",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "scripts_cdp_helper",
+      "target": "scripts_cdp_helper_path",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "scripts/cdp_helper.js",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "scripts_cdp_helper",
+      "target": "scripts_cdp_helper_injectintopage",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "scripts/cdp_helper.js",
+      "source_location": "L69",
       "weight": 1.0
     },
     {
@@ -27556,7 +28425,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "scripts/theme_changer.py",
-      "source_location": "L719",
+      "source_location": "L721",
       "weight": 1.0
     },
     {
@@ -27567,7 +28436,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "scripts/theme_changer.py",
-      "source_location": "L755",
+      "source_location": "L757",
       "weight": 1.0
     },
     {
@@ -27578,7 +28447,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "scripts/theme_changer.py",
-      "source_location": "L824",
+      "source_location": "L826",
       "weight": 1.0
     },
     {
@@ -27589,7 +28458,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "scripts/theme_changer.py",
-      "source_location": "L874",
+      "source_location": "L876",
       "weight": 1.0
     },
     {
@@ -27600,7 +28469,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "scripts/theme_changer.py",
-      "source_location": "L891",
+      "source_location": "L893",
       "weight": 1.0
     },
     {
@@ -27611,7 +28480,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "scripts/theme_changer.py",
-      "source_location": "L964",
+      "source_location": "L966",
       "weight": 1.0
     },
     {
@@ -27655,7 +28524,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "scripts/theme_server.py",
-      "source_location": "L1790",
+      "source_location": "L1807",
       "weight": 1.0
     },
     {
@@ -27666,7 +28535,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "scripts/theme_server.py",
-      "source_location": "L1816",
+      "source_location": "L1833",
       "weight": 1.0
     },
     {
@@ -28011,6 +28880,17 @@
       "weight": 1.0
     },
     {
+      "source": "tests_test_e2e_portability",
+      "target": "tests_test_e2e_portability_teste2eportabilityanddocs",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "tests/test_e2e_portability.py",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
       "source": "tests_test_theme_changer",
       "target": "tests_test_theme_changer_testantigravitythemechanger",
       "relation": "contains",
@@ -28062,7 +28942,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "theme_server.py",
-      "source_location": "L1790",
+      "source_location": "L1807",
       "weight": 1.0
     },
     {
@@ -28073,7 +28953,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "theme_server.py",
-      "source_location": "L1816",
+      "source_location": "L1833",
       "weight": 1.0
     },
     {
@@ -31736,7 +32616,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "scripts/theme_server.py",
-      "source_location": "L1440",
+      "source_location": "L1457",
       "weight": 1.0
     },
     {
@@ -31792,6 +32672,72 @@
       "confidence_score": 1.0,
       "source_file": "scripts/theme_server.py",
       "source_location": "L970",
+      "weight": 1.0
+    },
+    {
+      "source": "tests_test_e2e_portability_teste2eportabilityanddocs",
+      "target": "tests_test_e2e_portability_teste2eportabilityanddocs_test_04_documentation_api_routes_coverage",
+      "relation": "method",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "tests/test_e2e_portability.py",
+      "source_location": "L103",
+      "weight": 1.0
+    },
+    {
+      "source": "tests_test_e2e_portability_teste2eportabilityanddocs",
+      "target": "tests_test_e2e_portability_teste2eportabilityanddocs_test_05_documentation_themes_and_fonts_consistency",
+      "relation": "method",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "tests/test_e2e_portability.py",
+      "source_location": "L135",
+      "weight": 1.0
+    },
+    {
+      "source": "tests_test_e2e_portability_teste2eportabilityanddocs",
+      "target": "tests_test_e2e_portability_teste2eportabilityanddocs_test_06_e2e_http_server_and_scheduler_lifecycle",
+      "relation": "method",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "tests/test_e2e_portability.py",
+      "source_location": "L148",
+      "weight": 1.0
+    },
+    {
+      "source": "tests_test_e2e_portability_teste2eportabilityanddocs",
+      "target": "tests_test_e2e_portability_teste2eportabilityanddocs_test_01_pure_standard_library_portability",
+      "relation": "method",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "tests/test_e2e_portability.py",
+      "source_location": "L33",
+      "weight": 1.0
+    },
+    {
+      "source": "tests_test_e2e_portability_teste2eportabilityanddocs",
+      "target": "tests_test_e2e_portability_teste2eportabilityanddocs_test_02_installer_syntax_and_executables",
+      "relation": "method",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "tests/test_e2e_portability.py",
+      "source_location": "L62",
+      "weight": 1.0
+    },
+    {
+      "source": "tests_test_e2e_portability_teste2eportabilityanddocs",
+      "target": "tests_test_e2e_portability_teste2eportabilityanddocs_test_03_documentation_links_and_files_integrity",
+      "relation": "method",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "tests/test_e2e_portability.py",
+      "source_location": "L82",
       "weight": 1.0
     },
     {
@@ -31912,7 +32858,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "theme_server.py",
-      "source_location": "L1440",
+      "source_location": "L1457",
       "weight": 1.0
     },
     {
@@ -31982,14 +32928,14 @@
       "weight": 1.0
     },
     {
-      "source": "scripts_theme_changer_rationale_892",
+      "source": "scripts_theme_changer_rationale_894",
       "target": "scripts_theme_changer_handle_service",
       "relation": "rationale_for",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "scripts/theme_changer.py",
-      "source_location": "L892",
+      "source_location": "L894",
       "weight": 1.0
     },
     {
@@ -32067,6 +33013,83 @@
       "confidence_score": 1.0,
       "source_file": "scripts/theme_server.py",
       "source_location": "L721",
+      "weight": 1.0
+    },
+    {
+      "source": "tests_test_e2e_portability_rationale_104",
+      "target": "tests_test_e2e_portability_teste2eportabilityanddocs_test_04_documentation_api_routes_coverage",
+      "relation": "rationale_for",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "tests/test_e2e_portability.py",
+      "source_location": "L104",
+      "weight": 1.0
+    },
+    {
+      "source": "tests_test_e2e_portability_rationale_136",
+      "target": "tests_test_e2e_portability_teste2eportabilityanddocs_test_05_documentation_themes_and_fonts_consistency",
+      "relation": "rationale_for",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "tests/test_e2e_portability.py",
+      "source_location": "L136",
+      "weight": 1.0
+    },
+    {
+      "source": "tests_test_e2e_portability_rationale_149",
+      "target": "tests_test_e2e_portability_teste2eportabilityanddocs_test_06_e2e_http_server_and_scheduler_lifecycle",
+      "relation": "rationale_for",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "tests/test_e2e_portability.py",
+      "source_location": "L149",
+      "weight": 1.0
+    },
+    {
+      "source": "tests_test_e2e_portability_rationale_2",
+      "target": "tests_test_e2e_portability",
+      "relation": "rationale_for",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "tests/test_e2e_portability.py",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "tests_test_e2e_portability_rationale_34",
+      "target": "tests_test_e2e_portability_teste2eportabilityanddocs_test_01_pure_standard_library_portability",
+      "relation": "rationale_for",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "tests/test_e2e_portability.py",
+      "source_location": "L34",
+      "weight": 1.0
+    },
+    {
+      "source": "tests_test_e2e_portability_rationale_63",
+      "target": "tests_test_e2e_portability_teste2eportabilityanddocs_test_02_installer_syntax_and_executables",
+      "relation": "rationale_for",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "tests/test_e2e_portability.py",
+      "source_location": "L63",
+      "weight": 1.0
+    },
+    {
+      "source": "tests_test_e2e_portability_rationale_83",
+      "target": "tests_test_e2e_portability_teste2eportabilityanddocs_test_03_documentation_links_and_files_integrity",
+      "relation": "rationale_for",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "tests/test_e2e_portability.py",
+      "source_location": "L83",
       "weight": 1.0
     },
     {
@@ -32280,7 +33303,7 @@
     },
     {
       "source": "readme",
-      "target": "docs_architecture",
+      "target": "docs_agent_selector_restoration",
       "relation": "references",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -32291,7 +33314,7 @@
     },
     {
       "source": "readme",
-      "target": "docs_api_reference",
+      "target": "docs_architecture",
       "relation": "references",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -32302,13 +33325,24 @@
     },
     {
       "source": "readme",
-      "target": "docs_shell_utilities",
+      "target": "docs_api_reference",
       "relation": "references",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "README.md",
       "source_location": "L30",
+      "weight": 1.0
+    },
+    {
+      "source": "readme",
+      "target": "docs_shell_utilities",
+      "relation": "references",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md",
+      "source_location": "L31",
       "weight": 1.0
     },
     {
@@ -32780,6 +33814,54 @@
       "weight": 1.0
     },
     {
+      "source": "scripts_cdp_helper",
+      "target": "scripts_cdp_helper_getcandidateportfiles",
+      "relation": "indirect_call",
+      "_origin": "ast",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "context": "collection",
+      "source_file": "scripts/cdp_helper.js",
+      "source_location": "L119",
+      "weight": 1.0
+    },
+    {
+      "source": "scripts_cdp_helper",
+      "target": "scripts_cdp_helper_discoverdevtoolspages",
+      "relation": "indirect_call",
+      "_origin": "ast",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "context": "collection",
+      "source_file": "scripts/cdp_helper.js",
+      "source_location": "L120",
+      "weight": 1.0
+    },
+    {
+      "source": "scripts_cdp_helper",
+      "target": "scripts_cdp_helper_selectpagetargets",
+      "relation": "indirect_call",
+      "_origin": "ast",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "context": "collection",
+      "source_file": "scripts/cdp_helper.js",
+      "source_location": "L121",
+      "weight": 1.0
+    },
+    {
+      "source": "scripts_cdp_helper",
+      "target": "scripts_cdp_helper_injectintotargets",
+      "relation": "indirect_call",
+      "_origin": "ast",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "context": "collection",
+      "source_file": "scripts/cdp_helper.js",
+      "source_location": "L122",
+      "weight": 1.0
+    },
+    {
       "source": "web_js_ogl_constructor",
       "target": "web_js_ogl_b",
       "relation": "indirect_call",
@@ -32888,5 +33970,6 @@
       "weight": 1.0
     }
   ],
-  "hyperedges": []
+  "hyperedges": [],
+  "built_at_commit": "76ef51f00e78fa7ef6a0c77a8b823b2dffc77c28"
 }

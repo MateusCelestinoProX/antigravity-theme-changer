@@ -3,7 +3,7 @@
 <div align="center">
 
 ![Antigravity Theme Studio](https://img.shields.io/badge/Google-Antigravity_2.0-4285F4?style=for-the-badge&logo=google&logoColor=white)
-![Themes](https://img.shields.io/badge/31-Elite_Themes-10B981?style=for-the-badge)
+![Themes](https://img.shields.io/badge/45-Elite_Themes-10B981?style=for-the-badge)
 ![Fonts](https://img.shields.io/badge/13-Dev_Fonts_w%2F_Ligatures-8B5CF6?style=for-the-badge)
 ![Scheduler](https://img.shields.io/badge/Agent_Scheduler-agentapi_Native-blueviolet?style=for-the-badge)
 ![WebGL](https://img.shields.io/badge/WebGL_Engine-OGL.js_Shaders-00F0FF?style=for-the-badge)
@@ -12,9 +12,9 @@
 ![API](https://img.shields.io/badge/REST_API-Port_48123-F59E0B?style=for-the-badge)
 
 **A central definitiva de customização visual, orquestração de agentes e fila de tarefas para o Google Antigravity.**  
-Alterne instantaneamente entre **31 temas de elite** e **13 fontes de código com ligaduras nativas**, desfrute de **Backgrounds WebGL de alta fidelidade**, e gerencie uma **Fila de Mensagens & Agendador Autônomo com `agentapi` nativo**, anexos universais de contexto (`@file`, `@folder`, `@skill`, `@graphify`), projetos e servidores MCP.
+Alterne instantaneamente entre **45 temas de elite** e **13 fontes de código com ligaduras nativas**, desfrute de **Backgrounds WebGL de alta fidelidade**, e gerencie uma **Fila de Mensagens & Agendador Autônomo com `agentapi` nativo**, anexos universais de contexto (`@file`, `@folder`, `@skill`, `@graphify`), projetos e servidores MCP.
 
-[🚀 Início Rápido](#-início-rápido) • [⚡ Agendador & Fila](#-agendador--fila-de-mensagens-autônoma) • [🤖 Comandos do Agente](#-comandos-do-agente-theme-changer) • [🎨 Catálogo de Temas](#-catálogo-de-31-temas-de-elite) • [🔤 Catálogo de Fontes](#-catálogo-de-13-fontes-com-ligaduras) • [🏛️ Arquitetura](#️-arquitetura-técnica) • [📚 Guias & Documentação](#-guias--documentação-técnica) • [📦 Instalação](#-instalação-automatizada)
+[🚀 Início Rápido](#-início-rápido) • [⚡ Agendador & Fila](#-agendador--fila-de-mensagens-autônoma) • [🤖 Comandos do Agente](#-comandos-do-agente-theme-changer) • [🎨 Catálogo de Temas](#-catálogo-de-45-temas-de-elite) • [🔤 Catálogo de Fontes](#-catálogo-de-13-fontes-com-ligaduras) • [🏛️ Arquitetura](#️-arquitetura-técnica) • [📚 Guias & Documentação](#-guias--documentação-técnica) • [📦 Instalação](#-instalação-automatizada)
 
 </div>
 
@@ -48,10 +48,10 @@ Para um mergulho profundo em cada faceta da solução, consulte nossos manuais d
 - **🤖 Hub de Agentes e Servidores MCP**:
   - Leitura, criação e edição de personas de agentes (`~/.gemini/config/agents/*.md`).
   - Ativação, desativação e configuração de servidores MCP em tempo real.
-- **⚡ 31 Temas de Elite em 3 Categorias**:
-  - **Full Monocromáticos (6)**: Alto contraste, saturação vibrante e estética Cyberpunk/CRT.
-  - **Dark Velvet Tinted (11)**: Bases escuras aveludadas (`#080616` a `#181311`) com filtros de cor refinados (Matcha Obsidian, Basalt Copper, Ultraviolet, Tokyo Coral, Cappuccino, etc.).
-  - **Light Luminary (14)**: Bases claras suaves e frescas com cores secundárias intensificadas e legibilidade cristalina (Pistachio Gelato, Tuscan Terracotta, Alpine Azure, etc.).
+- **⚡ 45 Temas de Elite em 3 Categorias**:
+  - **Full Monocromáticos (9)**: Alto contraste, saturação vibrante e estética Cyberpunk/CRT (inclui Hyper Plasma Orange, Quantum Neon Violet e Biohazard Acid Lime).
+  - **Dark Velvet Tinted (15)**: Bases escuras aveludadas (`#041114` a `#181311`) com filtros de cor refinados (Deep Abyssal Teal, Obsidian Champagne Gold, Velvet Neon Orchid, Deep Cobalt Electric, Matcha Obsidian, Basalt Copper, Ultraviolet, Tokyo Coral, Cappuccino, etc.).
+  - **Light Luminary (21)**: Bases claras luminosas e saturadas com calibração perceptual uniforme e cores secundárias intensificadas (inclui Electric Cyan, Neon Fuchsia, Cyber Citrus Lime, Solar Gold, Neon Mint, Hyper Orchid, Hyper Cobalt, Pistachio Gelato, Tuscan Terracotta, Alpine Azure, etc.).
 - **🔤 13 Fontes de Programação com Ligaduras Nativas**:
   - JetBrains Mono, Fira Code, Cascadia Code, Victor Mono (itálico cursivo), Source Code Pro, Hack, Inconsolata, Geist Mono, IBM Plex Mono, Space Mono, Ubuntu Mono, DM Mono e SF Pro Apple.
   - Suporte a dois modos: **Total** (aplica na interface completa, chat e prompts) e **Código & Terminal** (mantém a interface sans-serif).
@@ -135,7 +135,7 @@ Você pode invocar o agente autônomo `@theme-changer` no chat do Antigravity pa
 | :--- | :--- | :--- |
 | `@theme-changer init` | Inicia o servidor interno e abre o painel web | `@theme-changer init` |
 | `@theme-changer status` | Exibe tema ativo, fonte ativa, modo e status do servidor | `@theme-changer status` |
-| `@theme-changer list` | Lista todos os 31 temas e 13 fontes disponíveis | `@theme-changer list` |
+| `@theme-changer list` | Lista todos os 45 temas e 13 fontes disponíveis | `@theme-changer list` |
 | `@theme-changer service status` | Consulta o status do LaunchAgent persistente | `@theme-changer service status` |
 | `@theme-changer theme -[FLAG]` | Altera o tema instantaneamente em tempo real | `@theme-changer theme -matcha` |
 | `@theme-changer font -[FLAG]` | Altera a tipografia globalmente com ligaduras | `@theme-changer font -victor` |
@@ -164,19 +164,22 @@ O instalador universal configura:
 
 ---
 
-## 🎨 Catálogo de 31 Temas de Elite
+## 🎨 Catálogo de 45 Temas de Elite
 
-### ⚡ 1. Temas Full Monocromáticos (6 Opções)
+### ⚡ 1. Temas Full Monocromáticos (9 Opções)
 | Flag | Nome | Background | Primary | Destaque |
 | :--- | :--- | :--- | :--- | :--- |
 | `-green` | **Matrix Phosphor Green** | `#050B05` | `#00FF41` | Terminal hacker clássico CRT |
 | `-red` | **Glowing Cyberpunk Red** | `#0A0002` | `#FF003C` | Laser neon vermelho puro |
-| `-cyan` | **Full Tron Electric Cyan** | `#040B14` | `#00F0FF` | Neon azul elétrico de alta energia |
-| `-yellow` | **Full Acid Cyber Yellow** | `#0E0D03` | `#FFE600` | Amarelo ácido vibrante cyberpunk |
-| `-magenta` | **Full Synthwave Magenta** | `#100312` | `#FF007F` | Laser sintetizador anos 80 |
+| `-cyan` | **Full Tron Electric Cyan** | `#020B0E` | `#00F0FF` | Neon azul elétrico de alta energia |
+| `-yellow` | **Full Acid Cyber Yellow** | `#0D0C02` | `#FFE600` | Amarelo ácido vibrante cyberpunk |
+| `-magenta` | **Full Synthwave Magenta** | `#0F020B` | `#FF007F` | Laser sintetizador anos 80 |
 | `-monochrome`| **Full OLED Pure Mono** | `#000000` | `#FFFFFF` | Preto absoluto OLED com branco glacial |
+| `-orange` | **Full Hyper Plasma Orange** | `#0E0500` | `#FF5E00` | Laranja plasma vulcânico de alto impacto |
+| `-violet` | **Full Quantum Neon Violet** | `#080210` | `#B026FF` | Violeta quântico fluorescente puro |
+| `-lime` | **Full Biohazard Acid Lime** | `#060B00` | `#B4FF00` | Verde-limão radioativo estilo biohazard |
 
-### 🌙 2. Temas Dark Velvet Tinted (11 Opções)
+### 🌙 2. Temas Dark Velvet Tinted (15 Opções)
 | Flag | Nome | Background | Primary | Destaque |
 | :--- | :--- | :--- | :--- | :--- |
 | `-cappuccino` | **Dark Cappuccino** | `#181311` | `#D4A373` | Café expresso torrado e caramelo latte |
@@ -184,30 +187,41 @@ O instalador universal configura:
 | `-midnight` | **Midnight Sapphire Blue** | `#090D16` | `#38BDF8` | Azul safira marinho estelar |
 | `-dracula` | **Cyber Amethyst Twilight** | `#120D1C` | `#BD93F9` | Violeta profundo e ametista neon |
 | `-amber` | **Amber Warm Dusk** | `#14110A` | `#F59E0B` | Âmbar crepuscular dourado |
-| `-dark-emerald`| **Forest Emerald Night** | `#07140E` | `#10B981` | Verde floresta profunda e esmeralda |
-| `-nordic` | **Nordic Arctic Slate** | `#0B1017` | `#22D3EE` | Ardósia polar e ciano glacial |
-| `-tokyo` | **Tokyo Sunset Coral** | `#140B14` | `#FB7185` | Crepúsculo metropolitano e coral |
+| `-dark-emerald`| **Forest Emerald Night** | `#06120B` | `#10B981` | Verde floresta profunda e esmeralda |
+| `-nordic` | **Nordic Arctic Slate** | `#0B1117` | `#38BDF8` | Ardósia polar e ciano glacial |
+| `-tokyo` | **Tokyo Sunset Coral** | `#130D14` | `#FB7185` | Crepúsculo metropolitano e coral |
 | `-matcha` / `-dark-matcha` | **Dark Matcha Obsidian** | `#0C100B` | `#84CC16` | Chá-verde matcha e obsidiana |
 | `-copper` / `-dark-copper` | **Dark Basalt Copper** | `#120E0A` | `#FB923C` | Basalto vulcânico e cobre metálico |
 | `-ultraviolet` / `-dark-ultraviolet` | **Dark Cosmic Ultraviolet**| `#080616` | `#818CF8` | Espaço cósmico e luz ultravioleta |
+| `-deep-teal` / `-dark-teal` | **Deep Abyssal Teal** | `#041114` | `#00E5CC` | Oceano abissal e turquesa bioluminescente |
+| `-royal-gold` / `-dark-gold` | **Obsidian Champagne Gold** | `#0D0C10` | `#FFD166` | Ébano neutro e ouro champagne luminoso |
+| `-velvet-orchid` / `-dark-magenta` | **Velvet Neon Orchid** | `#140916` | `#F43F9E` | Ameixa aveludada e orquídea neon |
+| `-cobalt` / `-dark-cobalt` | **Deep Cobalt Electric** | `#060A18` | `#4D8BFF` | Azul-noite profundo e cobalto elétrico |
 
-### ☀️ 3. Temas Light Luminary (14 Opções)
+### ☀️ 3. Temas Light Luminary Ultra-Saturados (21 Opções)
 | Flag | Nome | Background | Primary | Destaque |
 | :--- | :--- | :--- | :--- | :--- |
-| `-white` | **Pure Clean White** | `#FFFFFF` | `#111827` | Branco minimalista puro e nítido |
-| `-emerald` / `-light-emerald` | **Light Emerald** | `#F7FDF9` | `#059669` | Menta suave e verde esmeralda |
-| `-sapphire` / `-light-sapphire` | **Light Sapphire** | `#F0F9FF` | `#0284C7` | Base cristalina e azul safira executivo |
-| `-ruby` / `-light-ruby` | **Light Ruby** | `#FFF1F2` | `#E11D48` | Energizante com vermelho rubi |
-| `-lavender` / `-light-lavender` | **Light Lavender** | `#F5F3FF` | `#7C3AED` | Lavanda suave e violeta real |
-| `-sunburst` / `-light-amber` | **Light Amber Sunburst** | `#FFFBEB` | `#D97706` | Luz solar dourada acolhedora |
-| `-latte` / `-light-latte` | **Light Coffee Latte** | `#FAF5F0` | `#9A3412` | Marfim aveludado e café latte |
-| `-rose` / `-light-rose` | **Light Rosé Wine** | `#FFF5F7` | `#BE123C` | Champagne rosé francês |
-| `-teal` / `-light-teal` | **Light Ocean Teal** | `#F2FBF9` | `#0D9488` | Azul turquesa oceânico límpido |
-| `-coral` / `-light-coral` | **Light Coral Peach** | `#FFF9F6` | `#EA580C` | Laranja coral e pêssego aquecido |
-| `-indigo` / `-light-indigo` | **Light Electric Indigo** | `#F8F9FE` | `#4F46E5` | Índigo elétrico de alta definição |
-| `-pistachio` / `-light-pistachio` | **Light Pistachio Gelato** | `#F8FAF0` | `#65A30D` | Creme marfim e pistache siciliano |
-| `-terracotta` / `-light-terracotta` | **Light Tuscan Terracotta** | `#FDF8F6` | `#C2410C` | Linho artesanal e terracota toscana |
-| `-azure` / `-light-azure` | **Light Alpine Sky Azure** | `#F0F9FF` | `#00A3FF` | Gelo glacial e azul celeste alpino |
+| `-white` | **Pure Clean White** | `#FFFFFF` | `#0F172A` | Branco minimalista puro e nítido |
+| `-emerald` / `-light-emerald` | **Light Emerald** | `#DAFFEB` | `#00D678` | Menta cristalina e esmeralda neon |
+| `-sapphire` / `-light-sapphire` | **Light Sapphire** | `#DFF1FF` | `#009EFF` | Base radiante e azul safira elétrico |
+| `-ruby` / `-light-ruby` | **Light Ruby** | `#FFE4E8` | `#FF1748` | Energizante com rubi laser vibrante |
+| `-lavender` / `-light-lavender` | **Light Lavender** | `#F1E5FF` | `#994DFF` | Lavanda luminosa e ametista elétrico |
+| `-sunburst` / `-light-amber` | **Light Amber Sunburst** | `#FFF3D8` | `#FF9D00` | Luz solar âmbar brilhante |
+| `-latte` / `-light-latte` | **Light Coffee Latte** | `#FDEDDE` | `#F06414` | Creme luminoso e caramelo expresso |
+| `-rose` / `-light-rose` | **Light Rosé Wine** | `#FFE4EF` | `#FF1F75` | Rosé berry brilhante saturado |
+| `-teal` / `-light-teal` | **Light Ocean Teal** | `#D9FFFA` | `#00CFBD` | Azul turquesa oceânico saturado |
+| `-coral` / `-light-coral` | **Light Coral Peach** | `#FFE9E0` | `#FF5924` | Coral fluorescente ensolarado |
+| `-indigo` / `-light-indigo` | **Light Electric Indigo** | `#E5E7FF` | `#5959FF` | Índigo elétrico ultra saturado |
+| `-pistachio` / `-light-pistachio` | **Light Pistachio Gelato** | `#EFFFD9` | `#7DE600` | Base cítrica e pistache saturado |
+| `-terracotta` / `-light-terracotta` | **Light Tuscan Terracotta** | `#FEE9DF` | `#FF571A` | Toscana brilhante e terracota solar |
+| `-azure` / `-light-azure` | **Light Alpine Sky Azure** | `#DDF4FF` | `#00B5FF` | Gelo alpino e azul cerúleo neon |
+| `-light-cyan` | **Light Electric Cyan** | `#D9FCFF` | `#00DDF9` | Ciano elétrico cristalino puro |
+| `-fuchsia` / `-light-magenta` | **Light Neon Fuchsia** | `#FFE3F7` | `#FF00A2` | Magenta fúcsia 100% saturado |
+| `-citrus` / `-light-lime` | **Light Cyber Citrus Lime** | `#E8FFD9` | `#6EEF00` | Verde-limão cítrico de brilho máximo |
+| `-solar-gold` / `-light-gold` | **Light Solar Gold** | `#FFF7D6` | `#FFC800` | Ouro solar radiante e luminoso |
+| `-mint` / `-light-mint` | **Light Neon Mint** | `#D9FFF1` | `#00EB9F` | Menta fluorescente refrescante |
+| `-orchid` / `-light-violet` | **Light Hyper Orchid** | `#F8E4FF` | `#C733FF` | Roxo orquídea elétrico luminoso |
+| `-hyper-cobalt` / `-light-cobalt` | **Light Hyper Cobalt** | `#E3ECFF` | `#2970FF` | Azul cobalto puro de máxima nitidez |
 
 ---
 

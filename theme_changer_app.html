@@ -800,6 +800,41 @@
       pointer-events: none;
     }
 
+    /* Bright & Saturated Light Preview Chrome */
+    .theme-preview-window.is-light {
+      border: 1px solid color-mix(in srgb, var(--theme-accent) 34%, rgba(15, 23, 42, 0.12));
+      box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.95),
+        0 6px 18px color-mix(in srgb, var(--theme-accent) 20%, transparent);
+    }
+
+    .theme-preview-window.is-light .window-header {
+      background: color-mix(in srgb, var(--theme-accent) 14%, rgba(255, 255, 255, 0.72));
+      border-bottom: 1px solid color-mix(in srgb, var(--theme-accent) 22%, rgba(15, 23, 42, 0.08));
+    }
+
+    .theme-preview-window.is-light .window-dot {
+      background: color-mix(in srgb, var(--theme-accent) 52%, rgba(15, 23, 42, 0.25));
+    }
+
+    .theme-preview-window.is-light .mock-sidebar {
+      background: color-mix(in srgb, var(--theme-accent) 22%, #FFFFFF);
+      border: 1px solid color-mix(in srgb, var(--theme-accent) 28%, transparent);
+    }
+
+    .theme-preview-window.is-light .mock-line {
+      background: color-mix(in srgb, var(--theme-accent) 18%, rgba(15, 23, 42, 0.14));
+    }
+
+    .theme-preview-window.is-light .mock-line.accent {
+      background: var(--theme-accent);
+      box-shadow: 0 0 14px var(--theme-accent), 0 0 4px var(--theme-accent);
+    }
+
+    .theme-preview-window.is-light .mock-orb-glow {
+      opacity: 0.72;
+    }
+
     .theme-info {
       display: flex;
       flex-direction: column;
@@ -3436,15 +3471,15 @@
       <div class="section-header">
         <div class="section-title-wrap">
           <span class="section-tag">Coleção Visual</span>
-          <h2 class="section-title">Galeria de 31 Temas do Antigravity</h2>
+          <h2 class="section-title" id="themesGalleryTitle">Galeria de 45 Temas do Antigravity</h2>
         </div>
 
         <!-- Theme Category Filter Capsule -->
         <div class="segmented-control" id="themeFilterGroup">
-          <button class="segmented-btn active" onclick="filterThemes('all', this)">Todos <span class="segmented-badge">31</span></button>
-          <button class="segmented-btn" onclick="filterThemes('full', this)">Full Monocromático <span class="segmented-badge">6</span></button>
-          <button class="segmented-btn" onclick="filterThemes('dark', this)">Dark Velvet <span class="segmented-badge">11</span></button>
-          <button class="segmented-btn" onclick="filterThemes('light', this)">Light Luminary <span class="segmented-badge">14</span></button>
+          <button class="segmented-btn active" onclick="filterThemes('all', this)">Todos <span class="segmented-badge" id="themeCountAll">45</span></button>
+          <button class="segmented-btn" onclick="filterThemes('full', this)">Full Monocromático <span class="segmented-badge" id="themeCountFull">9</span></button>
+          <button class="segmented-btn" onclick="filterThemes('dark', this)">Dark Velvet <span class="segmented-badge" id="themeCountDark">15</span></button>
+          <button class="segmented-btn" onclick="filterThemes('light', this)">Light Luminary <span class="segmented-badge" id="themeCountLight">21</span></button>
         </div>
       </div>
 
@@ -4319,9 +4354,9 @@
       }
     ];
 
-    // DATA: 31 THEMES (3 CATEGORIES)
+    // DATA: 45 THEMES (3 CATEGORIES)
     const THEMES_DATA = [
-      // === 1. FULL MONOCROMÁTICOS (6) ===
+      // === 1. FULL MONOCROMÁTICOS (9) ===
       {
         id: "green",
         name: "Matrix Phosphor Green",
@@ -4382,8 +4417,38 @@
         fg: "#FFFFFF",
         desc: "Monocromático puro preto e branco para contraste absoluto."
       },
+      {
+        id: "orange",
+        name: "Full Hyper Plasma Orange",
+        category: "full",
+        tag: "-orange",
+        bg: "#0E0500",
+        primary: "#FF5E00",
+        fg: "#FF7A1A",
+        desc: "Laranja plasma incandescente sobre preto vulcânico de altíssimo impacto visual."
+      },
+      {
+        id: "violet",
+        name: "Full Quantum Neon Violet",
+        category: "full",
+        tag: "-violet",
+        bg: "#080210",
+        primary: "#B026FF",
+        fg: "#C76BFF",
+        desc: "Violeta quântico fluorescente puro sobre fundo abissal com contraste extremo."
+      },
+      {
+        id: "lime",
+        name: "Full Biohazard Acid Lime",
+        category: "full",
+        tag: "-lime",
+        bg: "#060B00",
+        primary: "#B4FF00",
+        fg: "#B4FF00",
+        desc: "Verde-limão radioativo estilo terminal biohazard com nitidez e energia máxima."
+      },
 
-      // === 2. DARK VELVET (8) ===
+      // === 2. DARK VELVET (15) ===
       {
         id: "cappuccino",
         name: "Dark Cappuccino",
@@ -4494,16 +4559,56 @@
         fg: "#EEF2FF",
         desc: "Dark mode abissal cósmico com acentos fluorescentes em luz ultravioleta e índigo."
       },
+      {
+        id: "dark-teal",
+        name: "Deep Abyssal Teal",
+        category: "dark",
+        tag: "-deep-teal",
+        bg: "#041114",
+        primary: "#00E5CC",
+        fg: "#D6FFF9",
+        desc: "Dark mode oceânico abissal com turquesa bioluminescente de alta clareza."
+      },
+      {
+        id: "dark-gold",
+        name: "Obsidian Champagne Gold",
+        category: "dark",
+        tag: "-royal-gold",
+        bg: "#0D0C10",
+        primary: "#FFD166",
+        fg: "#FFF8E1",
+        desc: "Dark mode ébano neutro com acentos luxuosos em ouro champagne luminoso."
+      },
+      {
+        id: "dark-magenta",
+        name: "Velvet Neon Orchid",
+        category: "dark",
+        tag: "-velvet-orchid",
+        bg: "#140916",
+        primary: "#F43F9E",
+        fg: "#FCE7F3",
+        desc: "Dark mode aveludado em ameixa escura com destaques vibrantes em orquídea neon."
+      },
+      {
+        id: "dark-cobalt",
+        name: "Deep Cobalt Electric",
+        category: "dark",
+        tag: "-cobalt",
+        bg: "#060A18",
+        primary: "#4D8BFF",
+        fg: "#E6EEFF",
+        desc: "Dark mode azul-noite profundo com acentos em cobalto elétrico saturado."
+      },
 
-      // === 3. LIGHT LUMINARY (13) ===
+      // === 3. LIGHT LUMINARY ULTRA-SATURADO & BRILHANTE (21) ===
       {
         id: "white",
         name: "Pure Clean White",
         category: "light",
         tag: "-white",
         bg: "#FFFFFF",
-        primary: "#111827",
-        fg: "#111827",
+        primary: "#0F172A",
+        fg: "#0F172A",
         desc: "Tema branco minimalista puro com nitidez e contraste cristalino."
       },
       {
@@ -4511,130 +4616,200 @@
         name: "Light Emerald",
         category: "light",
         tag: "-emerald",
-        bg: "#F7FDF9",
-        primary: "#059669",
-        fg: "#064E3B",
-        desc: "Base clara refrescante com cor secundária esmeralda vibrante."
+        bg: "#DAFFEB",
+        primary: "#00D678",
+        fg: "#023822",
+        desc: "Modo claro luminoso com base cristalina e esmeralda neon hiper-saturado."
       },
       {
         id: "light-sapphire",
         name: "Light Sapphire",
         category: "light",
         tag: "-sapphire",
-        bg: "#F8FAFC",
-        primary: "#0284C7",
-        fg: "#0F172A",
-        desc: "Base cristalina executiva com acentos em azul safira nobre."
+        bg: "#DFF1FF",
+        primary: "#009EFF",
+        fg: "#06203B",
+        desc: "Modo claro cristalino com base radiante e azul safira elétrico saturado."
       },
       {
         id: "light-ruby",
         name: "Light Ruby",
         category: "light",
         tag: "-ruby",
-        bg: "#FFF8F8",
-        primary: "#E11D48",
-        fg: "#1E293B",
-        desc: "Base clara contemporânea com acentos vívidos em rubi escarlate."
+        bg: "#FFE4E8",
+        primary: "#FF1748",
+        fg: "#2E0610",
+        desc: "Modo claro energizante com base pura e vermelho rubi laser ultra vibrante."
       },
       {
         id: "light-lavender",
         name: "Light Lavender",
         category: "light",
         tag: "-lavender",
-        bg: "#FAF8FF",
-        primary: "#7C3AED",
-        fg: "#1E1B4B",
-        desc: "Harmonia moderna e suave com cor secundária em ametista."
+        bg: "#F1E5FF",
+        primary: "#994DFF",
+        fg: "#1E094D",
+        desc: "Modo claro luminoso com violeta ametista elétrico de alta saturação."
       },
       {
         id: "light-amber",
         name: "Light Amber Sunburst",
         category: "light",
         tag: "-sunburst",
-        bg: "#FFFDF5",
-        primary: "#D97706",
-        fg: "#1C1917",
-        desc: "Modo claro acolhedor com cor secundária em âmbar solar dourado."
+        bg: "#FFF3D8",
+        primary: "#FF9D00",
+        fg: "#2B1700",
+        desc: "Modo claro radiante com âmbar solar brilhante e alta vibração cromática."
       },
       {
         id: "light-latte",
         name: "Light Coffee Latte",
         category: "light",
         tag: "-latte",
-        bg: "#FAF7F2",
-        primary: "#9A3412",
-        fg: "#291E1A",
-        desc: "Marfim suave refinado com acentos em café latte e caramelo."
+        bg: "#FDEDDE",
+        primary: "#F06414",
+        fg: "#2B160A",
+        desc: "Modo claro creme luminoso com caramelo expresso torrado e brilho quente."
       },
       {
         id: "light-rose",
         name: "Light Rosé Wine",
         category: "light",
         tag: "-rose",
-        bg: "#FFF5F7",
-        primary: "#BE123C",
-        fg: "#1F1116",
-        desc: "Base clara elegante com acentos em rosé champagne francês."
+        bg: "#FFE4EF",
+        primary: "#FF1F75",
+        fg: "#300616",
+        desc: "Modo claro vibrante com rosé berry brilhante e saturação intensificada."
       },
       {
         id: "light-teal",
         name: "Light Ocean Teal",
         category: "light",
         tag: "-teal",
-        bg: "#F2FBF9",
-        primary: "#0D9488",
-        fg: "#0F172A",
-        desc: "Inspirado em águas marinhas com azul-turquesa oceânico límpido."
+        bg: "#D9FFFA",
+        primary: "#00CFBD",
+        fg: "#022E2B",
+        desc: "Modo claro arejado com turquesa oceânico brilhante de saturação máxima."
       },
       {
         id: "light-coral",
         name: "Light Coral Peach",
         category: "light",
         tag: "-coral",
-        bg: "#FFF9F6",
-        primary: "#EA580C",
-        fg: "#1C1917",
-        desc: "Acentos aquecidos em laranja coral e pêssego ensolarado."
+        bg: "#FFE9E0",
+        primary: "#FF5924",
+        fg: "#2E1006",
+        desc: "Modo claro ensolarado com coral fluorescente vibrante e brilho intenso."
       },
       {
         id: "light-indigo",
         name: "Light Electric Indigo",
         category: "light",
         tag: "-indigo",
-        bg: "#F8F9FE",
-        primary: "#4F46E5",
-        fg: "#0F172A",
-        desc: "Tinta azul índigo e violeta moderno de alto contraste."
+        bg: "#E5E7FF",
+        primary: "#5959FF",
+        fg: "#0A0F47",
+        desc: "Modo claro de altíssimo contraste com azul índigo elétrico ultra saturado."
       },
       {
         id: "light-pistachio",
         name: "Light Pistachio Gelato",
         category: "light",
         tag: "-pistachio",
-        bg: "#F8FAF0",
-        primary: "#65A30D",
-        fg: "#1A2E05",
-        desc: "Modo claro aveludado com base marfim suave e acentos gourmet em verde pistache siciliano."
+        bg: "#EFFFD9",
+        primary: "#7DE600",
+        fg: "#152E00",
+        desc: "Modo claro luminoso com base cítrica suave e verde pistache vibrante saturado."
       },
       {
         id: "light-terracotta",
         name: "Light Tuscan Terracotta",
         category: "light",
         tag: "-terracotta",
-        bg: "#FDF8F6",
-        primary: "#C2410C",
-        fg: "#27140B",
-        desc: "Modo claro toscano acolhedor com base linho e acentos artesanais em terracota queimada."
+        bg: "#FEE9DF",
+        primary: "#FF571A",
+        fg: "#2E1106",
+        desc: "Modo claro toscano brilhante com acentos intensos em terracota solar."
       },
       {
         id: "light-azure",
         name: "Light Alpine Sky Azure",
         category: "light",
         tag: "-azure",
-        bg: "#F0F9FF",
-        primary: "#00A3FF",
-        fg: "#082F49",
-        desc: "Modo claro alpino glacial cristalino com acentos em azul cerúleo e céu radiante."
+        bg: "#DDF4FF",
+        primary: "#00B5FF",
+        fg: "#042842",
+        desc: "Modo claro alpino glacial cristalino com azul cerúleo neon radiante."
+      },
+      {
+        id: "light-cyan",
+        name: "Light Electric Cyan",
+        category: "light",
+        tag: "-light-cyan",
+        bg: "#D9FCFF",
+        primary: "#00DDF9",
+        fg: "#032B36",
+        desc: "Modo claro ultra brilhante com ciano elétrico cristalino de saturação pura."
+      },
+      {
+        id: "light-magenta",
+        name: "Light Neon Fuchsia",
+        category: "light",
+        tag: "-fuchsia",
+        bg: "#FFE3F7",
+        primary: "#FF00A2",
+        fg: "#360322",
+        desc: "Modo claro luminoso com magenta fúcsia 100% saturado de impacto imediato."
+      },
+      {
+        id: "light-lime",
+        name: "Light Cyber Citrus Lime",
+        category: "light",
+        tag: "-citrus",
+        bg: "#E8FFD9",
+        primary: "#6EEF00",
+        fg: "#142E00",
+        desc: "Modo claro cítrico vibrante com verde-limão elétrico de brilho máximo."
+      },
+      {
+        id: "light-gold",
+        name: "Light Solar Gold",
+        category: "light",
+        tag: "-solar-gold",
+        bg: "#FFF7D6",
+        primary: "#FFC800",
+        fg: "#291B00",
+        desc: "Modo claro radiante com ouro solar brilhante e calor luminoso premium."
+      },
+      {
+        id: "light-mint",
+        name: "Light Neon Mint",
+        category: "light",
+        tag: "-mint",
+        bg: "#D9FFF1",
+        primary: "#00EB9F",
+        fg: "#022E20",
+        desc: "Modo claro refrescante com menta fluorescente brilhante e alta saturação."
+      },
+      {
+        id: "light-violet",
+        name: "Light Hyper Orchid",
+        category: "light",
+        tag: "-orchid",
+        bg: "#F8E4FF",
+        primary: "#C733FF",
+        fg: "#2B043D",
+        desc: "Modo claro vibrante com roxo orquídea elétrico de altíssima luminosidade."
+      },
+      {
+        id: "light-cobalt",
+        name: "Light Hyper Cobalt",
+        category: "light",
+        tag: "-hyper-cobalt",
+        bg: "#E3ECFF",
+        primary: "#2970FF",
+        fg: "#061847",
+        desc: "Modo claro cristalino com azul cobalto puro de máxima intensidade e nitidez."
       }
     ];
 
@@ -4745,8 +4920,27 @@
       }
     }
 
+    // UPDATE DYNAMIC COUNTS
+    function updateThemeCounts() {
+      const total = THEMES_DATA.length;
+      const fullCount = THEMES_DATA.filter(t => t.category === "full").length;
+      const darkCount = THEMES_DATA.filter(t => t.category === "dark").length;
+      const lightCount = THEMES_DATA.filter(t => t.category === "light").length;
+      const titleEl = document.getElementById("themesGalleryTitle");
+      if (titleEl) titleEl.textContent = `Galeria de ${total} Temas do Antigravity`;
+      const allEl = document.getElementById("themeCountAll");
+      if (allEl) allEl.textContent = total;
+      const fullEl = document.getElementById("themeCountFull");
+      if (fullEl) fullEl.textContent = fullCount;
+      const darkEl = document.getElementById("themeCountDark");
+      if (darkEl) darkEl.textContent = darkCount;
+      const lightEl = document.getElementById("themeCountLight");
+      if (lightEl) lightEl.textContent = lightCount;
+    }
+
     // RENDER THEMES
     function renderThemes() {
+      updateThemeCounts();
       const grid = document.getElementById("themesGrid");
       grid.innerHTML = "";
 
@@ -4766,14 +4960,15 @@
         const card = document.createElement("div");
         card.className = `glass-card ${t.id === currentActiveTheme ? "is-active" : ""}`;
         card.id = `themeCard-${t.id}`;
-        card.style.setProperty("--card-glow", t.primary + "33");
+        card.style.setProperty("--card-glow", t.primary + (t.category === "light" ? "55" : "33"));
         card.onclick = () => applyTheme(t.id);
 
         const catLabel = t.category === "full" ? "FULL" : t.category === "dark" ? "DARK" : "LIGHT";
+        const isLight = t.category === "light";
 
         card.innerHTML = `
           <div>
-            <div class="theme-preview-window" style="--theme-bg: ${t.bg}; --theme-accent: ${t.primary};">
+            <div class="theme-preview-window ${isLight ? "is-light" : ""}" style="--theme-bg: ${t.bg}; --theme-accent: ${t.primary};">
               <div class="window-header">
                 <div class="window-dot"></div>
                 <div class="window-dot"></div>

@@ -209,6 +209,42 @@ const THEMES_CSS = {
     border: "rgba(255, 255, 255, 0.35)",
     tint: "#FFFFFF"
   },
+  orange: {
+    name: "Full Hyper Plasma Orange",
+    category: "full",
+    bg: "#0E0500",
+    fg: "#FF7A1A",
+    primary: "#FF5E00",
+    primaryFg: "#000000",
+    sidebar: "#180900",
+    card: "#210D00",
+    border: "rgba(255, 94, 0, 0.35)",
+    tint: "#FF5E00"
+  },
+  violet: {
+    name: "Full Quantum Neon Violet",
+    category: "full",
+    bg: "#080210",
+    fg: "#C76BFF",
+    primary: "#B026FF",
+    primaryFg: "#FFFFFF",
+    sidebar: "#110421",
+    card: "#18062E",
+    border: "rgba(176, 38, 255, 0.35)",
+    tint: "#B026FF"
+  },
+  lime: {
+    name: "Full Biohazard Acid Lime",
+    category: "full",
+    bg: "#060B00",
+    fg: "#B4FF00",
+    primary: "#B4FF00",
+    primaryFg: "#000000",
+    sidebar: "#0C1500",
+    card: "#122000",
+    border: "rgba(180, 255, 0, 0.35)",
+    tint: "#B4FF00"
+  },
 
   // === CATEGORIA 2: MODO ESCURO (DARK COM FILTRO TINTED AVELUDADO) ===
   cappuccino: {
@@ -343,175 +379,307 @@ const THEMES_CSS = {
     border: "rgba(129, 140, 248, 0.32)",
     tint: "#818CF8"
   },
+  "dark-teal": {
+    name: "Deep Abyssal Teal",
+    category: "dark",
+    bg: "#041114",
+    fg: "#D6FFF9",
+    primary: "#00E5CC",
+    primaryFg: "#041114",
+    sidebar: "#030D10",
+    card: "#081C21",
+    border: "rgba(0, 229, 204, 0.32)",
+    tint: "#00E5CC"
+  },
+  "dark-gold": {
+    name: "Obsidian Champagne Gold",
+    category: "dark",
+    bg: "#0D0C10",
+    fg: "#FFF8E1",
+    primary: "#FFD166",
+    primaryFg: "#0D0C10",
+    sidebar: "#0A090D",
+    card: "#16141C",
+    border: "rgba(255, 209, 102, 0.32)",
+    tint: "#FFD166"
+  },
+  "dark-magenta": {
+    name: "Velvet Neon Orchid",
+    category: "dark",
+    bg: "#140916",
+    fg: "#FCE7F3",
+    primary: "#F43F9E",
+    primaryFg: "#FFFFFF",
+    sidebar: "#0F0611",
+    card: "#1E0E21",
+    border: "rgba(244, 63, 158, 0.32)",
+    tint: "#F43F9E"
+  },
+  "dark-cobalt": {
+    name: "Deep Cobalt Electric",
+    category: "dark",
+    bg: "#060A18",
+    fg: "#E6EEFF",
+    primary: "#4D8BFF",
+    primaryFg: "#060A18",
+    sidebar: "#040712",
+    card: "#0C132B",
+    border: "rgba(77, 139, 255, 0.32)",
+    tint: "#4D8BFF"
+  },
 
-  // === CATEGORIA 3: MODO CLARO (LIGHT + COR SECUNDÁRIA INTENSIFICADA) ===
+  // === CATEGORIA 3: MODO CLARO (LIGHT LUMINARY ULTRA-SATURADO & BRILHANTE) ===
   "light-emerald": {
     name: "Light Emerald",
     category: "light",
-    bg: "#F7FDF9",
-    fg: "#064E3B",
-    primary: "#059669",
+    bg: "#DAFFEB",
+    fg: "#023822",
+    primary: "#00D678",
     primaryFg: "#FFFFFF",
-    sidebar: "#ECFDF5",
+    sidebar: "#C9FCE0",
     card: "#FFFFFF",
-    border: "rgba(5, 150, 105, 0.28)",
-    tint: "#059669"
+    border: "rgba(0, 214, 120, 0.38)",
+    tint: "#00D678"
   },
   "light-sapphire": {
     name: "Light Sapphire",
     category: "light",
-    bg: "#F8FAFC",
-    fg: "#0F172A",
-    primary: "#0284C7",
+    bg: "#DFF1FF",
+    fg: "#06203B",
+    primary: "#009EFF",
     primaryFg: "#FFFFFF",
-    sidebar: "#F0F9FF",
+    sidebar: "#CCE7FF",
     card: "#FFFFFF",
-    border: "rgba(2, 132, 199, 0.28)",
-    tint: "#0284C7"
+    border: "rgba(0, 158, 255, 0.38)",
+    tint: "#009EFF"
   },
   "light-ruby": {
     name: "Light Ruby",
     category: "light",
-    bg: "#FFF8F8",
-    fg: "#1E293B",
-    primary: "#E11D48",
+    bg: "#FFE4E8",
+    fg: "#2E0610",
+    primary: "#FF1748",
     primaryFg: "#FFFFFF",
-    sidebar: "#FFE4E6",
+    sidebar: "#FFD1D9",
     card: "#FFFFFF",
-    border: "rgba(225, 29, 72, 0.28)",
-    tint: "#E11D48"
+    border: "rgba(255, 23, 72, 0.38)",
+    tint: "#FF1748"
   },
   "light-lavender": {
     name: "Light Lavender",
     category: "light",
-    bg: "#FAF8FF",
-    fg: "#1E1B4B",
-    primary: "#7C3AED",
+    bg: "#F1E5FF",
+    fg: "#1E094D",
+    primary: "#994DFF",
     primaryFg: "#FFFFFF",
-    sidebar: "#F5F3FF",
+    sidebar: "#E5D1FF",
     card: "#FFFFFF",
-    border: "rgba(124, 58, 237, 0.28)",
-    tint: "#7C3AED"
+    border: "rgba(153, 77, 255, 0.38)",
+    tint: "#994DFF"
   },
   "light-amber": {
     name: "Light Amber Sunburst",
     category: "light",
-    bg: "#FFFDF5",
-    fg: "#1C1917",
-    primary: "#D97706",
-    primaryFg: "#FFFFFF",
-    sidebar: "#FFFBEB",
+    bg: "#FFF3D8",
+    fg: "#2B1700",
+    primary: "#FF9D00",
+    primaryFg: "#1C0F00",
+    sidebar: "#FFE8B8",
     card: "#FFFFFF",
-    border: "rgba(217, 119, 6, 0.28)",
-    tint: "#D97706"
+    border: "rgba(255, 157, 0, 0.40)",
+    tint: "#FF9D00"
   },
   "light-latte": {
     name: "Light Coffee Latte",
     category: "light",
-    bg: "#FAF7F2",
-    fg: "#291E1A",
-    primary: "#9A3412",
+    bg: "#FDEDDE",
+    fg: "#2B160A",
+    primary: "#F06414",
     primaryFg: "#FFFFFF",
-    sidebar: "#F5EFEB",
+    sidebar: "#F9DEC5",
     card: "#FFFFFF",
-    border: "rgba(154, 52, 18, 0.28)",
-    tint: "#9A3412"
+    border: "rgba(240, 100, 20, 0.36)",
+    tint: "#F06414"
   },
   "light-rose": {
     name: "Light Rosé Wine",
     category: "light",
-    bg: "#FFF5F7",
-    fg: "#1F1116",
-    primary: "#BE123C",
+    bg: "#FFE4EF",
+    fg: "#300616",
+    primary: "#FF1F75",
     primaryFg: "#FFFFFF",
-    sidebar: "#FFE4E6",
+    sidebar: "#FFD0E3",
     card: "#FFFFFF",
-    border: "rgba(190, 18, 60, 0.28)",
-    tint: "#BE123C"
+    border: "rgba(255, 31, 117, 0.38)",
+    tint: "#FF1F75"
   },
   "light-teal": {
     name: "Light Ocean Teal",
     category: "light",
-    bg: "#F2FBF9",
-    fg: "#0F172A",
-    primary: "#0D9488",
+    bg: "#D9FFFA",
+    fg: "#022E2B",
+    primary: "#00CFBD",
     primaryFg: "#FFFFFF",
-    sidebar: "#CCFBF1",
+    sidebar: "#C2FCF4",
     card: "#FFFFFF",
-    border: "rgba(13, 148, 136, 0.28)",
-    tint: "#0D9488"
+    border: "rgba(0, 207, 189, 0.38)",
+    tint: "#00CFBD"
   },
   "light-coral": {
     name: "Light Coral Peach",
     category: "light",
-    bg: "#FFF9F6",
-    fg: "#1C1917",
-    primary: "#EA580C",
+    bg: "#FFE9E0",
+    fg: "#2E1006",
+    primary: "#FF5924",
     primaryFg: "#FFFFFF",
-    sidebar: "#FFEDD5",
+    sidebar: "#FFD8C9",
     card: "#FFFFFF",
-    border: "rgba(234, 88, 12, 0.28)",
-    tint: "#EA580C"
+    border: "rgba(255, 89, 36, 0.38)",
+    tint: "#FF5924"
   },
   "light-indigo": {
     name: "Light Electric Indigo",
     category: "light",
-    bg: "#F8F9FE",
-    fg: "#0F172A",
-    primary: "#4F46E5",
+    bg: "#E5E7FF",
+    fg: "#0A0F47",
+    primary: "#5959FF",
     primaryFg: "#FFFFFF",
-    sidebar: "#EEF2FF",
+    sidebar: "#D4D7FF",
     card: "#FFFFFF",
-    border: "rgba(79, 70, 229, 0.28)",
-    tint: "#4F46E5"
+    border: "rgba(89, 89, 255, 0.38)",
+    tint: "#5959FF"
   },
   white: {
     name: "Pure Clean White",
     category: "light",
     bg: "#FFFFFF",
-    fg: "#111827",
-    primary: "#111827",
+    fg: "#0F172A",
+    primary: "#0F172A",
     primaryFg: "#FFFFFF",
-    sidebar: "#F9FAFB",
+    sidebar: "#F8FAFC",
     card: "#FFFFFF",
-    border: "rgba(17, 24, 39, 0.22)",
-    tint: "#111827"
+    border: "rgba(15, 23, 42, 0.22)",
+    tint: "#0F172A"
   },
   "light-pistachio": {
     name: "Light Pistachio Gelato",
     category: "light",
-    bg: "#F8FAF0",
-    fg: "#1A2E05",
-    primary: "#65A30D",
-    primaryFg: "#FFFFFF",
-    sidebar: "#F1F5E4",
+    bg: "#EFFFD9",
+    fg: "#152E00",
+    primary: "#7DE600",
+    primaryFg: "#122400",
+    sidebar: "#E1FCBD",
     card: "#FFFFFF",
-    border: "rgba(101, 163, 13, 0.28)",
-    tint: "#65A30D"
+    border: "rgba(125, 230, 0, 0.39)",
+    tint: "#7DE600"
   },
   "light-terracotta": {
     name: "Light Tuscan Terracotta",
     category: "light",
-    bg: "#FDF8F6",
-    fg: "#27140B",
-    primary: "#C2410C",
+    bg: "#FEE9DF",
+    fg: "#2E1106",
+    primary: "#FF571A",
     primaryFg: "#FFFFFF",
-    sidebar: "#F7ECE6",
+    sidebar: "#FCD8C7",
     card: "#FFFFFF",
-    border: "rgba(194, 65, 12, 0.28)",
-    tint: "#C2410C"
+    border: "rgba(255, 87, 26, 0.38)",
+    tint: "#FF571A"
   },
   "light-azure": {
     name: "Light Alpine Sky Azure",
     category: "light",
-    bg: "#F0F9FF",
-    fg: "#082F49",
-    primary: "#00A3FF",
+    bg: "#DDF4FF",
+    fg: "#042842",
+    primary: "#00B5FF",
     primaryFg: "#FFFFFF",
-    sidebar: "#E0F2FE",
+    sidebar: "#C7ECFF",
     card: "#FFFFFF",
-    border: "rgba(0, 163, 255, 0.28)",
-    tint: "#00A3FF"
+    border: "rgba(0, 181, 255, 0.38)",
+    tint: "#00B5FF"
+  },
+  "light-cyan": {
+    name: "Light Electric Cyan",
+    category: "light",
+    bg: "#D9FCFF",
+    fg: "#032B36",
+    primary: "#00DDF9",
+    primaryFg: "#021E26",
+    sidebar: "#C2F8FF",
+    card: "#FFFFFF",
+    border: "rgba(0, 221, 249, 0.39)",
+    tint: "#00DDF9"
+  },
+  "light-magenta": {
+    name: "Light Neon Fuchsia",
+    category: "light",
+    bg: "#FFE3F7",
+    fg: "#360322",
+    primary: "#FF00A2",
+    primaryFg: "#FFFFFF",
+    sidebar: "#FFCEF0",
+    card: "#FFFFFF",
+    border: "rgba(255, 0, 162, 0.38)",
+    tint: "#FF00A2"
+  },
+  "light-lime": {
+    name: "Light Cyber Citrus Lime",
+    category: "light",
+    bg: "#E8FFD9",
+    fg: "#142E00",
+    primary: "#6EEF00",
+    primaryFg: "#0E1F00",
+    sidebar: "#D7FCBE",
+    card: "#FFFFFF",
+    border: "rgba(110, 239, 0, 0.39)",
+    tint: "#6EEF00"
+  },
+  "light-gold": {
+    name: "Light Solar Gold",
+    category: "light",
+    bg: "#FFF7D6",
+    fg: "#291B00",
+    primary: "#FFC800",
+    primaryFg: "#1C1200",
+    sidebar: "#FFEDB3",
+    card: "#FFFFFF",
+    border: "rgba(255, 200, 0, 0.40)",
+    tint: "#FFC800"
+  },
+  "light-mint": {
+    name: "Light Neon Mint",
+    category: "light",
+    bg: "#D9FFF1",
+    fg: "#022E20",
+    primary: "#00EB9F",
+    primaryFg: "#012116",
+    sidebar: "#C2FCE6",
+    card: "#FFFFFF",
+    border: "rgba(0, 235, 159, 0.39)",
+    tint: "#00EB9F"
+  },
+  "light-violet": {
+    name: "Light Hyper Orchid",
+    category: "light",
+    bg: "#F8E4FF",
+    fg: "#2B043D",
+    primary: "#C733FF",
+    primaryFg: "#FFFFFF",
+    sidebar: "#F1CFFF",
+    card: "#FFFFFF",
+    border: "rgba(199, 51, 255, 0.38)",
+    tint: "#C733FF"
+  },
+  "light-cobalt": {
+    name: "Light Hyper Cobalt",
+    category: "light",
+    bg: "#E3ECFF",
+    fg: "#061847",
+    primary: "#2970FF",
+    primaryFg: "#FFFFFF",
+    sidebar: "#D1DFFF",
+    card: "#FFFFFF",
+    border: "rgba(41, 112, 255, 0.38)",
+    tint: "#2970FF"
   }
 };
 
@@ -586,23 +754,25 @@ async function main() {
     (() => {
       const root = document.documentElement;
       const theme = ${JSON.stringify(theme)};
+      const isLight = theme.category === "light";
       
       const vars = {
         "--background": theme.bg,
         "--foreground": theme.fg,
         "--primary": theme.primary,
         "--primary-foreground": theme.primaryFg,
-        "--secondary": "color-mix(in srgb, " + (theme.tint || "#ffffff") + " 18%, " + theme.bg + ")",
-        "--secondary-foreground": "color-mix(in srgb, " + theme.fg + " 85%, " + theme.bg + ")",
-        "--muted": "color-mix(in srgb, " + (theme.tint || "#ffffff") + " 9%, " + theme.bg + ")",
-        "--muted-foreground": "color-mix(in srgb, " + theme.fg + " 60%, " + theme.bg + ")",
-        "--placeholder": "color-mix(in srgb, " + theme.fg + " 40%, " + theme.bg + ")",
+        "--secondary": "color-mix(in srgb, " + (theme.tint || "#ffffff") + (isLight ? " 28%, " : " 18%, ") + theme.bg + ")",
+        "--secondary-foreground": "color-mix(in srgb, " + theme.fg + " 88%, " + theme.bg + ")",
+        "--muted": "color-mix(in srgb, " + (theme.tint || "#ffffff") + (isLight ? " 16%, " : " 9%, ") + theme.bg + ")",
+        "--muted-foreground": "color-mix(in srgb, " + theme.fg + " 62%, " + theme.bg + ")",
+        "--placeholder": "color-mix(in srgb, " + theme.fg + " 42%, " + theme.bg + ")",
         "--sidebar": theme.sidebar,
-        "--sidebar-secondary": "color-mix(in srgb, " + (theme.tint || "#ffffff") + " 16%, " + theme.sidebar + ")",
-        "--sidebar-muted": "color-mix(in srgb, " + (theme.tint || "#ffffff") + " 7%, " + theme.sidebar + ")",
+        "--sidebar-secondary": "color-mix(in srgb, " + (theme.tint || "#ffffff") + (isLight ? " 26%, " : " 16%, ") + theme.sidebar + ")",
+        "--sidebar-muted": "color-mix(in srgb, " + (theme.tint || "#ffffff") + (isLight ? " 14%, " : " 7%, ") + theme.sidebar + ")",
         "--content": theme.bg,
         "--card": theme.card,
-        "--card-border": "color-mix(in srgb, " + theme.primary + " 22%, var(--card))",
+        "--card-border": "color-mix(in srgb, " + theme.primary + (isLight ? " 30%, var(--card))" : " 22%, var(--card))"),
+        "--ring": theme.primary,
         "--color-primary": theme.primary,
         "--color-background": theme.bg
       };
@@ -642,6 +812,7 @@ async function main() {
         button.bg-primary, .bg-primary {
           background-color: \${theme.primary} !important;
           color: \${theme.primaryFg} !important;
+          \${isLight ? "box-shadow: 0 2px 10px color-mix(in srgb, " + theme.primary + " 35%, transparent) !important;" : ""}
         }
         .xterm-rows { color: \${theme.fg} !important; }
         .xterm-cursor-block { background-color: \${theme.primary} !important; }

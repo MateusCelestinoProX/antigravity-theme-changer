@@ -38,7 +38,7 @@ O **Theme Studio Server** opera localmente na porta `48123`, fornecendo uma API 
 | `GET` | `/js/*` | Serve scripts estáticos do motor WebGL (`ogl.js`, `webgl-backgrounds.js`) |
 | `GET` | `/api/ping` | Handshake e healthcheck ultra-leve (< 1ms) Dual-Stack |
 | `GET` | `/api/status` | Diagnóstico geral, porta, tema e fonte ativos |
-| `GET` | `/api/list` | Catálogo completo dos 31 temas e 13 fontes |
+| `GET` | `/api/list` | Catálogo completo dos 45 temas e 13 fontes |
 | `GET` | `/api/current-theme` | Consulta o tema ativo e sementes de cor |
 | `GET` | `/api/current-font` | Consulta a fonte ativa e o modo de escopo |
 | `POST` / `GET` | `/api/set-theme` | Altera e injeta um novo tema em tempo real |
@@ -121,7 +121,7 @@ Retorna o catálogo completo de todos os temas e fontes cadastrados no motor.
 **Exemplo de Resposta (200 OK):**
 ```json
 {
-  "total_themes": 31,
+  "total_themes": 45,
   "total_fonts": 13,
   "themes": {
     "green": { "name": "Matrix Phosphor Green", "category": "full", ... },
