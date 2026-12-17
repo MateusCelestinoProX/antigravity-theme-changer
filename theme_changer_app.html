@@ -278,6 +278,29 @@
       background: rgba(52, 211, 153, 0.2);
     }
 
+    .btn-bg-dynamic {
+      border-color: rgba(167, 139, 250, 0.35);
+      background: rgba(167, 139, 250, 0.1);
+      color: #c4b5fd;
+    }
+
+    .btn-bg-dynamic:hover {
+      background: rgba(167, 139, 250, 0.2);
+    }
+
+    .btn-bg-dynamic.active {
+      border-color: #a78bfa;
+      background: rgba(167, 139, 250, 0.28);
+      color: #ede9fe;
+      box-shadow: 0 0 14px rgba(167, 139, 250, 0.28);
+    }
+
+    .bg-badge-indicator.is-dynamic {
+      border-color: rgba(167, 139, 250, 0.7);
+      background: linear-gradient(135deg, rgba(167, 139, 250, 0.35), rgba(99, 102, 241, 0.35));
+      color: #ede9fe;
+    }
+
     /* Grid de Shaders */
     .bg-grid {
       display: grid;
@@ -4214,6 +4237,9 @@
           </div>
 
           <div class="bg-quick-actions">
+            <button type="button" class="btn-bg-action btn-bg-dynamic" id="btnBgDynamicToggle" onclick="toggleDynamicBackground()">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/></svg> Dinâmico (10s)
+            </button>
             <button type="button" class="btn-bg-action" onclick="randomizeBackground()">
               <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 3 21 3 21 8"/><line x1="4" y1="20" x2="21" y2="3"/><polyline points="21 16 21 21 16 21"/><line x1="15" y1="15" x2="21" y2="21"/><line x1="4" y1="4" x2="9" y2="9"/></svg> Sortear Aleatório
             </button>
@@ -7767,8 +7793,11 @@
     // =========================================================
     // MCP OS & XXX-OS WEBGL BACKGROUNDS & LIQUID GLASS ENGINE
     // =========================================================
+    const BG_DYNAMIC_INTERVAL_MS = 10000;
     let currentBgPreset = localStorage.getItem('antigravity_bg_preset') || 'strands';
     let currentBgSpeed = parseFloat(localStorage.getItem('antigravity_bg_speed') || '1.0');
+    let bgDynamicEnabled = localStorage.getItem('antigravity_bg_dynamic') !== 'false';
+    let bgDynamicTimer = null;
 
     function initBackgroundSystem() {
       const speedSlider = document.getElementById('bgSpeedSlider');
@@ -7776,8 +7805,83 @@
       if (speedSlider) speedSlider.value = currentBgSpeed;
       if (speedLabel) speedLabel.textContent = currentBgSpeed.toFixed(1) + 'x';
 
+      if (bgDynamicEnabled && currentBgPreset === 'none') {
+        currentBgPreset = 'strands';
+        localStorage.setItem('antigravity_bg_preset', currentBgPreset);
+      }
+
       renderBackgroundGrid();
+      updateDynamicBgUI();
       applyBackgroundPreset(currentBgPreset, false);
+
+      if (bgDynamicEnabled) {
+        startDynamicBackgroundTimer();
+      }
+    }
+
+    function getDynamicBackgroundPresets() {
+      return (window.ANTIGRAVITY_BG_PRESETS || []).filter(p => p.id !== 'none');
+    }
+
+    function updateDynamicBgUI() {
+      const dynBtn = document.getElementById('btnBgDynamicToggle');
+      if (dynBtn) {
+        dynBtn.classList.toggle('active', bgDynamicEnabled);
+        dynBtn.innerHTML = bgDynamicEnabled
+          ? '<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/></svg> Dinâmico (10s): Ativo'
+          : '<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/></svg> Dinâmico (10s): Off';
+      }
+      const topbarBadge = document.getElementById('topbarBgBadge');
+      if (topbarBadge) {
+        topbarBadge.classList.toggle('is-dynamic', bgDynamicEnabled && currentBgPreset !== 'none');
+      }
+    }
+
+    function startDynamicBackgroundTimer() {
+      stopDynamicBackgroundTimer();
+      bgDynamicTimer = setInterval(() => {
+        if (!document.hidden && bgDynamicEnabled) {
+          advanceDynamicBackground();
+        }
+      }, BG_DYNAMIC_INTERVAL_MS);
+    }
+
+    function stopDynamicBackgroundTimer() {
+      if (bgDynamicTimer) {
+        clearInterval(bgDynamicTimer);
+        bgDynamicTimer = null;
+      }
+    }
+
+    function advanceDynamicBackground() {
+      const presets = getDynamicBackgroundPresets();
+      if (!presets.length) return;
+      const currentIdx = presets.findIndex(p => p.id === currentBgPreset);
+      const nextPreset = presets[(currentIdx + 1) % presets.length];
+      selectBackgroundPreset(nextPreset.id, false, true);
+    }
+
+    function setDynamicBackground(enabled, showToastMsg = true) {
+      bgDynamicEnabled = Boolean(enabled);
+      localStorage.setItem('antigravity_bg_dynamic', String(bgDynamicEnabled));
+      if (bgDynamicEnabled) {
+        if (currentBgPreset === 'none') {
+          selectBackgroundPreset('strands', false, true);
+        } else {
+          applyBackgroundPreset(currentBgPreset, false);
+        }
+        startDynamicBackgroundTimer();
+        if (showToastMsg) showToast('Background Dinâmico (10s) ativado', 'success');
+      } else {
+        stopDynamicBackgroundTimer();
+        applyBackgroundPreset(currentBgPreset, false);
+        if (showToastMsg) showToast('Background Dinâmico desativado', 'info');
+      }
+      updateDynamicBgUI();
+    }
+
+    function toggleDynamicBackground() {
+      setDynamicBackground(!bgDynamicEnabled, true);
     }
 
     function openBackgroundModal() {
@@ -7857,11 +7961,17 @@
       return grads[id] || 'linear-gradient(135deg, #1E293B, #334155)';
     }
 
-    function selectBackgroundPreset(id) {
+    function selectBackgroundPreset(id, showToastMsg = true, fromDynamic = false) {
+      if (!fromDynamic && bgDynamicEnabled) {
+        bgDynamicEnabled = false;
+        localStorage.setItem('antigravity_bg_dynamic', 'false');
+        stopDynamicBackgroundTimer();
+      }
       currentBgPreset = id;
       localStorage.setItem('antigravity_bg_preset', id);
-      applyBackgroundPreset(id, true);
+      applyBackgroundPreset(id, showToastMsg);
       renderBackgroundGrid();
+      updateDynamicBgUI();
     }
 
     function applyBackgroundPreset(id, showToastMsg = false) {
@@ -7869,7 +7979,9 @@
       const presets = window.ANTIGRAVITY_BG_PRESETS || [];
       const found = presets.find(p => p.id === id);
       if (topbarBadge && found) {
-        topbarBadge.textContent = found.name;
+        topbarBadge.textContent = (bgDynamicEnabled && id !== 'none')
+          ? `Auto 10s • ${found.name}`
+          : found.name;
       }
 
       const webglContainer = document.getElementById('bg-webgl-container');
