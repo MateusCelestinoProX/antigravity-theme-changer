@@ -3,26 +3,188 @@ import { Renderer, Program, Mesh, Color, Triangle, RenderTarget, Camera, Transfo
 // ============================================================================
 // ANTIGRAVITY THEME STUDIO — OPTIMIZED WEBGL ENGINE (FROM MCP OS)
 // Ultra-optimized for minimal GPU & RAM footprint:
-// 1. DPR Clamping (1.15x) -> Reduz mais de 60% da carga de fragment shader na GPU Retina
+// 1. DPR Clamping (<= 0.7 / max 1.0) -> Reduz >70% da carga de fragment shader
 // 2. WEBGL_lose_context -> Liberação imediata de VRAM ao trocar/pausar shaders
-// 3. Page Visibility API -> Pausa de renderização quando em segundo plano
+// 3. Event-driven Pause + 30 FPS cap / ~10.5 FPS unfocused / 0 FPS hidden/offscreen
 // ============================================================================
 
-export const OPTIMIZED_DPR = Math.min(window.devicePixelRatio || 1, 1.15);
-let isPageVisible = !document.hidden;
+let currentBgSession = 0;
+let isPageVisible = typeof document !== 'undefined' ? !document.hidden : true;
+let isWindowFocused = typeof document !== 'undefined' && typeof document.hasFocus === 'function' ? document.hasFocus() : true;
+let isCanvasVisible = true;
+let bgContainerObserver = null;
+const pendingResumeCallbacks = new Set();
 
-document.addEventListener('visibilitychange', () => {
-  isPageVisible = !document.hidden;
-});
+export const getOptimizedDPR = () => {
+  if (typeof window !== 'undefined') {
+    try {
+      const override = Number(window.localStorage && window.localStorage.getItem('feishin_shader_dpr'));
+      if (Number.isFinite(override) && override > 0) {
+        return Math.min(1.0, Math.max(0.25, override));
+      }
+    } catch (e) {}
+    const dpr = window.devicePixelRatio || 1;
+    return Math.min(1.0, dpr > 1.5 ? 0.5 : 0.7);
+  }
+  return 0.5;
+};
+
+export const OPTIMIZED_DPR = getOptimizedDPR();
+
+const readConfiguredFps = () => {
+  if (typeof window !== 'undefined') {
+    try {
+      const saved = Number(window.localStorage && window.localStorage.getItem('feishin_shader_fps'));
+      if (Number.isFinite(saved) && saved > 0) return Math.min(60, Math.max(1, saved));
+    } catch (e) {}
+  }
+  return 30;
+};
+
+let targetShaderFps = readConfiguredFps();
+const BLURRED_FRAME_INTERVAL = 95; // ~10.5 FPS when blurred/unfocused
+
+const isEngineSuspended = () => {
+  if (!isPageVisible || !isCanvasVisible) return true;
+  if (typeof document !== 'undefined' && document.hidden) return true;
+  if (typeof window !== 'undefined') {
+    if (window.__PAUSE_WEBGL_SHADERS__) return true;
+    if (window.__MODAL_OPEN_PAUSE__) return true;
+  }
+  return false;
+};
+
+const flushPendingResumeCallbacks = () => {
+  if (pendingResumeCallbacks.size === 0 || isEngineSuspended()) return;
+  const pending = Array.from(pendingResumeCallbacks);
+  pendingResumeCallbacks.clear();
+  for (const state of pending) {
+    if (!state.cancelled && state.session === currentBgSession) {
+      requestAnimationFrame(state.callback);
+    }
+  }
+};
+
+const observeBgContainer = (container) => {
+  if (typeof IntersectionObserver === 'undefined' || !container) return;
+  if (bgContainerObserver) {
+    try { bgContainerObserver.disconnect(); } catch (e) {}
+  }
+  bgContainerObserver = new IntersectionObserver((entries) => {
+    const visible = entries.some((entry) => entry.isIntersecting || entry.intersectionRatio > 0);
+    isCanvasVisible = visible;
+    if (visible) flushPendingResumeCallbacks();
+  }, { threshold: 0.01 });
+  bgContainerObserver.observe(container);
+};
+
+if (typeof window !== 'undefined') {
+  window.resumeWebGLBackground = flushPendingResumeCallbacks;
+  window.__SET_SHADER_FPS__ = (fps) => {
+    const parsed = Number(fps);
+    if (Number.isFinite(parsed) && parsed > 0) {
+      targetShaderFps = Math.min(60, Math.max(1, parsed));
+      try { window.localStorage && window.localStorage.setItem('feishin_shader_fps', String(targetShaderFps)); } catch (e) {}
+    } else {
+      targetShaderFps = 30;
+      try { window.localStorage && window.localStorage.removeItem('feishin_shader_fps'); } catch (e) {}
+    }
+    flushPendingResumeCallbacks();
+    return targetShaderFps;
+  };
+
+  for (const propName of ['__PAUSE_WEBGL_SHADERS__', '__MODAL_OPEN_PAUSE__']) {
+    const desc = Object.getOwnPropertyDescriptor(window, propName);
+    if (!desc || desc.configurable) {
+      let internalVal = Boolean(window[propName]);
+      Object.defineProperty(window, propName, {
+        configurable: true,
+        enumerable: true,
+        get: () => internalVal,
+        set: (val) => {
+          const next = Boolean(val);
+          const wasPaused = internalVal;
+          internalVal = next;
+          if (wasPaused && !next) flushPendingResumeCallbacks();
+        }
+      });
+    }
+  }
+
+  window.addEventListener('focus', () => {
+    isWindowFocused = true;
+    flushPendingResumeCallbacks();
+  }, { passive: true });
+
+  window.addEventListener('blur', () => {
+    isWindowFocused = false;
+  }, { passive: true });
+}
+
+if (typeof document !== 'undefined') {
+  document.addEventListener('visibilitychange', () => {
+    isPageVisible = !document.hidden;
+    if (isPageVisible) flushPendingResumeCallbacks();
+  }, { passive: true });
+}
+
+const nativeRAF = (typeof window !== 'undefined' ? window.requestAnimationFrame.bind(window) : (cb) => setTimeout(cb, 33));
+const nativeCAF = (typeof window !== 'undefined' ? window.cancelAnimationFrame.bind(window) : (id) => clearTimeout(id));
+let nextRafHandle = 1;
+const activeRafHandles = new Map();
+let lastBgFrameGlobal = 0;
+
+const cancelAnimationFrame = (handle) => {
+  const state = activeRafHandles.get(handle);
+  if (state) {
+    state.cancelled = true;
+    if (state.nativeId) nativeCAF(state.nativeId);
+    activeRafHandles.delete(handle);
+  } else if (handle) {
+    nativeCAF(handle);
+  }
+};
+
+const requestAnimationFrame = (callback) => {
+  const session = currentBgSession;
+  const handle = nextRafHandle++;
+  const state = { nativeId: 0, cancelled: false, session, callback };
+  activeRafHandles.set(handle, state);
+
+  const tick = (time) => {
+    if (state.cancelled || session !== currentBgSession) {
+      activeRafHandles.delete(handle);
+      return;
+    }
+    if (isEngineSuspended()) {
+      pendingResumeCallbacks.add(state);
+      return;
+    }
+    const focused = isWindowFocused && (typeof document === 'undefined' || typeof document.hasFocus !== 'function' || document.hasFocus());
+    const activeInterval = 1000 / targetShaderFps;
+    const effectiveInterval = !focused ? Math.max(BLURRED_FRAME_INTERVAL, activeInterval) : activeInterval;
+    const delta = time - lastBgFrameGlobal;
+    if (delta < effectiveInterval - 1.5) {
+      state.nativeId = nativeRAF(tick);
+      return;
+    }
+    lastBgFrameGlobal = time;
+    activeRafHandles.delete(handle);
+    callback(time);
+  };
+
+  state.nativeId = nativeRAF(tick);
+  return handle;
+};
 
 function createOptimizedRenderer(opts = {}) {
   return new Renderer({
-    dpr: OPTIMIZED_DPR,
-    powerPreference: 'high-performance',
-    ...opts
+    ...opts,
+    dpr: getOptimizedDPR(),
+    antialias: false,
+    powerPreference: 'low-power'
   });
 }
-
 // Store active cleanup function for WebGL background
 let currentCleanup = null;
 let currentActiveType = null;
@@ -223,7 +385,7 @@ function initStrands(ctn, opts = {}) {
   const dispersion = opts.dispersion ?? 1;
   const glassSize = opts.glassSize ?? 1;
 
-  const renderer = createOptimizedRenderer({ alpha: true, premultipliedAlpha: true, antialias: true });
+  const renderer = createOptimizedRenderer({ alpha: true, premultipliedAlpha: true, antialias: false });
   const gl = renderer.gl;
   gl.clearColor(0, 0, 0, 0);
   gl.enable(gl.BLEND);
@@ -345,7 +507,7 @@ function initSideRays(ctn, opts = {}) {
   const opacity = opts.opacity ?? 1.0;
 
   const renderer = createOptimizedRenderer({
-    dpr: Math.min(window.devicePixelRatio, 2),
+    dpr: getOptimizedDPR(),
     alpha: true
   });
   const gl = renderer.gl;
@@ -444,7 +606,7 @@ void main() {
 
   const updateSize = () => {
     if (!ctn || !renderer) return;
-    renderer.dpr = Math.min(window.devicePixelRatio, 2);
+    renderer.dpr = getOptimizedDPR();
     const w = ctn.clientWidth || window.innerWidth;
     const h = ctn.clientHeight || window.innerHeight;
     renderer.setSize(w, h);
@@ -587,13 +749,13 @@ function initPlasmaWave(ctn, opts = {}) {
 
   const renderer = createOptimizedRenderer({
     alpha: true,
-    dpr: Math.min(window.devicePixelRatio, 1.5),
+    dpr: getOptimizedDPR(),
     antialias: false,
     depth: false,
     stencil: false,
     premultipliedAlpha: false,
     preserveDrawingBuffer: false,
-    powerPreference: 'high-performance'
+    powerPreference: 'low-power'
   });
 
   const gl = renderer.gl;
@@ -857,9 +1019,9 @@ function initFerrofluid(ctn, opts = {}) {
   const mouseDampening = opts.mouseDampening ?? 0.15;
 
   const renderer = createOptimizedRenderer({
-    dpr: window.devicePixelRatio || 1,
+    dpr: getOptimizedDPR(),
     alpha: true,
-    antialias: true
+    antialias: false
   });
   const gl = renderer.gl;
   const canvas = gl.canvas;
@@ -1102,7 +1264,7 @@ function initSoftAurora(ctn, opts = {}) {
   const mouseInfluence = opts.mouseInfluence ?? 0.25;
 
   const renderer = createOptimizedRenderer({
-    dpr: Math.min(window.devicePixelRatio, 2),
+    dpr: getOptimizedDPR(),
     alpha: true
   });
   const gl = renderer.gl;
@@ -1324,7 +1486,7 @@ function initDither(ctn, opts = {}) {
   const enableMouse = opts.enableMouseInteraction ?? true;
   const mouseRadius = opts.mouseRadius ?? 0.3;
 
-  const renderer = createOptimizedRenderer({ alpha: true, antialias: true });
+  const renderer = createOptimizedRenderer({ alpha: true, antialias: false });
   const gl = renderer.gl;
   gl.canvas.style.width = '100%';
   gl.canvas.style.height = '100%';
@@ -1495,7 +1657,7 @@ function initDarkVeil(ctn, opts = {}) {
   const resolutionScale = opts.resolutionScale ?? 1;
 
   const renderer = createOptimizedRenderer({
-    dpr: Math.min(window.devicePixelRatio, 2),
+    dpr: getOptimizedDPR(),
     alpha: true
   });
 
@@ -1561,6 +1723,8 @@ window.renderWebGLBackground = function(type) {
   const container = document.getElementById('bg-webgl-container');
   if (!container) return;
 
+  currentBgSession++; pendingResumeCallbacks.clear(); activeRafHandles.clear();
+  observeBgContainer(container);
   container.style.display = 'block';
   container.style.opacity = '1';
 
@@ -1738,6 +1902,8 @@ window.renderWebGLBackground = function(type) {
 };
 
 window.stopWebGLBackground = function() {
+  currentBgSession++; pendingResumeCallbacks.clear(); activeRafHandles.clear();
+  if (bgContainerObserver) { try { bgContainerObserver.disconnect(); } catch(e) {} bgContainerObserver = null; }
   const container = document.getElementById('bg-webgl-container');
   if (currentCleanup) {
     try {
@@ -1801,7 +1967,7 @@ function initAcidSquares(ctn, opts = {}) {
 
   const renderer = createOptimizedRenderer({
     webgl: 2, alpha: true, premultipliedAlpha: true, antialias: false,
-    dpr: Math.min(window.devicePixelRatio || 1, 2)
+    dpr: getOptimizedDPR()
   });
   const gl = renderer.gl; gl.clearColor(0, 0, 0, 0);
   const canvas = gl.canvas; canvas.style.width = '100%'; canvas.style.height = '100%'; canvas.style.display = 'block';
@@ -1936,7 +2102,7 @@ function initWebThreads(ctn, opts = {}) {
 
   const renderer = createOptimizedRenderer({
     webgl: 2, alpha: true, premultipliedAlpha: true, antialias: false,
-    dpr: Math.min(window.devicePixelRatio || 1, 2)
+    dpr: getOptimizedDPR()
   });
   const gl = renderer.gl; gl.clearColor(0, 0, 0, 0);
   const canvas = gl.canvas; canvas.style.width = '100%'; canvas.style.height = '100%'; canvas.style.display = 'block';
@@ -2185,7 +2351,7 @@ function initMoltenMetal(ctn, opts = {}) {
 
   const renderer = createOptimizedRenderer({
     webgl: 2, alpha: true, premultipliedAlpha: true, antialias: false,
-    dpr: Math.min(window.devicePixelRatio || 1, 2)
+    dpr: getOptimizedDPR()
   });
   const gl = renderer.gl; gl.clearColor(0, 0, 0, 0);
   const canvas = gl.canvas; canvas.style.width = '100%'; canvas.style.height = '100%'; canvas.style.display = 'block';
@@ -2298,7 +2464,7 @@ function initTopography(ctn, opts = {}) {
 
   const renderer = createOptimizedRenderer({
     webgl: 2, alpha: true, premultipliedAlpha: true, antialias: false,
-    dpr: Math.min(window.devicePixelRatio || 1, 2)
+    dpr: getOptimizedDPR()
   });
   const gl = renderer.gl; gl.clearColor(0, 0, 0, 0);
   const canvas = gl.canvas; canvas.style.width = '100%'; canvas.style.height = '100%'; canvas.style.display = 'block';
@@ -2445,7 +2611,7 @@ function initLightTunnel(ctn, opts = {}) {
 
   const renderer = createOptimizedRenderer({
     webgl: 2, alpha: true, premultipliedAlpha: true, antialias: false,
-    dpr: Math.min(window.devicePixelRatio || 1, 2)
+    dpr: getOptimizedDPR()
   });
   const gl = renderer.gl; gl.clearColor(0, 0, 0, 0);
   const canvas = gl.canvas; canvas.style.width = '100%'; canvas.style.height = '100%'; canvas.style.display = 'block';

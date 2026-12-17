@@ -161,7 +161,19 @@
       "file_type": "code",
       "norm_label": "buildstrandspalette()",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L195"
+      "source_location": "L357"
+    },
+    {
+      "id": "js_webgl_backgrounds_cancelanimationframe",
+      "label": "cancelAnimationFrame()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 14,
+      "community_name": "js/webgl-backgrounds.js",
+      "file_type": "code",
+      "norm_label": "cancelanimationframe()",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L137"
     },
     {
       "id": "js_webgl_backgrounds_createoptimizedrenderer",
@@ -172,6 +184,30 @@
       "community_name": "js/webgl-backgrounds.js",
       "file_type": "code",
       "norm_label": "createoptimizedrenderer()",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L180"
+    },
+    {
+      "id": "js_webgl_backgrounds_flushpendingresumecallbacks",
+      "label": "flushPendingResumeCallbacks()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 14,
+      "community_name": "js/webgl-backgrounds.js",
+      "file_type": "code",
+      "norm_label": "flushpendingresumecallbacks()",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L57"
+    },
+    {
+      "id": "js_webgl_backgrounds_getoptimizeddpr",
+      "label": "getOptimizedDPR()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 14,
+      "community_name": "js/webgl-backgrounds.js",
+      "file_type": "code",
+      "norm_label": "getoptimizeddpr()",
       "source_file": "js/webgl-backgrounds.js",
       "source_location": "L18"
     },
@@ -185,7 +221,7 @@
       "file_type": "code",
       "norm_label": "hextorgb()",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L320"
+      "source_location": "L482"
     },
     {
       "id": "js_webgl_backgrounds_hextorgbarr",
@@ -197,7 +233,7 @@
       "file_type": "code",
       "norm_label": "hextorgbarr()",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L1769"
+      "source_location": "L1935"
     },
     {
       "id": "js_webgl_backgrounds_hextovec4arr",
@@ -209,7 +245,7 @@
       "file_type": "code",
       "norm_label": "hextovec4arr()",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L1775"
+      "source_location": "L1941"
     },
     {
       "id": "js_webgl_backgrounds_initacidsquares",
@@ -221,7 +257,7 @@
       "file_type": "code",
       "norm_label": "initacidsquares()",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L1792"
+      "source_location": "L1958"
     },
     {
       "id": "js_webgl_backgrounds_initbalatro",
@@ -233,7 +269,7 @@
       "file_type": "code",
       "norm_label": "initbalatro()",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L2069"
+      "source_location": "L2235"
     },
     {
       "id": "js_webgl_backgrounds_initbalatro_update",
@@ -245,7 +281,7 @@
       "file_type": "code",
       "norm_label": "update()",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L2152"
+      "source_location": "L2318"
     },
     {
       "id": "js_webgl_backgrounds_initdarkveil",
@@ -257,7 +293,7 @@
       "file_type": "code",
       "norm_label": "initdarkveil()",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L1488"
+      "source_location": "L1650"
     },
     {
       "id": "js_webgl_backgrounds_initdither",
@@ -269,7 +305,7 @@
       "file_type": "code",
       "norm_label": "initdither()",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L1317"
+      "source_location": "L1479"
     },
     {
       "id": "js_webgl_backgrounds_initdither_resize",
@@ -281,7 +317,7 @@
       "file_type": "code",
       "norm_label": "resize()",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L1367"
+      "source_location": "L1529"
     },
     {
       "id": "js_webgl_backgrounds_initferrofluid",
@@ -293,7 +329,7 @@
       "file_type": "code",
       "norm_label": "initferrofluid()",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L842"
+      "source_location": "L1004"
     },
     {
       "id": "js_webgl_backgrounds_initlighttunnel",
@@ -305,7 +341,7 @@
       "file_type": "code",
       "norm_label": "initlighttunnel()",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L2438"
+      "source_location": "L2604"
     },
     {
       "id": "js_webgl_backgrounds_initmoltenmetal",
@@ -317,7 +353,7 @@
       "file_type": "code",
       "norm_label": "initmoltenmetal()",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L2177"
+      "source_location": "L2343"
     },
     {
       "id": "js_webgl_backgrounds_initplasmawave",
@@ -329,7 +365,7 @@
       "file_type": "code",
       "norm_label": "initplasmawave()",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L576"
+      "source_location": "L738"
     },
     {
       "id": "js_webgl_backgrounds_initplasmawave_resize",
@@ -341,7 +377,7 @@
       "file_type": "code",
       "norm_label": "resize()",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L637"
+      "source_location": "L799"
     },
     {
       "id": "js_webgl_backgrounds_initsiderays",
@@ -353,7 +389,7 @@
       "file_type": "code",
       "norm_label": "initsiderays()",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L334"
+      "source_location": "L496"
     },
     {
       "id": "js_webgl_backgrounds_initsoftaurora",
@@ -365,7 +401,7 @@
       "file_type": "code",
       "norm_label": "initsoftaurora()",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L1088"
+      "source_location": "L1250"
     },
     {
       "id": "js_webgl_backgrounds_initstrands",
@@ -377,7 +413,7 @@
       "file_type": "code",
       "norm_label": "initstrands()",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L206"
+      "source_location": "L368"
     },
     {
       "id": "js_webgl_backgrounds_initstrands_resize",
@@ -389,7 +425,7 @@
       "file_type": "code",
       "norm_label": "resize()",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L280"
+      "source_location": "L442"
     },
     {
       "id": "js_webgl_backgrounds_inittopography",
@@ -401,7 +437,7 @@
       "file_type": "code",
       "norm_label": "inittopography()",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L2290"
+      "source_location": "L2456"
     },
     {
       "id": "js_webgl_backgrounds_initwebthreads",
@@ -413,7 +449,31 @@
       "file_type": "code",
       "norm_label": "initwebthreads()",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L1928"
+      "source_location": "L2094"
+    },
+    {
+      "id": "js_webgl_backgrounds_isenginesuspended",
+      "label": "isEngineSuspended()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 14,
+      "community_name": "js/webgl-backgrounds.js",
+      "file_type": "code",
+      "norm_label": "isenginesuspended()",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L47"
+    },
+    {
+      "id": "js_webgl_backgrounds_observebgcontainer",
+      "label": "observeBgContainer()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 14,
+      "community_name": "js/webgl-backgrounds.js",
+      "file_type": "code",
+      "norm_label": "observebgcontainer()",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L68"
     },
     {
       "id": "js_webgl_backgrounds_origintoflip",
@@ -425,7 +485,7 @@
       "file_type": "code",
       "norm_label": "origintoflip()",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L325"
+      "source_location": "L487"
     },
     {
       "id": "js_webgl_backgrounds_prepferrocolors",
@@ -437,7 +497,31 @@
       "file_type": "code",
       "norm_label": "prepferrocolors()",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L820"
+      "source_location": "L982"
+    },
+    {
+      "id": "js_webgl_backgrounds_readconfiguredfps",
+      "label": "readConfiguredFps()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 14,
+      "community_name": "js/webgl-backgrounds.js",
+      "file_type": "code",
+      "norm_label": "readconfiguredfps()",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L34"
+    },
+    {
+      "id": "js_webgl_backgrounds_requestanimationframe",
+      "label": "requestAnimationFrame()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 14,
+      "community_name": "js/webgl-backgrounds.js",
+      "file_type": "code",
+      "norm_label": "requestanimationframe()",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L148"
     },
     {
       "id": "web_js_ogl_setsize",
@@ -461,7 +545,19 @@
       "file_type": "code",
       "norm_label": "buildstrandspalette()",
       "source_file": "web/js/webgl-backgrounds.js",
-      "source_location": "L195"
+      "source_location": "L357"
+    },
+    {
+      "id": "web_js_webgl_backgrounds_cancelanimationframe",
+      "label": "cancelAnimationFrame()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 15,
+      "community_name": "web/js/webgl-backgrounds.js",
+      "file_type": "code",
+      "norm_label": "cancelanimationframe()",
+      "source_file": "web/js/webgl-backgrounds.js",
+      "source_location": "L137"
     },
     {
       "id": "web_js_webgl_backgrounds_createoptimizedrenderer",
@@ -472,6 +568,30 @@
       "community_name": "web/js/webgl-backgrounds.js",
       "file_type": "code",
       "norm_label": "createoptimizedrenderer()",
+      "source_file": "web/js/webgl-backgrounds.js",
+      "source_location": "L180"
+    },
+    {
+      "id": "web_js_webgl_backgrounds_flushpendingresumecallbacks",
+      "label": "flushPendingResumeCallbacks()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 15,
+      "community_name": "web/js/webgl-backgrounds.js",
+      "file_type": "code",
+      "norm_label": "flushpendingresumecallbacks()",
+      "source_file": "web/js/webgl-backgrounds.js",
+      "source_location": "L57"
+    },
+    {
+      "id": "web_js_webgl_backgrounds_getoptimizeddpr",
+      "label": "getOptimizedDPR()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 15,
+      "community_name": "web/js/webgl-backgrounds.js",
+      "file_type": "code",
+      "norm_label": "getoptimizeddpr()",
       "source_file": "web/js/webgl-backgrounds.js",
       "source_location": "L18"
     },
@@ -485,7 +605,7 @@
       "file_type": "code",
       "norm_label": "hextorgb()",
       "source_file": "web/js/webgl-backgrounds.js",
-      "source_location": "L320"
+      "source_location": "L482"
     },
     {
       "id": "web_js_webgl_backgrounds_hextorgbarr",
@@ -497,7 +617,7 @@
       "file_type": "code",
       "norm_label": "hextorgbarr()",
       "source_file": "web/js/webgl-backgrounds.js",
-      "source_location": "L1769"
+      "source_location": "L1935"
     },
     {
       "id": "web_js_webgl_backgrounds_hextovec4arr",
@@ -509,7 +629,7 @@
       "file_type": "code",
       "norm_label": "hextovec4arr()",
       "source_file": "web/js/webgl-backgrounds.js",
-      "source_location": "L1775"
+      "source_location": "L1941"
     },
     {
       "id": "web_js_webgl_backgrounds_initacidsquares",
@@ -521,7 +641,7 @@
       "file_type": "code",
       "norm_label": "initacidsquares()",
       "source_file": "web/js/webgl-backgrounds.js",
-      "source_location": "L1792"
+      "source_location": "L1958"
     },
     {
       "id": "web_js_webgl_backgrounds_initbalatro",
@@ -533,7 +653,7 @@
       "file_type": "code",
       "norm_label": "initbalatro()",
       "source_file": "web/js/webgl-backgrounds.js",
-      "source_location": "L2069"
+      "source_location": "L2235"
     },
     {
       "id": "web_js_webgl_backgrounds_initbalatro_update",
@@ -545,7 +665,7 @@
       "file_type": "code",
       "norm_label": "update()",
       "source_file": "web/js/webgl-backgrounds.js",
-      "source_location": "L2152"
+      "source_location": "L2318"
     },
     {
       "id": "web_js_webgl_backgrounds_initdarkveil",
@@ -557,7 +677,7 @@
       "file_type": "code",
       "norm_label": "initdarkveil()",
       "source_file": "web/js/webgl-backgrounds.js",
-      "source_location": "L1488"
+      "source_location": "L1650"
     },
     {
       "id": "web_js_webgl_backgrounds_initdither",
@@ -569,7 +689,7 @@
       "file_type": "code",
       "norm_label": "initdither()",
       "source_file": "web/js/webgl-backgrounds.js",
-      "source_location": "L1317"
+      "source_location": "L1479"
     },
     {
       "id": "web_js_webgl_backgrounds_initdither_resize",
@@ -581,7 +701,7 @@
       "file_type": "code",
       "norm_label": "resize()",
       "source_file": "web/js/webgl-backgrounds.js",
-      "source_location": "L1367"
+      "source_location": "L1529"
     },
     {
       "id": "web_js_webgl_backgrounds_initferrofluid",
@@ -593,7 +713,7 @@
       "file_type": "code",
       "norm_label": "initferrofluid()",
       "source_file": "web/js/webgl-backgrounds.js",
-      "source_location": "L842"
+      "source_location": "L1004"
     },
     {
       "id": "web_js_webgl_backgrounds_initlighttunnel",
@@ -605,7 +725,7 @@
       "file_type": "code",
       "norm_label": "initlighttunnel()",
       "source_file": "web/js/webgl-backgrounds.js",
-      "source_location": "L2438"
+      "source_location": "L2604"
     },
     {
       "id": "web_js_webgl_backgrounds_initmoltenmetal",
@@ -617,7 +737,7 @@
       "file_type": "code",
       "norm_label": "initmoltenmetal()",
       "source_file": "web/js/webgl-backgrounds.js",
-      "source_location": "L2177"
+      "source_location": "L2343"
     },
     {
       "id": "web_js_webgl_backgrounds_initplasmawave",
@@ -629,7 +749,7 @@
       "file_type": "code",
       "norm_label": "initplasmawave()",
       "source_file": "web/js/webgl-backgrounds.js",
-      "source_location": "L576"
+      "source_location": "L738"
     },
     {
       "id": "web_js_webgl_backgrounds_initplasmawave_resize",
@@ -641,7 +761,7 @@
       "file_type": "code",
       "norm_label": "resize()",
       "source_file": "web/js/webgl-backgrounds.js",
-      "source_location": "L637"
+      "source_location": "L799"
     },
     {
       "id": "web_js_webgl_backgrounds_initsiderays",
@@ -653,7 +773,7 @@
       "file_type": "code",
       "norm_label": "initsiderays()",
       "source_file": "web/js/webgl-backgrounds.js",
-      "source_location": "L334"
+      "source_location": "L496"
     },
     {
       "id": "web_js_webgl_backgrounds_initsoftaurora",
@@ -665,7 +785,7 @@
       "file_type": "code",
       "norm_label": "initsoftaurora()",
       "source_file": "web/js/webgl-backgrounds.js",
-      "source_location": "L1088"
+      "source_location": "L1250"
     },
     {
       "id": "web_js_webgl_backgrounds_initstrands",
@@ -677,7 +797,7 @@
       "file_type": "code",
       "norm_label": "initstrands()",
       "source_file": "web/js/webgl-backgrounds.js",
-      "source_location": "L206"
+      "source_location": "L368"
     },
     {
       "id": "web_js_webgl_backgrounds_initstrands_resize",
@@ -689,7 +809,7 @@
       "file_type": "code",
       "norm_label": "resize()",
       "source_file": "web/js/webgl-backgrounds.js",
-      "source_location": "L280"
+      "source_location": "L442"
     },
     {
       "id": "web_js_webgl_backgrounds_inittopography",
@@ -701,7 +821,7 @@
       "file_type": "code",
       "norm_label": "inittopography()",
       "source_file": "web/js/webgl-backgrounds.js",
-      "source_location": "L2290"
+      "source_location": "L2456"
     },
     {
       "id": "web_js_webgl_backgrounds_initwebthreads",
@@ -713,7 +833,31 @@
       "file_type": "code",
       "norm_label": "initwebthreads()",
       "source_file": "web/js/webgl-backgrounds.js",
-      "source_location": "L1928"
+      "source_location": "L2094"
+    },
+    {
+      "id": "web_js_webgl_backgrounds_isenginesuspended",
+      "label": "isEngineSuspended()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 15,
+      "community_name": "web/js/webgl-backgrounds.js",
+      "file_type": "code",
+      "norm_label": "isenginesuspended()",
+      "source_file": "web/js/webgl-backgrounds.js",
+      "source_location": "L47"
+    },
+    {
+      "id": "web_js_webgl_backgrounds_observebgcontainer",
+      "label": "observeBgContainer()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 15,
+      "community_name": "web/js/webgl-backgrounds.js",
+      "file_type": "code",
+      "norm_label": "observebgcontainer()",
+      "source_file": "web/js/webgl-backgrounds.js",
+      "source_location": "L68"
     },
     {
       "id": "web_js_webgl_backgrounds_origintoflip",
@@ -725,7 +869,7 @@
       "file_type": "code",
       "norm_label": "origintoflip()",
       "source_file": "web/js/webgl-backgrounds.js",
-      "source_location": "L325"
+      "source_location": "L487"
     },
     {
       "id": "web_js_webgl_backgrounds_prepferrocolors",
@@ -737,7 +881,31 @@
       "file_type": "code",
       "norm_label": "prepferrocolors()",
       "source_file": "web/js/webgl-backgrounds.js",
-      "source_location": "L820"
+      "source_location": "L982"
+    },
+    {
+      "id": "web_js_webgl_backgrounds_readconfiguredfps",
+      "label": "readConfiguredFps()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 15,
+      "community_name": "web/js/webgl-backgrounds.js",
+      "file_type": "code",
+      "norm_label": "readconfiguredfps()",
+      "source_file": "web/js/webgl-backgrounds.js",
+      "source_location": "L34"
+    },
+    {
+      "id": "web_js_webgl_backgrounds_requestanimationframe",
+      "label": "requestAnimationFrame()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 15,
+      "community_name": "web/js/webgl-backgrounds.js",
+      "file_type": "code",
+      "norm_label": "requestanimationframe()",
+      "source_file": "web/js/webgl-backgrounds.js",
+      "source_location": "L148"
     },
     {
       "id": "js_ogl_ai",
@@ -9572,78 +9740,6 @@
       "source_location": "L7"
     },
     {
-      "id": "docs_architecture_1_camada_de_configura\u00e7\u00e3o_do_usu\u00e1rio_config_json",
-      "label": "1. Camada de Configura\u00e7\u00e3o do Usu\u00e1rio (`config.json`)",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "\ud83c\udfdb\ufe0f Arquitetura T\u00e9cnica \u2014 Google Antigravity Theme & Font Engine",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "1. camada de configuracao do usuario (`config.json`)",
-      "source_file": "docs/ARCHITECTURE.md",
-      "source_location": "L54"
-    },
-    {
-      "id": "docs_architecture_1_inje\u00e7\u00e3o_de_fontes_web_via_google_fonts",
-      "label": "1. Inje\u00e7\u00e3o de Fontes Web via Google Fonts",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "\ud83c\udfdb\ufe0f Arquitetura T\u00e9cnica \u2014 Google Antigravity Theme & Font Engine",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "1. injecao de fontes web via google fonts",
-      "source_file": "docs/ARCHITECTURE.md",
-      "source_location": "L135"
-    },
-    {
-      "id": "docs_architecture_2_ativa\u00e7\u00e3o_for\u00e7ada_de_ligaduras",
-      "label": "2. Ativa\u00e7\u00e3o For\u00e7ada de Ligaduras",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "\ud83c\udfdb\ufe0f Arquitetura T\u00e9cnica \u2014 Google Antigravity Theme & Font Engine",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "2. ativacao forcada de ligaduras",
-      "source_file": "docs/ARCHITECTURE.md",
-      "source_location": "L138"
-    },
-    {
-      "id": "docs_architecture_2_camada_do_language_server_antigravity_state_pbtxt",
-      "label": "2. Camada do Language Server (`antigravity_state.pbtxt`)",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "\ud83c\udfdb\ufe0f Arquitetura T\u00e9cnica \u2014 Google Antigravity Theme & Font Engine",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "2. camada do language server (`antigravity_state.pbtxt`)",
-      "source_file": "docs/ARCHITECTURE.md",
-      "source_location": "L71"
-    },
-    {
-      "id": "docs_architecture_3_camada_de_inje\u00e7\u00e3o_em_tempo_real_cdp",
-      "label": "3. Camada de Inje\u00e7\u00e3o em Tempo Real (CDP)",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "\ud83c\udfdb\ufe0f Arquitetura T\u00e9cnica \u2014 Google Antigravity Theme & Font Engine",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "3. camada de injecao em tempo real (cdp)",
-      "source_file": "docs/ARCHITECTURE.md",
-      "source_location": "L75"
-    },
-    {
-      "id": "docs_architecture_3_escopos_de_aplica\u00e7\u00e3o_dual_scope",
-      "label": "3. Escopos de Aplica\u00e7\u00e3o (Dual-Scope)",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "\ud83c\udfdb\ufe0f Arquitetura T\u00e9cnica \u2014 Google Antigravity Theme & Font Engine",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "3. escopos de aplicacao (dual-scope)",
-      "source_file": "docs/ARCHITECTURE.md",
-      "source_location": "L146"
-    },
-    {
       "id": "docs_architecture_arquitetura_do_servidor_local_http_multithread",
       "label": "\ud83c\udf10 Arquitetura do Servidor Local HTTP Multithread",
       "_origin": "ast",
@@ -9726,30 +9822,6 @@
       "norm_label": "\ud83c\udfa8 injecao dinamica de css e gestao de estilos",
       "source_file": "docs/ARCHITECTURE.md",
       "source_location": "L109"
-    },
-    {
-      "id": "docs_architecture_mecanismo_de_tipografia_com_ligaduras_de_c\u00f3digo",
-      "label": "\ud83d\udd24 Mecanismo de Tipografia com Ligaduras de C\u00f3digo",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "\ud83c\udfdb\ufe0f Arquitetura T\u00e9cnica \u2014 Google Antigravity Theme & Font Engine",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "\ud83d\udd24 mecanismo de tipografia com ligaduras de codigo",
-      "source_file": "docs/ARCHITECTURE.md",
-      "source_location": "L131"
-    },
-    {
-      "id": "docs_architecture_motor_de_tripla_sincroniza\u00e7\u00e3o_tri_sync",
-      "label": "\ud83d\udd04 Motor de Tripla Sincroniza\u00e7\u00e3o (Tri-Sync)",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "\ud83c\udfdb\ufe0f Arquitetura T\u00e9cnica \u2014 Google Antigravity Theme & Font Engine",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "\ud83d\udd04 motor de tripla sincronizacao (tri-sync)",
-      "source_file": "docs/ARCHITECTURE.md",
-      "source_location": "L50"
     },
     {
       "id": "docs_architecture_protocolo_de_inje\u00e7\u00e3o_de_contexto",
@@ -10114,52 +10186,52 @@
       "source_location": "L2"
     },
     {
-      "id": "docs_agent_guide",
-      "label": "AGENT_GUIDE.md",
+      "id": "docs_architecture_1_camada_de_configura\u00e7\u00e3o_do_usu\u00e1rio_config_json",
+      "label": "1. Camada de Configura\u00e7\u00e3o do Usu\u00e1rio (`config.json`)",
       "_origin": "ast",
       "community": 12,
-      "community_name": "README.md",
+      "community_name": "\ud83d\udd04 Motor de Tripla Sincroniza\u00e7\u00e3o (Tri-Sync)",
       "file_type": "document",
-      "node_kind": "page",
-      "norm_label": "agent_guide.md",
-      "source_file": "docs/AGENT_GUIDE.md",
-      "source_location": "L1"
-    },
-    {
-      "id": "docs_architecture",
-      "label": "ARCHITECTURE.md",
-      "_origin": "ast",
-      "community": 12,
-      "community_name": "README.md",
-      "file_type": "document",
-      "node_kind": "page",
-      "norm_label": "architecture.md",
+      "node_kind": "heading",
+      "norm_label": "1. camada de configuracao do usuario (`config.json`)",
       "source_file": "docs/ARCHITECTURE.md",
-      "source_location": "L1"
+      "source_location": "L54"
     },
     {
-      "id": "docs_shell_utilities",
-      "label": "SHELL_UTILITIES.md",
+      "id": "docs_architecture_2_camada_do_language_server_antigravity_state_pbtxt",
+      "label": "2. Camada do Language Server (`antigravity_state.pbtxt`)",
       "_origin": "ast",
       "community": 12,
-      "community_name": "README.md",
+      "community_name": "\ud83d\udd04 Motor de Tripla Sincroniza\u00e7\u00e3o (Tri-Sync)",
       "file_type": "document",
-      "node_kind": "page",
-      "norm_label": "shell_utilities.md",
-      "source_file": "docs/SHELL_UTILITIES.md",
-      "source_location": "L1"
+      "node_kind": "heading",
+      "norm_label": "2. camada do language server (`antigravity_state.pbtxt`)",
+      "source_file": "docs/ARCHITECTURE.md",
+      "source_location": "L71"
     },
     {
-      "id": "readme",
-      "label": "README.md",
+      "id": "docs_architecture_3_camada_de_inje\u00e7\u00e3o_em_tempo_real_cdp",
+      "label": "3. Camada de Inje\u00e7\u00e3o em Tempo Real (CDP)",
       "_origin": "ast",
       "community": 12,
-      "community_name": "README.md",
+      "community_name": "\ud83d\udd04 Motor de Tripla Sincroniza\u00e7\u00e3o (Tri-Sync)",
       "file_type": "document",
-      "node_kind": "page",
-      "norm_label": "readme.md",
-      "source_file": "README.md",
-      "source_location": "L1"
+      "node_kind": "heading",
+      "norm_label": "3. camada de injecao em tempo real (cdp)",
+      "source_file": "docs/ARCHITECTURE.md",
+      "source_location": "L75"
+    },
+    {
+      "id": "docs_architecture_motor_de_tripla_sincroniza\u00e7\u00e3o_tri_sync",
+      "label": "\ud83d\udd04 Motor de Tripla Sincroniza\u00e7\u00e3o (Tri-Sync)",
+      "_origin": "ast",
+      "community": 12,
+      "community_name": "\ud83d\udd04 Motor de Tripla Sincroniza\u00e7\u00e3o (Tri-Sync)",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "\ud83d\udd04 motor de tripla sincronizacao (tri-sync)",
+      "source_file": "docs/ARCHITECTURE.md",
+      "source_location": "L50"
     },
     {
       "id": "install",
@@ -10203,6 +10275,17 @@
       "source_location": "L1"
     },
     {
+      "id": "js_webgl_backgrounds_activerafhandles",
+      "label": "activeRafHandles",
+      "_origin": "ast",
+      "community": 14,
+      "community_name": "js/webgl-backgrounds.js",
+      "file_type": "code",
+      "norm_label": "activerafhandles",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L134"
+    },
+    {
       "id": "js_webgl_backgrounds_optimized_dpr",
       "label": "OPTIMIZED_DPR",
       "_origin": "ast",
@@ -10211,7 +10294,29 @@
       "file_type": "code",
       "norm_label": "optimized_dpr",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L11"
+      "source_location": "L32"
+    },
+    {
+      "id": "js_webgl_backgrounds_pendingresumecallbacks",
+      "label": "pendingResumeCallbacks",
+      "_origin": "ast",
+      "community": 14,
+      "community_name": "js/webgl-backgrounds.js",
+      "file_type": "code",
+      "norm_label": "pendingresumecallbacks",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L16"
+    },
+    {
+      "id": "js_webgl_backgrounds_targetshaderfps",
+      "label": "targetShaderFps",
+      "_origin": "ast",
+      "community": 14,
+      "community_name": "js/webgl-backgrounds.js",
+      "file_type": "code",
+      "norm_label": "targetshaderfps",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L44"
     },
     {
       "id": "web_js_webgl_backgrounds",
@@ -10225,6 +10330,17 @@
       "source_location": "L1"
     },
     {
+      "id": "web_js_webgl_backgrounds_activerafhandles",
+      "label": "activeRafHandles",
+      "_origin": "ast",
+      "community": 15,
+      "community_name": "web/js/webgl-backgrounds.js",
+      "file_type": "code",
+      "norm_label": "activerafhandles",
+      "source_file": "web/js/webgl-backgrounds.js",
+      "source_location": "L134"
+    },
+    {
       "id": "web_js_webgl_backgrounds_optimized_dpr",
       "label": "OPTIMIZED_DPR",
       "_origin": "ast",
@@ -10233,7 +10349,41 @@
       "file_type": "code",
       "norm_label": "optimized_dpr",
       "source_file": "web/js/webgl-backgrounds.js",
-      "source_location": "L11"
+      "source_location": "L32"
+    },
+    {
+      "id": "web_js_webgl_backgrounds_pendingresumecallbacks",
+      "label": "pendingResumeCallbacks",
+      "_origin": "ast",
+      "community": 15,
+      "community_name": "web/js/webgl-backgrounds.js",
+      "file_type": "code",
+      "norm_label": "pendingresumecallbacks",
+      "source_file": "web/js/webgl-backgrounds.js",
+      "source_location": "L16"
+    },
+    {
+      "id": "web_js_webgl_backgrounds_targetshaderfps",
+      "label": "targetShaderFps",
+      "_origin": "ast",
+      "community": 15,
+      "community_name": "web/js/webgl-backgrounds.js",
+      "file_type": "code",
+      "norm_label": "targetshaderfps",
+      "source_file": "web/js/webgl-backgrounds.js",
+      "source_location": "L44"
+    },
+    {
+      "id": "docs_agent_guide",
+      "label": "AGENT_GUIDE.md",
+      "_origin": "ast",
+      "community": 2,
+      "community_name": "\ud83e\udd16 Guia Completo do Agente Theme Changer \u2014 Google Antigravity",
+      "file_type": "document",
+      "node_kind": "page",
+      "norm_label": "agent_guide.md",
+      "source_file": "docs/AGENT_GUIDE.md",
+      "source_location": "L1"
     },
     {
       "id": "docs_agent_guide_compreens\u00e3o_de_linguagem_natural",
@@ -10318,6 +10468,42 @@
       "norm_label": "\ud83d\udccc indice",
       "source_file": "docs/AGENT_GUIDE.md",
       "source_location": "L7"
+    },
+    {
+      "id": "docs_architecture",
+      "label": "ARCHITECTURE.md",
+      "_origin": "ast",
+      "community": 2,
+      "community_name": "\ud83e\udd16 Guia Completo do Agente Theme Changer \u2014 Google Antigravity",
+      "file_type": "document",
+      "node_kind": "page",
+      "norm_label": "architecture.md",
+      "source_file": "docs/ARCHITECTURE.md",
+      "source_location": "L1"
+    },
+    {
+      "id": "docs_shell_utilities",
+      "label": "SHELL_UTILITIES.md",
+      "_origin": "ast",
+      "community": 2,
+      "community_name": "\ud83e\udd16 Guia Completo do Agente Theme Changer \u2014 Google Antigravity",
+      "file_type": "document",
+      "node_kind": "page",
+      "norm_label": "shell_utilities.md",
+      "source_file": "docs/SHELL_UTILITIES.md",
+      "source_location": "L1"
+    },
+    {
+      "id": "readme",
+      "label": "README.md",
+      "_origin": "ast",
+      "community": 2,
+      "community_name": "\ud83e\udd16 Guia Completo do Agente Theme Changer \u2014 Google Antigravity",
+      "file_type": "document",
+      "node_kind": "page",
+      "norm_label": "readme.md",
+      "source_file": "README.md",
+      "source_location": "L1"
     },
     {
       "id": "docs_agent_selector_restoration",
@@ -10485,52 +10671,52 @@
       "source_location": "L2"
     },
     {
-      "id": "readme_1_modos_de_destino_flex\u00edveis",
-      "label": "\ud83c\udfaf 1. Modos de Destino Flex\u00edveis",
+      "id": "docs_architecture_1_inje\u00e7\u00e3o_de_fontes_web_via_google_fonts",
+      "label": "1. Inje\u00e7\u00e3o de Fontes Web via Google Fonts",
       "_origin": "ast",
       "community": 39,
-      "community_name": "\u26a1 Agendador & Fila de Mensagens Aut\u00f4noma",
+      "community_name": "\ud83d\udd24 Mecanismo de Tipografia com Ligaduras de C\u00f3digo",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "\ud83c\udfaf 1. modos de destino flexiveis",
-      "source_file": "README.md",
-      "source_location": "L95"
+      "norm_label": "1. injecao de fontes web via google fonts",
+      "source_file": "docs/ARCHITECTURE.md",
+      "source_location": "L135"
     },
     {
-      "id": "readme_2_gatilhos_de_execu\u00e7\u00e3o_inteligentes",
-      "label": "\u23f1\ufe0f 2. Gatilhos de Execu\u00e7\u00e3o Inteligentes",
+      "id": "docs_architecture_2_ativa\u00e7\u00e3o_for\u00e7ada_de_ligaduras",
+      "label": "2. Ativa\u00e7\u00e3o For\u00e7ada de Ligaduras",
       "_origin": "ast",
       "community": 39,
-      "community_name": "\u26a1 Agendador & Fila de Mensagens Aut\u00f4noma",
+      "community_name": "\ud83d\udd24 Mecanismo de Tipografia com Ligaduras de C\u00f3digo",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "\u23f1\ufe0f 2. gatilhos de execucao inteligentes",
-      "source_file": "README.md",
-      "source_location": "L103"
+      "norm_label": "2. ativacao forcada de ligaduras",
+      "source_file": "docs/ARCHITECTURE.md",
+      "source_location": "L138"
     },
     {
-      "id": "readme_3_anexos_universais_de_contexto",
-      "label": "\ud83d\udcce 3. Anexos Universais de Contexto",
+      "id": "docs_architecture_3_escopos_de_aplica\u00e7\u00e3o_dual_scope",
+      "label": "3. Escopos de Aplica\u00e7\u00e3o (Dual-Scope)",
       "_origin": "ast",
       "community": 39,
-      "community_name": "\u26a1 Agendador & Fila de Mensagens Aut\u00f4noma",
+      "community_name": "\ud83d\udd24 Mecanismo de Tipografia com Ligaduras de C\u00f3digo",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "\ud83d\udcce 3. anexos universais de contexto",
-      "source_file": "README.md",
-      "source_location": "L109"
+      "norm_label": "3. escopos de aplicacao (dual-scope)",
+      "source_file": "docs/ARCHITECTURE.md",
+      "source_location": "L146"
     },
     {
-      "id": "readme_agendador_fila_de_mensagens_aut\u00f4noma",
-      "label": "\u26a1 Agendador & Fila de Mensagens Aut\u00f4noma",
+      "id": "docs_architecture_mecanismo_de_tipografia_com_ligaduras_de_c\u00f3digo",
+      "label": "\ud83d\udd24 Mecanismo de Tipografia com Ligaduras de C\u00f3digo",
       "_origin": "ast",
       "community": 39,
-      "community_name": "\u26a1 Agendador & Fila de Mensagens Aut\u00f4noma",
+      "community_name": "\ud83d\udd24 Mecanismo de Tipografia com Ligaduras de C\u00f3digo",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "\u26a1 agendador & fila de mensagens autonoma",
-      "source_file": "README.md",
-      "source_location": "L91"
+      "norm_label": "\ud83d\udd24 mecanismo de tipografia com ligaduras de codigo",
+      "source_file": "docs/ARCHITECTURE.md",
+      "source_location": "L131"
     },
     {
       "id": "tests_test_theme_changer",
@@ -10807,54 +10993,6 @@
       "norm_label": "\ud83c\udfaf gramatica de comandos do agente",
       "source_file": "docs/AGENT_GUIDE.md",
       "source_location": "L54"
-    },
-    {
-      "id": "readme_1_temas_full_monocrom\u00e1ticos_9_op\u00e7\u00f5es",
-      "label": "\u26a1 1. Temas Full Monocrom\u00e1ticos (9 Op\u00e7\u00f5es)",
-      "_origin": "ast",
-      "community": 44,
-      "community_name": "\ud83c\udfa8 Cat\u00e1logo de 45 Temas de Elite",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "\u26a1 1. temas full monocromaticos (9 opcoes)",
-      "source_file": "README.md",
-      "source_location": "L169"
-    },
-    {
-      "id": "readme_2_temas_dark_velvet_tinted_15_op\u00e7\u00f5es",
-      "label": "\ud83c\udf19 2. Temas Dark Velvet Tinted (15 Op\u00e7\u00f5es)",
-      "_origin": "ast",
-      "community": 44,
-      "community_name": "\ud83c\udfa8 Cat\u00e1logo de 45 Temas de Elite",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "\ud83c\udf19 2. temas dark velvet tinted (15 opcoes)",
-      "source_file": "README.md",
-      "source_location": "L182"
-    },
-    {
-      "id": "readme_3_temas_light_luminary_ultra_saturados_21_op\u00e7\u00f5es",
-      "label": "\u2600\ufe0f 3. Temas Light Luminary Ultra-Saturados (21 Op\u00e7\u00f5es)",
-      "_origin": "ast",
-      "community": 44,
-      "community_name": "\ud83c\udfa8 Cat\u00e1logo de 45 Temas de Elite",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "\u2600\ufe0f 3. temas light luminary ultra-saturados (21 opcoes)",
-      "source_file": "README.md",
-      "source_location": "L201"
-    },
-    {
-      "id": "readme_cat\u00e1logo_de_45_temas_de_elite",
-      "label": "\ud83c\udfa8 Cat\u00e1logo de 45 Temas de Elite",
-      "_origin": "ast",
-      "community": 44,
-      "community_name": "\ud83c\udfa8 Cat\u00e1logo de 45 Temas de Elite",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "\ud83c\udfa8 catalogo de 45 temas de elite",
-      "source_file": "README.md",
-      "source_location": "L167"
     },
     {
       "id": "docs_api_reference",
@@ -11217,6 +11355,90 @@
       "source_location": "L74"
     },
     {
+      "id": "readme_1_modos_de_destino_flex\u00edveis",
+      "label": "\ud83c\udfaf 1. Modos de Destino Flex\u00edveis",
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "\ud83c\udf4f Google Antigravity \u2014 Theme Studio & Font Center",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "\ud83c\udfaf 1. modos de destino flexiveis",
+      "source_file": "README.md",
+      "source_location": "L95"
+    },
+    {
+      "id": "readme_1_temas_full_monocrom\u00e1ticos_9_op\u00e7\u00f5es",
+      "label": "\u26a1 1. Temas Full Monocrom\u00e1ticos (9 Op\u00e7\u00f5es)",
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "\ud83c\udf4f Google Antigravity \u2014 Theme Studio & Font Center",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "\u26a1 1. temas full monocromaticos (9 opcoes)",
+      "source_file": "README.md",
+      "source_location": "L169"
+    },
+    {
+      "id": "readme_2_gatilhos_de_execu\u00e7\u00e3o_inteligentes",
+      "label": "\u23f1\ufe0f 2. Gatilhos de Execu\u00e7\u00e3o Inteligentes",
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "\ud83c\udf4f Google Antigravity \u2014 Theme Studio & Font Center",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "\u23f1\ufe0f 2. gatilhos de execucao inteligentes",
+      "source_file": "README.md",
+      "source_location": "L103"
+    },
+    {
+      "id": "readme_2_temas_dark_velvet_tinted_15_op\u00e7\u00f5es",
+      "label": "\ud83c\udf19 2. Temas Dark Velvet Tinted (15 Op\u00e7\u00f5es)",
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "\ud83c\udf4f Google Antigravity \u2014 Theme Studio & Font Center",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "\ud83c\udf19 2. temas dark velvet tinted (15 opcoes)",
+      "source_file": "README.md",
+      "source_location": "L182"
+    },
+    {
+      "id": "readme_3_anexos_universais_de_contexto",
+      "label": "\ud83d\udcce 3. Anexos Universais de Contexto",
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "\ud83c\udf4f Google Antigravity \u2014 Theme Studio & Font Center",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "\ud83d\udcce 3. anexos universais de contexto",
+      "source_file": "README.md",
+      "source_location": "L109"
+    },
+    {
+      "id": "readme_3_temas_light_luminary_ultra_saturados_21_op\u00e7\u00f5es",
+      "label": "\u2600\ufe0f 3. Temas Light Luminary Ultra-Saturados (21 Op\u00e7\u00f5es)",
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "\ud83c\udf4f Google Antigravity \u2014 Theme Studio & Font Center",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "\u2600\ufe0f 3. temas light luminary ultra-saturados (21 opcoes)",
+      "source_file": "README.md",
+      "source_location": "L201"
+    },
+    {
+      "id": "readme_agendador_fila_de_mensagens_aut\u00f4noma",
+      "label": "\u26a1 Agendador & Fila de Mensagens Aut\u00f4noma",
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "\ud83c\udf4f Google Antigravity \u2014 Theme Studio & Font Center",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "\u26a1 agendador & fila de mensagens autonoma",
+      "source_file": "README.md",
+      "source_location": "L91"
+    },
+    {
       "id": "readme_arquitetura_t\u00e9cnica",
       "label": "\ud83c\udfdb\ufe0f Arquitetura T\u00e9cnica",
       "_origin": "ast",
@@ -11239,6 +11461,18 @@
       "norm_label": "\ud83d\udd24 catalogo de 13 fontes com ligaduras",
       "source_file": "README.md",
       "source_location": "L228"
+    },
+    {
+      "id": "readme_cat\u00e1logo_de_45_temas_de_elite",
+      "label": "\ud83c\udfa8 Cat\u00e1logo de 45 Temas de Elite",
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "\ud83c\udf4f Google Antigravity \u2014 Theme Studio & Font Center",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "\ud83c\udfa8 catalogo de 45 temas de elite",
+      "source_file": "README.md",
+      "source_location": "L167"
     },
     {
       "id": "readme_central_de_documenta\u00e7\u00e3o_shell_macos_integrada",
@@ -16236,6 +16470,42 @@
       "weight": 1.0
     },
     {
+      "source": "js_webgl_backgrounds_createoptimizedrenderer",
+      "target": "js_webgl_backgrounds_getoptimizeddpr",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L183",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds_flushpendingresumecallbacks",
+      "target": "js_webgl_backgrounds_isenginesuspended",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L58",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds_flushpendingresumecallbacks",
+      "target": "js_webgl_backgrounds_requestanimationframe",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L63",
+      "weight": 1.0
+    },
+    {
       "source": "js_webgl_backgrounds_initacidsquares",
       "target": "js_webgl_backgrounds_createoptimizedrenderer",
       "relation": "calls",
@@ -16244,7 +16514,19 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L1802",
+      "source_location": "L1968",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds_initacidsquares",
+      "target": "js_webgl_backgrounds_getoptimizeddpr",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L1970",
       "weight": 1.0
     },
     {
@@ -16256,7 +16538,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L1872",
+      "source_location": "L2038",
       "weight": 1.0
     },
     {
@@ -16268,7 +16550,31 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L1890",
+      "source_location": "L2056",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds_initacidsquares",
+      "target": "js_webgl_backgrounds_requestanimationframe",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L2081",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds_initacidsquares",
+      "target": "js_webgl_backgrounds_cancelanimationframe",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L2086",
       "weight": 1.0
     },
     {
@@ -16280,7 +16586,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L2076",
+      "source_location": "L2242",
       "weight": 1.0
     },
     {
@@ -16292,7 +16598,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L2136",
+      "source_location": "L2302",
       "weight": 1.0
     },
     {
@@ -16304,7 +16610,43 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L2149",
+      "source_location": "L2315",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds_initbalatro",
+      "target": "js_webgl_backgrounds_requestanimationframe",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L2323",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds_initbalatro",
+      "target": "js_webgl_backgrounds_cancelanimationframe",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L2335",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds_initbalatro_update",
+      "target": "js_webgl_backgrounds_requestanimationframe",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L2319",
       "weight": 1.0
     },
     {
@@ -16316,7 +16658,19 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L1497",
+      "source_location": "L1659",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds_initdarkveil",
+      "target": "js_webgl_backgrounds_getoptimizeddpr",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L1660",
       "weight": 1.0
     },
     {
@@ -16328,7 +16682,31 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L1533",
+      "source_location": "L1695",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds_initdarkveil",
+      "target": "js_webgl_backgrounds_requestanimationframe",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L1705",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds_initdarkveil",
+      "target": "js_webgl_backgrounds_cancelanimationframe",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L1711",
       "weight": 1.0
     },
     {
@@ -16340,7 +16718,31 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L1327",
+      "source_location": "L1489",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds_initdither",
+      "target": "js_webgl_backgrounds_requestanimationframe",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L1550",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds_initdither",
+      "target": "js_webgl_backgrounds_cancelanimationframe",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L1561",
       "weight": 1.0
     },
     {
@@ -16352,7 +16754,19 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L859",
+      "source_location": "L1021",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds_initferrofluid",
+      "target": "js_webgl_backgrounds_getoptimizeddpr",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L1022",
       "weight": 1.0
     },
     {
@@ -16364,7 +16778,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L872",
+      "source_location": "L1034",
       "weight": 1.0
     },
     {
@@ -16376,7 +16790,31 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L918",
+      "source_location": "L1080",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds_initferrofluid",
+      "target": "js_webgl_backgrounds_requestanimationframe",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L1105",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds_initferrofluid",
+      "target": "js_webgl_backgrounds_cancelanimationframe",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L1128",
       "weight": 1.0
     },
     {
@@ -16388,7 +16826,19 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L2446",
+      "source_location": "L2612",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds_initlighttunnel",
+      "target": "js_webgl_backgrounds_getoptimizeddpr",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L2614",
       "weight": 1.0
     },
     {
@@ -16400,7 +16850,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L2509",
+      "source_location": "L2675",
       "weight": 1.0
     },
     {
@@ -16412,7 +16862,31 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L2523",
+      "source_location": "L2689",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds_initlighttunnel",
+      "target": "js_webgl_backgrounds_requestanimationframe",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L2710",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds_initlighttunnel",
+      "target": "js_webgl_backgrounds_cancelanimationframe",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L2715",
       "weight": 1.0
     },
     {
@@ -16424,7 +16898,19 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L2186",
+      "source_location": "L2352",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds_initmoltenmetal",
+      "target": "js_webgl_backgrounds_getoptimizeddpr",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L2354",
       "weight": 1.0
     },
     {
@@ -16436,7 +16922,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L2246",
+      "source_location": "L2412",
       "weight": 1.0
     },
     {
@@ -16448,7 +16934,31 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L2260",
+      "source_location": "L2426",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds_initmoltenmetal",
+      "target": "js_webgl_backgrounds_requestanimationframe",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L2444",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds_initmoltenmetal",
+      "target": "js_webgl_backgrounds_cancelanimationframe",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L2449",
       "weight": 1.0
     },
     {
@@ -16460,7 +16970,19 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L588",
+      "source_location": "L750",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds_initplasmawave",
+      "target": "js_webgl_backgrounds_getoptimizeddpr",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L752",
       "weight": 1.0
     },
     {
@@ -16472,7 +16994,31 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L613",
+      "source_location": "L775",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds_initplasmawave",
+      "target": "js_webgl_backgrounds_requestanimationframe",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L820",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds_initplasmawave",
+      "target": "js_webgl_backgrounds_cancelanimationframe",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L826",
       "weight": 1.0
     },
     {
@@ -16484,7 +17030,19 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L347",
+      "source_location": "L509",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds_initsiderays",
+      "target": "js_webgl_backgrounds_getoptimizeddpr",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L510",
       "weight": 1.0
     },
     {
@@ -16496,7 +17054,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L423",
+      "source_location": "L585",
       "weight": 1.0
     },
     {
@@ -16508,7 +17066,31 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L428",
+      "source_location": "L590",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds_initsiderays",
+      "target": "js_webgl_backgrounds_requestanimationframe",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L621",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds_initsiderays",
+      "target": "js_webgl_backgrounds_cancelanimationframe",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L630",
       "weight": 1.0
     },
     {
@@ -16520,7 +17102,19 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L1104",
+      "source_location": "L1266",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds_initsoftaurora",
+      "target": "js_webgl_backgrounds_getoptimizeddpr",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L1267",
       "weight": 1.0
     },
     {
@@ -16532,7 +17126,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L1119",
+      "source_location": "L1281",
       "weight": 1.0
     },
     {
@@ -16544,7 +17138,31 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L1143",
+      "source_location": "L1305",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds_initsoftaurora",
+      "target": "js_webgl_backgrounds_requestanimationframe",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L1318",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds_initsoftaurora",
+      "target": "js_webgl_backgrounds_cancelanimationframe",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L1327",
       "weight": 1.0
     },
     {
@@ -16556,7 +17174,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L226",
+      "source_location": "L388",
       "weight": 1.0
     },
     {
@@ -16568,7 +17186,31 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L244",
+      "source_location": "L406",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds_initstrands",
+      "target": "js_webgl_backgrounds_requestanimationframe",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L456",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds_initstrands",
+      "target": "js_webgl_backgrounds_cancelanimationframe",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L469",
       "weight": 1.0
     },
     {
@@ -16580,7 +17222,19 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L2299",
+      "source_location": "L2465",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds_inittopography",
+      "target": "js_webgl_backgrounds_getoptimizeddpr",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L2467",
       "weight": 1.0
     },
     {
@@ -16592,7 +17246,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L2368",
+      "source_location": "L2534",
       "weight": 1.0
     },
     {
@@ -16604,7 +17258,31 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L2388",
+      "source_location": "L2554",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds_inittopography",
+      "target": "js_webgl_backgrounds_requestanimationframe",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L2592",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds_inittopography",
+      "target": "js_webgl_backgrounds_cancelanimationframe",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L2597",
       "weight": 1.0
     },
     {
@@ -16616,7 +17294,19 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L1937",
+      "source_location": "L2103",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds_initwebthreads",
+      "target": "js_webgl_backgrounds_getoptimizeddpr",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L2105",
       "weight": 1.0
     },
     {
@@ -16628,7 +17318,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L2014",
+      "source_location": "L2180",
       "weight": 1.0
     },
     {
@@ -16640,7 +17330,55 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L2032",
+      "source_location": "L2198",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds_initwebthreads",
+      "target": "js_webgl_backgrounds_requestanimationframe",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L2223",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds_initwebthreads",
+      "target": "js_webgl_backgrounds_cancelanimationframe",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L2228",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds_observebgcontainer",
+      "target": "js_webgl_backgrounds_flushpendingresumecallbacks",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L76",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds_requestanimationframe",
+      "target": "js_webgl_backgrounds_isenginesuspended",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L159",
       "weight": 1.0
     },
     {
@@ -22200,6 +22938,42 @@
       "weight": 1.0
     },
     {
+      "source": "web_js_webgl_backgrounds_createoptimizedrenderer",
+      "target": "web_js_webgl_backgrounds_getoptimizeddpr",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "web/js/webgl-backgrounds.js",
+      "source_location": "L183",
+      "weight": 1.0
+    },
+    {
+      "source": "web_js_webgl_backgrounds_flushpendingresumecallbacks",
+      "target": "web_js_webgl_backgrounds_isenginesuspended",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "web/js/webgl-backgrounds.js",
+      "source_location": "L58",
+      "weight": 1.0
+    },
+    {
+      "source": "web_js_webgl_backgrounds_flushpendingresumecallbacks",
+      "target": "web_js_webgl_backgrounds_requestanimationframe",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "web/js/webgl-backgrounds.js",
+      "source_location": "L63",
+      "weight": 1.0
+    },
+    {
       "source": "web_js_webgl_backgrounds_initacidsquares",
       "target": "web_js_webgl_backgrounds_createoptimizedrenderer",
       "relation": "calls",
@@ -22208,7 +22982,19 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "web/js/webgl-backgrounds.js",
-      "source_location": "L1802",
+      "source_location": "L1968",
+      "weight": 1.0
+    },
+    {
+      "source": "web_js_webgl_backgrounds_initacidsquares",
+      "target": "web_js_webgl_backgrounds_getoptimizeddpr",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "web/js/webgl-backgrounds.js",
+      "source_location": "L1970",
       "weight": 1.0
     },
     {
@@ -22220,7 +23006,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "web/js/webgl-backgrounds.js",
-      "source_location": "L1872",
+      "source_location": "L2038",
       "weight": 1.0
     },
     {
@@ -22232,7 +23018,31 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "web/js/webgl-backgrounds.js",
-      "source_location": "L1890",
+      "source_location": "L2056",
+      "weight": 1.0
+    },
+    {
+      "source": "web_js_webgl_backgrounds_initacidsquares",
+      "target": "web_js_webgl_backgrounds_requestanimationframe",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "web/js/webgl-backgrounds.js",
+      "source_location": "L2081",
+      "weight": 1.0
+    },
+    {
+      "source": "web_js_webgl_backgrounds_initacidsquares",
+      "target": "web_js_webgl_backgrounds_cancelanimationframe",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "web/js/webgl-backgrounds.js",
+      "source_location": "L2086",
       "weight": 1.0
     },
     {
@@ -22244,7 +23054,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "web/js/webgl-backgrounds.js",
-      "source_location": "L2076",
+      "source_location": "L2242",
       "weight": 1.0
     },
     {
@@ -22256,7 +23066,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "web/js/webgl-backgrounds.js",
-      "source_location": "L2136",
+      "source_location": "L2302",
       "weight": 1.0
     },
     {
@@ -22268,7 +23078,43 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "web/js/webgl-backgrounds.js",
-      "source_location": "L2149",
+      "source_location": "L2315",
+      "weight": 1.0
+    },
+    {
+      "source": "web_js_webgl_backgrounds_initbalatro",
+      "target": "web_js_webgl_backgrounds_requestanimationframe",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "web/js/webgl-backgrounds.js",
+      "source_location": "L2323",
+      "weight": 1.0
+    },
+    {
+      "source": "web_js_webgl_backgrounds_initbalatro",
+      "target": "web_js_webgl_backgrounds_cancelanimationframe",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "web/js/webgl-backgrounds.js",
+      "source_location": "L2335",
+      "weight": 1.0
+    },
+    {
+      "source": "web_js_webgl_backgrounds_initbalatro_update",
+      "target": "web_js_webgl_backgrounds_requestanimationframe",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "web/js/webgl-backgrounds.js",
+      "source_location": "L2319",
       "weight": 1.0
     },
     {
@@ -22280,7 +23126,19 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "web/js/webgl-backgrounds.js",
-      "source_location": "L1497",
+      "source_location": "L1659",
+      "weight": 1.0
+    },
+    {
+      "source": "web_js_webgl_backgrounds_initdarkveil",
+      "target": "web_js_webgl_backgrounds_getoptimizeddpr",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "web/js/webgl-backgrounds.js",
+      "source_location": "L1660",
       "weight": 1.0
     },
     {
@@ -22292,7 +23150,31 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "web/js/webgl-backgrounds.js",
-      "source_location": "L1533",
+      "source_location": "L1695",
+      "weight": 1.0
+    },
+    {
+      "source": "web_js_webgl_backgrounds_initdarkveil",
+      "target": "web_js_webgl_backgrounds_requestanimationframe",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "web/js/webgl-backgrounds.js",
+      "source_location": "L1705",
+      "weight": 1.0
+    },
+    {
+      "source": "web_js_webgl_backgrounds_initdarkveil",
+      "target": "web_js_webgl_backgrounds_cancelanimationframe",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "web/js/webgl-backgrounds.js",
+      "source_location": "L1711",
       "weight": 1.0
     },
     {
@@ -22304,7 +23186,31 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "web/js/webgl-backgrounds.js",
-      "source_location": "L1327",
+      "source_location": "L1489",
+      "weight": 1.0
+    },
+    {
+      "source": "web_js_webgl_backgrounds_initdither",
+      "target": "web_js_webgl_backgrounds_requestanimationframe",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "web/js/webgl-backgrounds.js",
+      "source_location": "L1550",
+      "weight": 1.0
+    },
+    {
+      "source": "web_js_webgl_backgrounds_initdither",
+      "target": "web_js_webgl_backgrounds_cancelanimationframe",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "web/js/webgl-backgrounds.js",
+      "source_location": "L1561",
       "weight": 1.0
     },
     {
@@ -22316,7 +23222,19 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "web/js/webgl-backgrounds.js",
-      "source_location": "L859",
+      "source_location": "L1021",
+      "weight": 1.0
+    },
+    {
+      "source": "web_js_webgl_backgrounds_initferrofluid",
+      "target": "web_js_webgl_backgrounds_getoptimizeddpr",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "web/js/webgl-backgrounds.js",
+      "source_location": "L1022",
       "weight": 1.0
     },
     {
@@ -22328,7 +23246,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "web/js/webgl-backgrounds.js",
-      "source_location": "L872",
+      "source_location": "L1034",
       "weight": 1.0
     },
     {
@@ -22340,7 +23258,31 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "web/js/webgl-backgrounds.js",
-      "source_location": "L918",
+      "source_location": "L1080",
+      "weight": 1.0
+    },
+    {
+      "source": "web_js_webgl_backgrounds_initferrofluid",
+      "target": "web_js_webgl_backgrounds_requestanimationframe",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "web/js/webgl-backgrounds.js",
+      "source_location": "L1105",
+      "weight": 1.0
+    },
+    {
+      "source": "web_js_webgl_backgrounds_initferrofluid",
+      "target": "web_js_webgl_backgrounds_cancelanimationframe",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "web/js/webgl-backgrounds.js",
+      "source_location": "L1128",
       "weight": 1.0
     },
     {
@@ -22352,7 +23294,19 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "web/js/webgl-backgrounds.js",
-      "source_location": "L2446",
+      "source_location": "L2612",
+      "weight": 1.0
+    },
+    {
+      "source": "web_js_webgl_backgrounds_initlighttunnel",
+      "target": "web_js_webgl_backgrounds_getoptimizeddpr",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "web/js/webgl-backgrounds.js",
+      "source_location": "L2614",
       "weight": 1.0
     },
     {
@@ -22364,7 +23318,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "web/js/webgl-backgrounds.js",
-      "source_location": "L2509",
+      "source_location": "L2675",
       "weight": 1.0
     },
     {
@@ -22376,7 +23330,31 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "web/js/webgl-backgrounds.js",
-      "source_location": "L2523",
+      "source_location": "L2689",
+      "weight": 1.0
+    },
+    {
+      "source": "web_js_webgl_backgrounds_initlighttunnel",
+      "target": "web_js_webgl_backgrounds_requestanimationframe",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "web/js/webgl-backgrounds.js",
+      "source_location": "L2710",
+      "weight": 1.0
+    },
+    {
+      "source": "web_js_webgl_backgrounds_initlighttunnel",
+      "target": "web_js_webgl_backgrounds_cancelanimationframe",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "web/js/webgl-backgrounds.js",
+      "source_location": "L2715",
       "weight": 1.0
     },
     {
@@ -22388,7 +23366,19 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "web/js/webgl-backgrounds.js",
-      "source_location": "L2186",
+      "source_location": "L2352",
+      "weight": 1.0
+    },
+    {
+      "source": "web_js_webgl_backgrounds_initmoltenmetal",
+      "target": "web_js_webgl_backgrounds_getoptimizeddpr",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "web/js/webgl-backgrounds.js",
+      "source_location": "L2354",
       "weight": 1.0
     },
     {
@@ -22400,7 +23390,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "web/js/webgl-backgrounds.js",
-      "source_location": "L2246",
+      "source_location": "L2412",
       "weight": 1.0
     },
     {
@@ -22412,7 +23402,31 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "web/js/webgl-backgrounds.js",
-      "source_location": "L2260",
+      "source_location": "L2426",
+      "weight": 1.0
+    },
+    {
+      "source": "web_js_webgl_backgrounds_initmoltenmetal",
+      "target": "web_js_webgl_backgrounds_requestanimationframe",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "web/js/webgl-backgrounds.js",
+      "source_location": "L2444",
+      "weight": 1.0
+    },
+    {
+      "source": "web_js_webgl_backgrounds_initmoltenmetal",
+      "target": "web_js_webgl_backgrounds_cancelanimationframe",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "web/js/webgl-backgrounds.js",
+      "source_location": "L2449",
       "weight": 1.0
     },
     {
@@ -22424,7 +23438,19 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "web/js/webgl-backgrounds.js",
-      "source_location": "L588",
+      "source_location": "L750",
+      "weight": 1.0
+    },
+    {
+      "source": "web_js_webgl_backgrounds_initplasmawave",
+      "target": "web_js_webgl_backgrounds_getoptimizeddpr",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "web/js/webgl-backgrounds.js",
+      "source_location": "L752",
       "weight": 1.0
     },
     {
@@ -22436,7 +23462,31 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "web/js/webgl-backgrounds.js",
-      "source_location": "L613",
+      "source_location": "L775",
+      "weight": 1.0
+    },
+    {
+      "source": "web_js_webgl_backgrounds_initplasmawave",
+      "target": "web_js_webgl_backgrounds_requestanimationframe",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "web/js/webgl-backgrounds.js",
+      "source_location": "L820",
+      "weight": 1.0
+    },
+    {
+      "source": "web_js_webgl_backgrounds_initplasmawave",
+      "target": "web_js_webgl_backgrounds_cancelanimationframe",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "web/js/webgl-backgrounds.js",
+      "source_location": "L826",
       "weight": 1.0
     },
     {
@@ -22448,7 +23498,19 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "web/js/webgl-backgrounds.js",
-      "source_location": "L347",
+      "source_location": "L509",
+      "weight": 1.0
+    },
+    {
+      "source": "web_js_webgl_backgrounds_initsiderays",
+      "target": "web_js_webgl_backgrounds_getoptimizeddpr",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "web/js/webgl-backgrounds.js",
+      "source_location": "L510",
       "weight": 1.0
     },
     {
@@ -22460,7 +23522,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "web/js/webgl-backgrounds.js",
-      "source_location": "L423",
+      "source_location": "L585",
       "weight": 1.0
     },
     {
@@ -22472,7 +23534,31 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "web/js/webgl-backgrounds.js",
-      "source_location": "L428",
+      "source_location": "L590",
+      "weight": 1.0
+    },
+    {
+      "source": "web_js_webgl_backgrounds_initsiderays",
+      "target": "web_js_webgl_backgrounds_requestanimationframe",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "web/js/webgl-backgrounds.js",
+      "source_location": "L621",
+      "weight": 1.0
+    },
+    {
+      "source": "web_js_webgl_backgrounds_initsiderays",
+      "target": "web_js_webgl_backgrounds_cancelanimationframe",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "web/js/webgl-backgrounds.js",
+      "source_location": "L630",
       "weight": 1.0
     },
     {
@@ -22484,7 +23570,19 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "web/js/webgl-backgrounds.js",
-      "source_location": "L1104",
+      "source_location": "L1266",
+      "weight": 1.0
+    },
+    {
+      "source": "web_js_webgl_backgrounds_initsoftaurora",
+      "target": "web_js_webgl_backgrounds_getoptimizeddpr",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "web/js/webgl-backgrounds.js",
+      "source_location": "L1267",
       "weight": 1.0
     },
     {
@@ -22496,7 +23594,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "web/js/webgl-backgrounds.js",
-      "source_location": "L1119",
+      "source_location": "L1281",
       "weight": 1.0
     },
     {
@@ -22508,7 +23606,31 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "web/js/webgl-backgrounds.js",
-      "source_location": "L1143",
+      "source_location": "L1305",
+      "weight": 1.0
+    },
+    {
+      "source": "web_js_webgl_backgrounds_initsoftaurora",
+      "target": "web_js_webgl_backgrounds_requestanimationframe",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "web/js/webgl-backgrounds.js",
+      "source_location": "L1318",
+      "weight": 1.0
+    },
+    {
+      "source": "web_js_webgl_backgrounds_initsoftaurora",
+      "target": "web_js_webgl_backgrounds_cancelanimationframe",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "web/js/webgl-backgrounds.js",
+      "source_location": "L1327",
       "weight": 1.0
     },
     {
@@ -22520,7 +23642,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "web/js/webgl-backgrounds.js",
-      "source_location": "L226",
+      "source_location": "L388",
       "weight": 1.0
     },
     {
@@ -22532,7 +23654,31 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "web/js/webgl-backgrounds.js",
-      "source_location": "L244",
+      "source_location": "L406",
+      "weight": 1.0
+    },
+    {
+      "source": "web_js_webgl_backgrounds_initstrands",
+      "target": "web_js_webgl_backgrounds_requestanimationframe",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "web/js/webgl-backgrounds.js",
+      "source_location": "L456",
+      "weight": 1.0
+    },
+    {
+      "source": "web_js_webgl_backgrounds_initstrands",
+      "target": "web_js_webgl_backgrounds_cancelanimationframe",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "web/js/webgl-backgrounds.js",
+      "source_location": "L469",
       "weight": 1.0
     },
     {
@@ -22544,7 +23690,19 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "web/js/webgl-backgrounds.js",
-      "source_location": "L2299",
+      "source_location": "L2465",
+      "weight": 1.0
+    },
+    {
+      "source": "web_js_webgl_backgrounds_inittopography",
+      "target": "web_js_webgl_backgrounds_getoptimizeddpr",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "web/js/webgl-backgrounds.js",
+      "source_location": "L2467",
       "weight": 1.0
     },
     {
@@ -22556,7 +23714,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "web/js/webgl-backgrounds.js",
-      "source_location": "L2368",
+      "source_location": "L2534",
       "weight": 1.0
     },
     {
@@ -22568,7 +23726,31 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "web/js/webgl-backgrounds.js",
-      "source_location": "L2388",
+      "source_location": "L2554",
+      "weight": 1.0
+    },
+    {
+      "source": "web_js_webgl_backgrounds_inittopography",
+      "target": "web_js_webgl_backgrounds_requestanimationframe",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "web/js/webgl-backgrounds.js",
+      "source_location": "L2592",
+      "weight": 1.0
+    },
+    {
+      "source": "web_js_webgl_backgrounds_inittopography",
+      "target": "web_js_webgl_backgrounds_cancelanimationframe",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "web/js/webgl-backgrounds.js",
+      "source_location": "L2597",
       "weight": 1.0
     },
     {
@@ -22580,7 +23762,19 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "web/js/webgl-backgrounds.js",
-      "source_location": "L1937",
+      "source_location": "L2103",
+      "weight": 1.0
+    },
+    {
+      "source": "web_js_webgl_backgrounds_initwebthreads",
+      "target": "web_js_webgl_backgrounds_getoptimizeddpr",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "web/js/webgl-backgrounds.js",
+      "source_location": "L2105",
       "weight": 1.0
     },
     {
@@ -22592,7 +23786,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "web/js/webgl-backgrounds.js",
-      "source_location": "L2014",
+      "source_location": "L2180",
       "weight": 1.0
     },
     {
@@ -22604,7 +23798,55 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "web/js/webgl-backgrounds.js",
-      "source_location": "L2032",
+      "source_location": "L2198",
+      "weight": 1.0
+    },
+    {
+      "source": "web_js_webgl_backgrounds_initwebthreads",
+      "target": "web_js_webgl_backgrounds_requestanimationframe",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "web/js/webgl-backgrounds.js",
+      "source_location": "L2223",
+      "weight": 1.0
+    },
+    {
+      "source": "web_js_webgl_backgrounds_initwebthreads",
+      "target": "web_js_webgl_backgrounds_cancelanimationframe",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "web/js/webgl-backgrounds.js",
+      "source_location": "L2228",
+      "weight": 1.0
+    },
+    {
+      "source": "web_js_webgl_backgrounds_observebgcontainer",
+      "target": "web_js_webgl_backgrounds_flushpendingresumecallbacks",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "web/js/webgl-backgrounds.js",
+      "source_location": "L76",
+      "weight": 1.0
+    },
+    {
+      "source": "web_js_webgl_backgrounds_requestanimationframe",
+      "target": "web_js_webgl_backgrounds_isenginesuspended",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "web/js/webgl-backgrounds.js",
+      "source_location": "L159",
       "weight": 1.0
     },
     {
@@ -27646,24 +28888,46 @@
     },
     {
       "source": "js_webgl_backgrounds",
+      "target": "js_webgl_backgrounds_initferrofluid",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L1004",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds",
       "target": "js_webgl_backgrounds_initsoftaurora",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L1088",
+      "source_location": "L1250",
       "weight": 1.0
     },
     {
       "source": "js_webgl_backgrounds",
-      "target": "js_webgl_backgrounds_optimized_dpr",
+      "target": "js_webgl_backgrounds_activerafhandles",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L11",
+      "source_location": "L134",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds",
+      "target": "js_webgl_backgrounds_cancelanimationframe",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L137",
       "weight": 1.0
     },
     {
@@ -27674,7 +28938,29 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L1317",
+      "source_location": "L1479",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds",
+      "target": "js_webgl_backgrounds_requestanimationframe",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L148",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds",
+      "target": "js_webgl_backgrounds_pendingresumecallbacks",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L16",
       "weight": 1.0
     },
     {
@@ -27685,45 +28971,12 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L1488",
+      "source_location": "L1650",
       "weight": 1.0
     },
     {
       "source": "js_webgl_backgrounds",
-      "target": "js_webgl_backgrounds_hextorgbarr",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L1769",
-      "weight": 1.0
-    },
-    {
-      "source": "js_webgl_backgrounds",
-      "target": "js_webgl_backgrounds_hextovec4arr",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L1775",
-      "weight": 1.0
-    },
-    {
-      "source": "js_webgl_backgrounds",
-      "target": "js_webgl_backgrounds_initacidsquares",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L1792",
-      "weight": 1.0
-    },
-    {
-      "source": "js_webgl_backgrounds",
-      "target": "js_webgl_backgrounds_createoptimizedrenderer",
+      "target": "js_webgl_backgrounds_getoptimizeddpr",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -27734,35 +28987,57 @@
     },
     {
       "source": "js_webgl_backgrounds",
+      "target": "js_webgl_backgrounds_createoptimizedrenderer",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L180",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds",
+      "target": "js_webgl_backgrounds_hextorgbarr",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L1935",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds",
+      "target": "js_webgl_backgrounds_hextovec4arr",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L1941",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds",
+      "target": "js_webgl_backgrounds_initacidsquares",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L1958",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds",
       "target": "js_webgl_backgrounds_initwebthreads",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L1928",
-      "weight": 1.0
-    },
-    {
-      "source": "js_webgl_backgrounds",
-      "target": "js_webgl_backgrounds_buildstrandspalette",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L195",
-      "weight": 1.0
-    },
-    {
-      "source": "js_webgl_backgrounds",
-      "target": "js_webgl_backgrounds_initstrands",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L206",
+      "source_location": "L2094",
       "weight": 1.0
     },
     {
@@ -27773,7 +29048,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L2069",
+      "source_location": "L2235",
       "weight": 1.0
     },
     {
@@ -27784,7 +29059,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L2177",
+      "source_location": "L2343",
       "weight": 1.0
     },
     {
@@ -27795,7 +29070,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L2290",
+      "source_location": "L2456",
       "weight": 1.0
     },
     {
@@ -27806,7 +29081,73 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L2438",
+      "source_location": "L2604",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds",
+      "target": "js_webgl_backgrounds_optimized_dpr",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L32",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds",
+      "target": "js_webgl_backgrounds_readconfiguredfps",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L34",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds",
+      "target": "js_webgl_backgrounds_buildstrandspalette",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L357",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds",
+      "target": "js_webgl_backgrounds_initstrands",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L368",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds",
+      "target": "js_webgl_backgrounds_targetshaderfps",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L44",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds",
+      "target": "js_webgl_backgrounds_isenginesuspended",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L47",
       "weight": 1.0
     },
     {
@@ -27817,7 +29158,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L320",
+      "source_location": "L482",
       "weight": 1.0
     },
     {
@@ -27828,7 +29169,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L325",
+      "source_location": "L487",
       "weight": 1.0
     },
     {
@@ -27839,7 +29180,29 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L334",
+      "source_location": "L496",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds",
+      "target": "js_webgl_backgrounds_flushpendingresumecallbacks",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L57",
+      "weight": 1.0
+    },
+    {
+      "source": "js_webgl_backgrounds",
+      "target": "js_webgl_backgrounds_observebgcontainer",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "js/webgl-backgrounds.js",
+      "source_location": "L68",
       "weight": 1.0
     },
     {
@@ -27850,7 +29213,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L576",
+      "source_location": "L738",
       "weight": 1.0
     },
     {
@@ -27861,18 +29224,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L820",
-      "weight": 1.0
-    },
-    {
-      "source": "js_webgl_backgrounds",
-      "target": "js_webgl_backgrounds_initferrofluid",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L842",
+      "source_location": "L982",
       "weight": 1.0
     },
     {
@@ -27883,7 +29235,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L637",
+      "source_location": "L799",
       "weight": 1.0
     },
     {
@@ -27894,7 +29246,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L280",
+      "source_location": "L442",
       "weight": 1.0
     },
     {
@@ -32288,24 +33640,46 @@
     },
     {
       "source": "web_js_webgl_backgrounds",
+      "target": "web_js_webgl_backgrounds_initferrofluid",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "web/js/webgl-backgrounds.js",
+      "source_location": "L1004",
+      "weight": 1.0
+    },
+    {
+      "source": "web_js_webgl_backgrounds",
       "target": "web_js_webgl_backgrounds_initsoftaurora",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "web/js/webgl-backgrounds.js",
-      "source_location": "L1088",
+      "source_location": "L1250",
       "weight": 1.0
     },
     {
       "source": "web_js_webgl_backgrounds",
-      "target": "web_js_webgl_backgrounds_optimized_dpr",
+      "target": "web_js_webgl_backgrounds_activerafhandles",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "web/js/webgl-backgrounds.js",
-      "source_location": "L11",
+      "source_location": "L134",
+      "weight": 1.0
+    },
+    {
+      "source": "web_js_webgl_backgrounds",
+      "target": "web_js_webgl_backgrounds_cancelanimationframe",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "web/js/webgl-backgrounds.js",
+      "source_location": "L137",
       "weight": 1.0
     },
     {
@@ -32316,7 +33690,29 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "web/js/webgl-backgrounds.js",
-      "source_location": "L1317",
+      "source_location": "L1479",
+      "weight": 1.0
+    },
+    {
+      "source": "web_js_webgl_backgrounds",
+      "target": "web_js_webgl_backgrounds_requestanimationframe",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "web/js/webgl-backgrounds.js",
+      "source_location": "L148",
+      "weight": 1.0
+    },
+    {
+      "source": "web_js_webgl_backgrounds",
+      "target": "web_js_webgl_backgrounds_pendingresumecallbacks",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "web/js/webgl-backgrounds.js",
+      "source_location": "L16",
       "weight": 1.0
     },
     {
@@ -32327,45 +33723,12 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "web/js/webgl-backgrounds.js",
-      "source_location": "L1488",
+      "source_location": "L1650",
       "weight": 1.0
     },
     {
       "source": "web_js_webgl_backgrounds",
-      "target": "web_js_webgl_backgrounds_hextorgbarr",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "web/js/webgl-backgrounds.js",
-      "source_location": "L1769",
-      "weight": 1.0
-    },
-    {
-      "source": "web_js_webgl_backgrounds",
-      "target": "web_js_webgl_backgrounds_hextovec4arr",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "web/js/webgl-backgrounds.js",
-      "source_location": "L1775",
-      "weight": 1.0
-    },
-    {
-      "source": "web_js_webgl_backgrounds",
-      "target": "web_js_webgl_backgrounds_initacidsquares",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "web/js/webgl-backgrounds.js",
-      "source_location": "L1792",
-      "weight": 1.0
-    },
-    {
-      "source": "web_js_webgl_backgrounds",
-      "target": "web_js_webgl_backgrounds_createoptimizedrenderer",
+      "target": "web_js_webgl_backgrounds_getoptimizeddpr",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -32376,35 +33739,57 @@
     },
     {
       "source": "web_js_webgl_backgrounds",
+      "target": "web_js_webgl_backgrounds_createoptimizedrenderer",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "web/js/webgl-backgrounds.js",
+      "source_location": "L180",
+      "weight": 1.0
+    },
+    {
+      "source": "web_js_webgl_backgrounds",
+      "target": "web_js_webgl_backgrounds_hextorgbarr",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "web/js/webgl-backgrounds.js",
+      "source_location": "L1935",
+      "weight": 1.0
+    },
+    {
+      "source": "web_js_webgl_backgrounds",
+      "target": "web_js_webgl_backgrounds_hextovec4arr",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "web/js/webgl-backgrounds.js",
+      "source_location": "L1941",
+      "weight": 1.0
+    },
+    {
+      "source": "web_js_webgl_backgrounds",
+      "target": "web_js_webgl_backgrounds_initacidsquares",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "web/js/webgl-backgrounds.js",
+      "source_location": "L1958",
+      "weight": 1.0
+    },
+    {
+      "source": "web_js_webgl_backgrounds",
       "target": "web_js_webgl_backgrounds_initwebthreads",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "web/js/webgl-backgrounds.js",
-      "source_location": "L1928",
-      "weight": 1.0
-    },
-    {
-      "source": "web_js_webgl_backgrounds",
-      "target": "web_js_webgl_backgrounds_buildstrandspalette",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "web/js/webgl-backgrounds.js",
-      "source_location": "L195",
-      "weight": 1.0
-    },
-    {
-      "source": "web_js_webgl_backgrounds",
-      "target": "web_js_webgl_backgrounds_initstrands",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "web/js/webgl-backgrounds.js",
-      "source_location": "L206",
+      "source_location": "L2094",
       "weight": 1.0
     },
     {
@@ -32415,7 +33800,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "web/js/webgl-backgrounds.js",
-      "source_location": "L2069",
+      "source_location": "L2235",
       "weight": 1.0
     },
     {
@@ -32426,7 +33811,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "web/js/webgl-backgrounds.js",
-      "source_location": "L2177",
+      "source_location": "L2343",
       "weight": 1.0
     },
     {
@@ -32437,7 +33822,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "web/js/webgl-backgrounds.js",
-      "source_location": "L2290",
+      "source_location": "L2456",
       "weight": 1.0
     },
     {
@@ -32448,7 +33833,73 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "web/js/webgl-backgrounds.js",
-      "source_location": "L2438",
+      "source_location": "L2604",
+      "weight": 1.0
+    },
+    {
+      "source": "web_js_webgl_backgrounds",
+      "target": "web_js_webgl_backgrounds_optimized_dpr",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "web/js/webgl-backgrounds.js",
+      "source_location": "L32",
+      "weight": 1.0
+    },
+    {
+      "source": "web_js_webgl_backgrounds",
+      "target": "web_js_webgl_backgrounds_readconfiguredfps",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "web/js/webgl-backgrounds.js",
+      "source_location": "L34",
+      "weight": 1.0
+    },
+    {
+      "source": "web_js_webgl_backgrounds",
+      "target": "web_js_webgl_backgrounds_buildstrandspalette",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "web/js/webgl-backgrounds.js",
+      "source_location": "L357",
+      "weight": 1.0
+    },
+    {
+      "source": "web_js_webgl_backgrounds",
+      "target": "web_js_webgl_backgrounds_initstrands",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "web/js/webgl-backgrounds.js",
+      "source_location": "L368",
+      "weight": 1.0
+    },
+    {
+      "source": "web_js_webgl_backgrounds",
+      "target": "web_js_webgl_backgrounds_targetshaderfps",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "web/js/webgl-backgrounds.js",
+      "source_location": "L44",
+      "weight": 1.0
+    },
+    {
+      "source": "web_js_webgl_backgrounds",
+      "target": "web_js_webgl_backgrounds_isenginesuspended",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "web/js/webgl-backgrounds.js",
+      "source_location": "L47",
       "weight": 1.0
     },
     {
@@ -32459,7 +33910,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "web/js/webgl-backgrounds.js",
-      "source_location": "L320",
+      "source_location": "L482",
       "weight": 1.0
     },
     {
@@ -32470,7 +33921,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "web/js/webgl-backgrounds.js",
-      "source_location": "L325",
+      "source_location": "L487",
       "weight": 1.0
     },
     {
@@ -32481,7 +33932,29 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "web/js/webgl-backgrounds.js",
-      "source_location": "L334",
+      "source_location": "L496",
+      "weight": 1.0
+    },
+    {
+      "source": "web_js_webgl_backgrounds",
+      "target": "web_js_webgl_backgrounds_flushpendingresumecallbacks",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "web/js/webgl-backgrounds.js",
+      "source_location": "L57",
+      "weight": 1.0
+    },
+    {
+      "source": "web_js_webgl_backgrounds",
+      "target": "web_js_webgl_backgrounds_observebgcontainer",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "web/js/webgl-backgrounds.js",
+      "source_location": "L68",
       "weight": 1.0
     },
     {
@@ -32492,7 +33965,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "web/js/webgl-backgrounds.js",
-      "source_location": "L576",
+      "source_location": "L738",
       "weight": 1.0
     },
     {
@@ -32503,18 +33976,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "web/js/webgl-backgrounds.js",
-      "source_location": "L820",
-      "weight": 1.0
-    },
-    {
-      "source": "web_js_webgl_backgrounds",
-      "target": "web_js_webgl_backgrounds_initferrofluid",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "web/js/webgl-backgrounds.js",
-      "source_location": "L842",
+      "source_location": "L982",
       "weight": 1.0
     },
     {
@@ -32525,7 +33987,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "web/js/webgl-backgrounds.js",
-      "source_location": "L637",
+      "source_location": "L799",
       "weight": 1.0
     },
     {
@@ -32536,7 +33998,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "web/js/webgl-backgrounds.js",
-      "source_location": "L280",
+      "source_location": "L442",
       "weight": 1.0
     },
     {
@@ -33417,7 +34879,7 @@
       "confidence_score": 0.85,
       "context": "argument",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L2157",
+      "source_location": "L2323",
       "weight": 1.0
     },
     {
@@ -33429,7 +34891,7 @@
       "confidence_score": 0.85,
       "context": "argument",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L1375",
+      "source_location": "L1537",
       "weight": 1.0
     },
     {
@@ -33441,7 +34903,7 @@
       "confidence_score": 0.85,
       "context": "argument",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L648",
+      "source_location": "L810",
       "weight": 1.0
     },
     {
@@ -33453,7 +34915,7 @@
       "confidence_score": 0.85,
       "context": "argument",
       "source_file": "js/webgl-backgrounds.js",
-      "source_location": "L289",
+      "source_location": "L451",
       "weight": 1.0
     },
     {
@@ -33597,7 +35059,7 @@
       "confidence_score": 0.85,
       "context": "argument",
       "source_file": "web/js/webgl-backgrounds.js",
-      "source_location": "L2157",
+      "source_location": "L2323",
       "weight": 1.0
     },
     {
@@ -33609,7 +35071,7 @@
       "confidence_score": 0.85,
       "context": "argument",
       "source_file": "web/js/webgl-backgrounds.js",
-      "source_location": "L1375",
+      "source_location": "L1537",
       "weight": 1.0
     },
     {
@@ -33621,7 +35083,7 @@
       "confidence_score": 0.85,
       "context": "argument",
       "source_file": "web/js/webgl-backgrounds.js",
-      "source_location": "L648",
+      "source_location": "L810",
       "weight": 1.0
     },
     {
@@ -33633,7 +35095,7 @@
       "confidence_score": 0.85,
       "context": "argument",
       "source_file": "web/js/webgl-backgrounds.js",
-      "source_location": "L289",
+      "source_location": "L451",
       "weight": 1.0
     },
     {
@@ -33902,5 +35364,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "2a20424aede0395544a3e567ee9f82bede636a4f"
+  "built_at_commit": "3b724e05e98935c0aff35b3e6fb82077f58b03b9"
 }
